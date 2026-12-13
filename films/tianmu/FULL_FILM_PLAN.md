@@ -57,22 +57,21 @@ shoes return on the morning road. The immortal's invitation remains voluntary an
 
 ## Remaining production quantities
 
-The table is the baseline beyond the pilot. Since this plan was created, fourteen of its 92 new images have
-been selected: five locations, two characters and seven opening court keyframes. **78 images remain.** Four
-additional image attempts corrected actor leakage, character identity and the parcel's starting state. The
-moving-video quantities below have not yet changed. All 25 additional speech recordings and twelve music sources
-have since been generated and retained, and the two longer ambience beds are prepared. Listening and performance
-review remain pending. The remaining sound work is forty new source designs.
+Of the 92 images originally needed beyond the pilot, 44 are now selected: five locations, two characters and
+37 keyframes through the mountain ascent. **48 images remain.** Nine additional image attempts retained corrections
+to characters, props, geography, the boat hull and unwanted figures. The moving-video quantities have not yet
+changed. All 32 speech recordings and fourteen music sources are saved, and the two longer ambience beds are
+prepared. Listening and performance review remain pending. The remaining sound work is forty new source designs.
 
-| Asset | Full plan | Remaining beyond the pilot |
+| Asset | Full plan | Current remaining work |
 | --- | ---: | ---: |
-| Generated reference/keyframe images | 113 | 92 |
+| Generated reference/keyframe images | 113 | 48 |
 | Distinct moving sources | 129 | 113 new sources, plus the T03 correction |
 | First-pass generated video duration, including handles | 1,007 s | 885 s, plus the T03 correction |
-| Selected Mandarin performances | 32 | 25 |
-| Visible-dialogue cuts | 28 | 24 new, plus three pilot cuts needing finishing |
-| Chinese orchestral music cues | 14 | 12 new 30-second sources |
-| Sound events in the edit | 59 | 40 new source designs, plus two extensions of existing ambience |
+| Selected Mandarin performances | 32 | Sources complete; listening and pronunciation review |
+| Visible-dialogue cuts | 28 | 24 new cuts, plus three pilot cuts needing finishing |
+| Chinese orchestral music cues | 14 | Sources complete; listening and final mix review |
+| Sound events in the edit | 59 | 40 new source designs; the two existing-ambience extensions are complete |
 
 The 59 sound events reference 51 unique files. Forty new effects/ambiences have a preliminary total of 440
 generated source seconds. Longer environmental beds use documented edits of loopable sound; picture and speech
@@ -95,7 +94,10 @@ Account discounts, actual invoices, billing rounding and future prices are not c
 | T03 five-second costume correction | About **$2.33** from its rejected request quote |
 | 27 potential Sync 3 finishes, 184 source seconds | **$24.53** at $8/minute if billed exactly by duration; **$216** if reserving a full minute per request |
 | 40 new sound sources, 440 seconds | About **$0.88** at the pilot's $0.002/second rate |
-| 25 speech recordings, 12 music cues, 92 images | Separate provider units; refresh quotes before dispatch |
+| Remaining images | 48 planned built-in image requests before further corrections; session units have no inferred dollar conversion |
+
+The 25 additional speech recordings and twelve additional music sources are already saved. Their combined
+listed usage was 73 Runway credits; actual invoice amounts are not independently confirmed.
 
 Thus the listed fal first passes and sound, including the stated finishing scenarios, total roughly **$439–$630**
 before discounts and additional retakes. This is not an upper bound or an all-in price. Keep actual charges,
@@ -121,3 +123,6 @@ stems and provenance. Only the pilot motion rough cut is currently playable.
 The current audio edit preserves a 750-second film target. D24 has a two-second slot inside the same three-second
 shot; the final music cue uses 27.5 seconds to fit its returned source and leave the last footsteps exposed.
 All 32 speech recordings pass measured slot checks. Timed Chinese/English caption files are retained privately.
+The current selection contains 125 assets and preserves all 44 accepted pilot assets. Thirty new keyframes in
+the latest pass cover the departure, inn opening, lake reveal, stream landing and ascent through dusk. A short
+rest under the ruined eaves is included in B03 without changing its duration or any spoken performance.

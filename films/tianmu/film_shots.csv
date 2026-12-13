@@ -52,7 +52,7 @@ A34,S05,259,264,5,7,,lake_rocking,,"He starts to rise halfway, feels the skiff r
 A35,S05,264,270,6,8,,stream_approach,,The boat enters the narrower water between banks. Mist parts enough to reveal a landing beside the ruined lodging.
 B01,S06,270,277,7,9,,creek_landing,,The bow gently touches the landing stone. Li Bai leaves the oar in the boat and prepares to step ashore.
 B02,S06,277,283,6,8,,creek_foot,,A wooden clog slips slightly on wet stone; Li Bai steadies himself against the tree before transferring his weight.
-B03,S06,283,290,7,9,,ruined_lodging,,Li Bai approaches the half-collapsed lodging and pauses beneath the surviving eaves. The boat remains behind.
+B03,S06,283,290,7,9,,ruined_lodging,,"Li Bai rests briefly beneath the surviving eaves, letting his shoulders settle after the landing. He then lifts his head toward the creek without picking up any object. The boat remains behind."
 B04,S06,290,295,5,7,,creek_li,,A distant ape call makes him turn back toward the water and listen to its answering echo.
 B05,S06,295,301,6,8,,creek_boat,,"The skiff rocks gently against the landing stone, still where he left it. The oar has not moved."
 B06,S06,301,307,6,8,,staff_pickup,,"Li Bai picks up the fallen branch and tests it once against the stone, finding a useful walking staff."

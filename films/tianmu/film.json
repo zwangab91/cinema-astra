@@ -443,34 +443,33 @@
     {
       "id": "palace_gate",
       "references": [
-        "court_env",
-        "li_bai",
-        "attendant"
+        "court_li",
+        "court_attendant"
       ],
-      "prompt": "Wide Tang-inspired palace gate from outside: deep shadow inside the large timber-and-stone passage, hard bright daylight on the outer road. Li Bai is at the threshold holding his cloth parcel, attendant behind in shade. No ceremonial throne, no readable signage. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide Tang-inspired palace gate from outside: deep shadow inside the large timber-and-stone passage, hard bright daylight on the outer road. Li Bai is at the threshold holding his cloth parcel, attendant behind in shade. Continue the exact two actors, Li Bai's clean pale-gray robe and the attendant's muted red robe and black cap from the references. Li Bai has no backpack, satchel or staff; the attendant is now empty-handed. The small taupe cloth parcel from the reference is now in Li Bai's two hands, still tied closed. No ceremonial throne, no readable signage. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
     {
       "id": "gate_li",
       "references": [
-        "li_bai",
-        "court_env"
+        "palace_gate",
+        "court_li"
       ],
-      "prompt": "Medium close Li Bai just outside the palace gate, clean pale-gray robe and cloth parcel at his waist. Strong daylight makes him narrow his eyes. He looks back toward the attendant in the shaded gate, without anger or a broad smile. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium close Li Bai just outside the same palace gate, wearing the exact clean pale-gray robe and holding the same closed taupe cloth parcel at his waist. No backpack or shoulder straps. Strong daylight makes him narrow his eyes. He looks back toward the attendant in the shaded gate, without anger or a broad smile. Keep the gate materials, direction of sunlight, actor and parcel consistent with the wide shot. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
     {
       "id": "palace_road",
       "references": [
-        "li_bai",
-        "court_env"
+        "palace_gate",
+        "court_li"
       ],
-      "prompt": "Side medium-wide Li Bai walking beside a long muted vermilion palace wall in daylight, carrying the cloth parcel close to his ribs. Open dusty road extends behind him, gate in the distance. Tang-inspired passersby remain unobtrusive and out of focus. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Side medium-wide Li Bai walking beside the same long muted vermilion palace wall in daylight, wearing the exact clean pale-gray robe and carrying the same tied taupe cloth parcel close to his ribs. No backpack or staff. Open dusty road extends behind him, the established gate receding in the distance. Tang-inspired passersby remain unobtrusive and out of focus. Match the daylight and materials of the gate. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
     {
       "id": "palace_rider",
       "references": [
-        "court_env"
+        "palace_gate"
       ],
-      "prompt": "Wide exterior palace side gate, one plainly dressed mounted courier approaching from the left along the road. One realistic brown horse with correct legs and tack, ordinary rider, daylight and grounded dust. No battle, banners or crowd spectacle. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide exterior of the same Tang-inspired palace wall and its side gate. One plainly dressed mounted courier approaches from the left along the road, heading toward the gate at screen right. One realistic brown horse with four anatomically correct legs and credible leather tack, ordinary rider, daylight and grounded dust. Keep the same wall materials and daylight as the reference. The poet and attendant are absent in this angle. No battle, banners or crowd spectacle. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
     {
       "id": "leaf_water",
@@ -486,37 +485,38 @@
         "li_bai",
         "friend"
       ],
-      "prompt": "Wide two-person farewell at the established inn table. Li Bai in worn gray-beige linen sits screen left, friend in faded indigo sits screen right. Brown wine flask, two pale ceramic cups and a small warm lantern; lake beyond. Li Bai’s bundle rests against the nearby pillar, not on his back yet. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide two-person farewell at the established inn table. Li Bai in worn gray-beige linen sits screen left, friend in faded indigo sits screen right. Brown wine flask, two pale ceramic cups and a small warm lantern; lake beyond. Li Bai’s bundle rests against the nearby pillar, not on his back yet. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos.",
+      "take": 2
     },
     {
       "id": "lake_reveal",
       "references": [
-        "lake",
-        "li_bai"
+        "T16_frame"
       ],
-      "prompt": "Very wide lake view from behind the small skiff. Li Bai is seated, bundle on back, one oar across the seat. Low familiar ridges lie ahead with a much higher mountain partly concealed in clouds behind them. Moonlit physical water; the impossible peak is only beginning to emerge. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Very wide lake view from behind the small skiff. Li Bai is seated, bundle on back, one oar across the seat. Low familiar ridges lie ahead with a much higher mountain partly concealed in clouds behind them. Moonlit physical water; the impossible peak is only beginning to emerge. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos.",
+      "take": 2
     },
     {
       "id": "lake_reaction",
       "references": [
-        "lake",
-        "li_bai"
+        "T15_frame"
       ],
       "prompt": "Close frontal three-quarter Li Bai in the skiff with his hands near the wooden gunwales. He wears the same linen and bundle; moonlight catches his eyes as he looks upward with contained alarm. Oar lies across the seat, not in his hands. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
     {
       "id": "lake_rocking",
       "references": [
-        "lake",
-        "li_bai"
+        "T15_frame",
+        "lake_reveal"
       ],
-      "prompt": "Side wide skiff in the shadow of the immense mountain. Li Bai is seated with both hands on the gunwales, wooden clogs on damp planks, preparing to rise. One oar lies across the seat, no second paddle, natural low waves. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Side wide skiff in the shadow of the immense mountain. Li Bai is seated with both hands on the gunwales, wooden clogs on damp planks, preparing to rise. One oar lies across the seat, no second paddle, natural low waves. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos.",
+      "take": 2
     },
     {
       "id": "stream_approach",
       "references": [
         "creek_env",
-        "li_bai"
+        "T16_frame"
       ],
       "prompt": "Forward view from a moving skiff as open lake water narrows between wooded banks toward the ruined stream lodging. Li Bai’s shoulder and bundle are a soft foreground edge. A flat landing stone is clearly visible beside the ruin. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
@@ -524,7 +524,7 @@
       "id": "creek_landing",
       "references": [
         "creek_env",
-        "li_bai"
+        "T15_frame"
       ],
       "prompt": "Side medium-wide skiff just before its bow touches the flat stream-bank stone. Li Bai, in linen, bundle and wooden clogs, sits ready to step ashore. One oar remains inside the boat. Predawn cold light with a slight warm line above the trees. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
@@ -532,7 +532,7 @@
       "id": "creek_foot",
       "references": [
         "creek_env",
-        "li_bai"
+        "T11_frame"
       ],
       "prompt": "Low close Li Bai’s wooden clog poised between the skiff and a wet landing stone. Gray-beige robe hem and a rough tree trunk are within reach. No walking staff yet, correct natural feet and toes, fine water on the rock. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
@@ -540,15 +540,15 @@
       "id": "ruined_lodging",
       "references": [
         "creek_env",
-        "li_bai"
+        "T15_frame"
       ],
-      "prompt": "Wide Li Bai at the ruined timber lodging, bundle on his back, no staff yet. Half the roof is missing; a hanging door remains in its frame. The skiff is still visible at the creek bank behind him. Mossy stairs rise behind the building. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide Li Bai at the ruined timber lodging, bundle on his back, the same dark-strapped wooden clogs as in the reference, no staff yet. Half the roof is missing; a hanging door remains in its frame. The skiff is still visible at the creek bank behind him. Mossy stairs rise behind the building. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
     {
       "id": "creek_li",
       "references": [
         "creek_env",
-        "li_bai"
+        "T15_frame"
       ],
       "prompt": "Medium close Li Bai under the ruined eaves, listening toward the creek behind his shoulder. Cool predawn face light, damp linen, travel bundle; no staff or cup. Quiet attention, not terror. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
@@ -563,7 +563,7 @@
       "id": "staff_pickup",
       "references": [
         "creek_env",
-        "li_bai"
+        "T15_frame"
       ],
       "prompt": "Low medium Li Bai beside the first mossy stair. A suitable fallen wooden branch lies near his hand on the ground. His bundle remains on his back and both clogs are planted. Natural predawn light, no magical staff. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
@@ -571,7 +571,8 @@
       "id": "clog_knot",
       "references": [
         "creek_env",
-        "li_bai"
+        "T11_frame",
+        "staff_pickup"
       ],
       "prompt": "Close hands and wooden clogs on a mossy stair: Li Bai crouches to secure one loose cloth binding. The newly found plain wooden staff leans against a rock within reach; bundle remains behind his shoulders. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
@@ -579,7 +580,7 @@
       "id": "first_stairs",
       "references": [
         "creek_env",
-        "li_bai"
+        "staff_pickup"
       ],
       "prompt": "Rear medium-wide Li Bai at the first ascending stone stairs, plain wooden staff in his right hand, bundle on back, tied wooden clogs. The ruined lodging and stream recede below. A small patch of dawn light appears between pine branches. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
@@ -587,15 +588,16 @@
       "id": "mountain_path",
       "references": [
         "mountain_env",
-        "li_bai"
+        "first_stairs"
       ],
-      "prompt": "Wide Li Bai on a narrow mountain path running left to right below a cliff, staff in right hand, linen robe, brown bundle and wooden clogs. He is small against tangible rock and pines; sunrise is beginning beyond the cloud sea. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide Li Bai on a narrow mountain path running left to right below a cliff, staff in right hand, linen robe, brown bundle and wooden clogs. He is small against tangible rock and pines; sunrise is beginning beyond the cloud sea. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos.",
+      "take": 2
     },
     {
       "id": "cliff_feet",
       "references": [
         "mountain_env",
-        "li_bai"
+        "clog_knot"
       ],
       "prompt": "Low close wooden clogs and staff tip on a narrow rock step. The staff tests the next foothold before the foot advances. Worn gray-beige hem, steep drop beyond, believable damp stone texture. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
@@ -603,7 +605,8 @@
       "id": "mountain_li",
       "references": [
         "mountain_env",
-        "li_bai"
+        "li_bai",
+        "staff_pickup"
       ],
       "prompt": "Medium close Li Bai pausing on the mountain path, face damp with effort, staff partly visible and bundle strap held near his shoulder. He is about to look above the ridge toward a distant bird call. Warm early sunlight and cool rock fill. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
     },
@@ -612,54 +615,57 @@
       "references": [
         "mountain_env"
       ],
-      "prompt": "Distant single large dark bird silhouette gliding above a mountain ridge at the edge of bright cloud. Vast physical sky, very small bird at believable scale, no close-up monster or magical trail. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Distant single large dark bird silhouette gliding above a mountain ridge at the edge of bright cloud. Vast physical sky, very small bird at believable scale, no close-up monster or magical trail. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos.",
+      "take": 2
     },
     {
       "id": "sunrise_overlook",
       "references": [
         "mountain_env",
-        "li_bai"
+        "mountain_path",
+        "mountain_li"
       ],
-      "prompt": "Wide rear three-quarter Li Bai standing securely on a rock overlook, staff grounded and bundle on back, facing a red-gold sun rising beyond a sea of clouds. Pines frame the cliff and sunlight catches the edge of his face and worn linen. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide rear three-quarter Li Bai standing securely on a rock overlook, staff grounded and bundle on back, facing a red-gold sun rising beyond a sea of clouds. Pines frame the cliff and sunlight catches the edge of his face and worn linen. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Compose a new camera angle using the references only for landscape, character and prop continuity. The creek lodging and skiff are far below and absent; no buildings or other people. Preserve the same wooden clogs and found branch staff."
     },
     {
       "id": "flowers_path",
       "references": [
         "mountain_env",
-        "li_bai"
+        "mountain_path"
       ],
-      "prompt": "Medium Li Bai at a rock turn where natural flowering branches partly block the stone stairs. Staff in right hand, left hand near the branches, bundle and clogs unchanged. Warm sunlight is becoming patchier behind cloud. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium Li Bai at a rock turn where natural flowering branches partly block the stone stairs. Staff in right hand, left hand near the branches, bundle and clogs unchanged. Warm sunlight is becoming patchier behind cloud. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Compose a new camera angle using the references only for landscape, character and prop continuity. The creek lodging and skiff are far below and absent; no buildings or other people. Preserve the same wooden clogs and found branch staff."
     },
     {
       "id": "broken_stairs",
       "references": [
         "mountain_env",
-        "li_bai"
+        "mountain_path"
       ],
-      "prompt": "Over-shoulder view past Li Bai to a run of old stone steps ending at a narrow broken gap. A flowering branch marks the corner behind him. He holds the staff while deciding where to go; no impossible floating steps. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Over-shoulder view past Li Bai to a run of old stone steps ending at a narrow broken gap. A flowering branch marks the corner behind him. He holds the staff while deciding where to go; no impossible floating steps. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Compose a new camera angle using the references only for landscape, character and prop continuity. The creek lodging and skiff are far below and absent; no buildings or other people. Preserve the same wooden clogs and found branch staff."
     },
     {
       "id": "path_fork",
       "references": [
         "mountain_env",
-        "li_bai"
+        "mountain_path"
       ],
-      "prompt": "Wide fork in the mountain path with one broken flowering twig marking the lower route and a steeper worn ascent at right. Li Bai stands at the fork with staff and bundle, looking carefully rather than posing. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide fork in the mountain path with one broken flowering twig marking the lower route and a steeper worn ascent at right. Li Bai stands at the fork with staff and bundle, looking carefully rather than posing. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Compose a new camera angle using the references only for landscape, character and prop continuity. The creek lodging and skiff are far below and absent; no buildings or other people. Preserve the same wooden clogs and found branch staff."
     },
     {
       "id": "climb_hands",
       "references": [
         "mountain_env",
-        "li_bai"
+        "mountain_path",
+        "T11_frame"
       ],
-      "prompt": "Close physical climbing coverage: Li Bai grips a rough rock seam with both hands, one wooden clog braced against stone. The staff is visibly secured in an outside loop of his bundle, leaving both hands free. Steep but readable terrain. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close physical climbing coverage: Li Bai grips a rough rock seam with both hands, one wooden clog braced against stone. The staff is visibly secured in an outside loop of his bundle, leaving both hands free. Steep but readable terrain. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Compose a new camera angle using the references only for landscape, character and prop continuity. The creek lodging and skiff are far below and absent; no buildings or other people. Preserve the same wooden clogs and found branch staff. The staff is securely strapped outside the bundle, never held in either hand. Both hands grasp separate rock holds. Close physical climbing view, no face-forward portrait."
     },
     {
       "id": "falling_pebble",
       "references": [
         "mountain_env"
       ],
-      "prompt": "Downward view along a steep rock face into a deep shadowed valley. One small loose stone rests at the foreground lip, about to fall. Physical scale and airborne haze, no character visible. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Downward view along a steep rock face into a deep shadowed valley. One small loose stone rests at the foreground lip, about to fall. Physical scale and airborne haze, no character visible. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. This is an empty vertical landscape insert, viewed steeply downward past a single small pebble at the cliff edge. No person, human silhouette, hand, foot, staff, building or luggage appears. The only subjects are stone, the deep valley and atmospheric haze."
     },
     {
       "id": "scraped_palm",
@@ -667,15 +673,15 @@
         "mountain_env",
         "li_bai"
       ],
-      "prompt": "Tight insert of Li Bai’s open palm after climbing: a small superficial scrape with minimal blood and stone dust, fingers naturally spread. Gray-beige sleeve and rough rock background. No graphic injury. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Tight insert of Li Bai’s open palm after climbing: a small superficial scrape with minimal blood and stone dust, fingers naturally spread. Gray-beige sleeve and rough rock background. No graphic injury. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Extreme close-up of only one open palm, fingers, wrist and sleeve against defocused rock. No face, torso, full body, second person or scenery panorama. The small skin scrape is fresh and superficial, not graphic."
     },
     {
       "id": "dusk_overlook",
       "references": [
         "mountain_env",
-        "li_bai"
+        "mountain_path"
       ],
-      "prompt": "Wide Li Bai just above the climbed ledge at dusk, leaning briefly against rock with his bundle on, staff secured beside it. Flowers fill the foreground edge; the valley is dark and only a thin distant strip of sunlight remains. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide Li Bai just above the climbed ledge at dusk, leaning briefly against rock with his bundle on, staff secured beside it. Flowers fill the foreground edge; the valley is dark and only a thin distant strip of sunlight remains. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Compose a new camera angle using the references only for landscape, character and prop continuity. The creek lodging and skiff are far below and absent; no buildings or other people. Preserve the same wooden clogs and found branch staff."
     },
     {
       "id": "forest_wind",
@@ -1274,7 +1280,7 @@
       "source_seconds": 9,
       "source_in": 1,
       "frame": "palace_gate",
-      "framing": "Wide Tang-inspired palace gate from outside: deep shadow inside the large timber-and-stone passage, hard bright daylight on the outer road. Li Bai is at the threshold holding his cloth parcel, attendant behind in shade. No ceremonial throne, no readable signage.",
+      "framing": "Wide Tang-inspired palace gate from outside: deep shadow inside the large timber-and-stone passage, hard bright daylight on the outer road. Li Bai is at the threshold holding his cloth parcel, attendant behind in shade. Continue the exact two actors, Li Bai's clean pale-gray robe and the attendant's muted red robe and black cap from the references. Li Bai has no backpack, satchel or staff; the attendant is now empty-handed. The small taupe cloth parcel from the reference is now in Li Bai's two hands, still tied closed. No ceremonial throne, no readable signage.",
       "camera": "Wide held gate composition.",
       "action": "Li Bai crosses from shadow into bright daylight, narrows his eyes and settles his grip on the parcel. The attendant stops inside.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
@@ -1288,7 +1294,7 @@
       "source_seconds": 6,
       "source_in": 1,
       "frame": "gate_li",
-      "framing": "Medium close Li Bai just outside the palace gate, clean pale-gray robe and cloth parcel at his waist. Strong daylight makes him narrow his eyes. He looks back toward the attendant in the shaded gate, without anger or a broad smile.",
+      "framing": "Medium close Li Bai just outside the same palace gate, wearing the exact clean pale-gray robe and holding the same closed taupe cloth parcel at his waist. No backpack or shoulder straps. Strong daylight makes him narrow his eyes. He looks back toward the attendant in the shaded gate, without anger or a broad smile. Keep the gate materials, direction of sunlight, actor and parcel consistent with the wide shot.",
       "camera": "Locked or minimally breathing camera at natural human eye height.",
       "action": "Li Bai turns just enough to dismiss the escort courteously, then faces the road.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
@@ -1305,7 +1311,7 @@
       "source_seconds": 9,
       "source_in": 1,
       "frame": "palace_road",
-      "framing": "Side medium-wide Li Bai walking beside a long muted vermilion palace wall in daylight, carrying the cloth parcel close to his ribs. Open dusty road extends behind him, gate in the distance. Tang-inspired passersby remain unobtrusive and out of focus.",
+      "framing": "Side medium-wide Li Bai walking beside the same long muted vermilion palace wall in daylight, wearing the exact clean pale-gray robe and carrying the same tied taupe cloth parcel close to his ribs. No backpack or staff. Open dusty road extends behind him, the established gate receding in the distance. Tang-inspired passersby remain unobtrusive and out of focus. Match the daylight and materials of the gate.",
       "camera": "Measured side tracking, matching walking pace.",
       "action": "Li Bai walks beside the wall. Approaching hoofbeats make him glance back without fully stopping.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
@@ -1319,7 +1325,7 @@
       "source_seconds": 7,
       "source_in": 1,
       "frame": "palace_rider",
-      "framing": "Wide exterior palace side gate, one plainly dressed mounted courier approaching from the left along the road. One realistic brown horse with correct legs and tack, ordinary rider, daylight and grounded dust. No battle, banners or crowd spectacle.",
+      "framing": "Wide exterior of the same Tang-inspired palace wall and its side gate. One plainly dressed mounted courier approaches from the left along the road, heading toward the gate at screen right. One realistic brown horse with four anatomically correct legs and credible leather tack, ordinary rider, daylight and grounded dust. Keep the same wall materials and daylight as the reference. The poet and attendant are absent in this angle. No battle, banners or crowd spectacle.",
       "camera": "Wide readable motion, no rapid montage or extra horses.",
       "action": "The courier and horse pass into the side gate, which begins closing behind them.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
@@ -1333,7 +1339,7 @@
       "source_seconds": 5,
       "source_in": 1,
       "frame": "palace_road",
-      "framing": "Side medium-wide Li Bai walking beside a long muted vermilion palace wall in daylight, carrying the cloth parcel close to his ribs. Open dusty road extends behind him, gate in the distance. Tang-inspired passersby remain unobtrusive and out of focus.",
+      "framing": "Side medium-wide Li Bai walking beside the same long muted vermilion palace wall in daylight, wearing the exact clean pale-gray robe and carrying the same tied taupe cloth parcel close to his ribs. No backpack or staff. Open dusty road extends behind him, the established gate receding in the distance. Tang-inspired passersby remain unobtrusive and out of focus. Match the daylight and materials of the gate.",
       "camera": "Continue the same side of the road axis.",
       "action": "Li Bai tightens the parcel against his ribs and keeps walking toward the street.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
@@ -1863,9 +1869,9 @@
       "source_seconds": 9,
       "source_in": 1,
       "frame": "ruined_lodging",
-      "framing": "Wide Li Bai at the ruined timber lodging, bundle on his back, no staff yet. Half the roof is missing; a hanging door remains in its frame. The skiff is still visible at the creek bank behind him. Mossy stairs rise behind the building.",
+      "framing": "Wide Li Bai at the ruined timber lodging, bundle on his back, the same dark-strapped wooden clogs as in the reference, no staff yet. Half the roof is missing; a hanging door remains in its frame. The skiff is still visible at the creek bank behind him. Mossy stairs rise behind the building.",
       "camera": "Measured follow that reveals the ruined roof and the path beyond.",
-      "action": "Li Bai approaches the half-collapsed lodging and pauses beneath the surviving eaves. The boat remains behind.",
+      "action": "Li Bai rests briefly beneath the surviving eaves, letting his shoulders settle after the landing. He then lifts his head toward the creek without picking up any object. The boat remains behind.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
       "continuity_out": "End in the stated action state with natural breathing and a brief editable reaction; do not invent dialogue, props or characters.",
       "visible_speech": []

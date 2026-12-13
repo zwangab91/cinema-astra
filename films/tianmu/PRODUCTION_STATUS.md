@@ -2,6 +2,12 @@
 
 Updated 2026-12-13. This records an actual production pass, not completion of the film.
 
+**Current deliverable:** a labeled 90-second moving rough cut. The 12:30 film remains in production.
+The private project has 125 selected assets: 66 images, 32 Mandarin performances, thirteen moving clips and
+fourteen music sources. All 44 accepted pilot assets remain reusable. Forty-eight images, forty new sound
+sources, 113 new moving sources and three unfinished pilot dialogue shots remain. Fal generation is still
+blocked by exhausted credits; no billing retry is running. The sections below retain the production history.
+
 The 90-second storyboard preview has been exported at 1920×1080, 24 fps with sixteen selected shot images,
 seven generated Mandarin performances, two generated music cues and bilingual review captions. Its picture
 is still imagery and visibly marked **STORYBOARD PREVIEW**. The 10–15 minute moving film is not finished.
@@ -137,6 +143,29 @@ files, hashes and editing commands retained. These are ambience extensions, not 
 The private full-film project has 95 accepted assets and preserves all 44 pilot assets. Forty additional sound
 sources, 78 images, 113 new moving sources and the three unfinished pilot dialogue shots remain. Final sound,
 performance, continuity and continuous-playback review remain outstanding.
+
+## Keyframes through the ascent
+
+A further thirty keyframes are selected, covering the palace departure, inn opening, lake reveal, stream landing
+and mountain ascent through dusk. They used 35 built-in image generations, including five retained corrections:
+an unintended inn toast, an alpine snow peak, an incomplete boat hull, a misplaced lodging and unwanted people
+in the bird cutaway. The selected replacements preserve the intended action, physical setting and cast.
+
+New references use the retained pilot boat and wooden clogs, then carry the found staff into the ascent. Both
+hands are free in the climbing frame because the staff is attached to the bundle. The final ascent image changes
+to cool post-sunset light. A brief rest beneath the ruined lodging's eaves is now explicit in shot B03 and the
+screenplay before Li Bai hears the call from the creek; scene and film durations are unchanged.
+
+All thirty selected files are 1672×941. Original files, exact tool arguments, actual reference hashes, selected
+file hashes and the five correction chains are saved privately. The image tool still reports no backend model
+identity. The ledger now records 77 total image requests, a session usage count rather than a dollar charge.
+These selections remain subject to moving performance and continuity review; the foot-testing source is wider
+than its originally planned insert, so final foot-contact readability must be checked in the motion edit.
+
+The 750-second manifest validates, all three private full-film plans select the same 125 intact assets, and the
+44-asset pilot reuse audit passes. An isolated reconstruction of the editorial manifest matches the saved public
+manifest after aligning six ungenerated shots' framing directions with their refined image descriptions.
+No new fal upload, moving generation or effect generation was attempted during this pass.
 
 Keep the goal active while completing independent editorial work. Once the owner reports adding credits, check
 fal readiness, resume the explicitly rejected finishing work with retained provenance, and continue the full

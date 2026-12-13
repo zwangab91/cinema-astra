@@ -63,6 +63,8 @@ left-to-right until the later geographic transition is established.
 4. Review and select the two final voices and their performances. The same Li Bai voice serves verse and dialogue.
    Use the recorded take as the timing master for T01–T04; a generic silent image-to-video adapter does not prove
    lip synchronization. Verify audio-conditioned performance or a separate synchronization step before dispatch.
+   Runway's selected-audio path takes the picture as a visual reference, not an exact start frame. Check the
+   returned opening pose and composition against the edit; the still alone cannot guarantee them.
 5. Generate the sixteen shots, keeping inputs, selected performances, references, effective model/provider and
    output settings in the attempt ledger. Start with one take each. Inspect motion and cuts before using the
    proposed reserve of **up to four retakes**, each no longer than 12 generated seconds.

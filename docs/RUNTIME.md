@@ -69,6 +69,11 @@ amount in the route's unit; token-based dollar calculations remain estimates. Sp
 selected performance hashes, e.g. `{"synced_audio_hashes":{"speech:D15":"SHA256_OF_SELECTED_AUDIO"}}`. This records
 provenance; it does not prove convincing lip synchronization. Inspect the performance.
 
+Runway's current selected-audio path uses the shot image as `referenceImages[0]` together with
+`referenceAudio`, not `startFrame`. Handoffs mark this as `settings.image_mode: reference`. The image guides
+identity and composition; it does not guarantee the clip's exact opening frame. Upload the image once and use
+its returned asset URL and ID. An exact start frame cannot currently be combined with those references.
+
 Requested settings and measured output properties are recorded separately. A portrait character reference may
 still be useful for a landscape film. Each rendered shot reports its native dimensions, frame rate and duration.
 
@@ -89,6 +94,8 @@ After checking the provider, use `reconcile --job ID --ticket ticket.json` to at
 for a confirmed failure. `--charged AMOUNT` records an actual charge, including zero only when confirmed.
 Otherwise the reservation remains conservative. Known failures need an explicit new `take`; unresolved jobs
 block another submission for that asset. No automatic paid retry or provider fallback occurs.
+For agent/local routes, `resume` retains a known external ticket while waiting for the connector or worker's
+output; it does not poll a direct API. Collect through that provider and use `import` with the same job ID.
 
 ## Render
 
@@ -97,7 +104,8 @@ block another submission for that asset. No automatic paid retry or provider fal
 .venv/bin/cinema-astra render films/tianmu/pilot.json --project work/tianmu-pilot
 ```
 
-The first makes an explicitly named `animatic.mp4` from accepted keyframes, permitting missing temporary audio.
+The first makes an explicitly named and visibly marked `animatic.mp4` from accepted keyframes, permitting
+missing temporary audio. Its report lists every missing speech, music, ambience or effects input.
 The second makes `master.mp4` from accepted moving clips and required audio. Short clips and overlong performances
 are refused; the renderer never pads shots with frozen faces, loops footage or speeds up speech to make it fit.
 

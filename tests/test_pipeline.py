@@ -132,6 +132,8 @@ def test_handoff_requires_selected_audio_hashes(film, tmp_path, fake, media):
     engine = Engine(validate(film), tmp_path, fake)
     results = engine.run(max_new_jobs=3)
     handoff = next(r for r in results if r["state"] == "waiting_for_asset")
+    request = json.loads((tmp_path/"handoffs"/f"{handoff['attempt_id']}.json").read_text())["request"]
+    assert request["settings"]["image_mode"] == "reference"
     with pytest.raises(FilmError, match="exact selected"):
         engine.import_asset(handoff["attempt_id"], media["video"])
     sha = engine.attempts.accepted()["speech:D01"]["sha256"]
@@ -148,6 +150,22 @@ def test_long_performance_stops_dependent_generation(film, tmp_path, fake):
     with pytest.raises(FilmError, match="exceeds its slot"):
         engine.run(["image:frame"])
     assert fake.calls == ["speech:D01"]
+
+
+def test_external_ticket_waits_for_import_without_api_poll(film, tmp_path, fake, media):
+    film["image_model"] = "chatgpt:built-in-image"
+    engine = Engine(validate(film), tmp_path, fake)
+    job_id = engine.run(["image:frame"])[0]["attempt_id"]
+    engine.reconcile(job_id, ticket={"provider": "chatgpt", "id": "known-external-job"})
+
+    def unexpected_poll(*args):
+        raise AssertionError("An external handoff must not use the API collector")
+
+    fake.collect = unexpected_poll
+    assert engine.resume(job_id)["state"] == "running"
+    asset = engine.import_asset(job_id, media["image"], {"source_job_id": "known-external-job"})
+    assert asset["source_job_id"] == "known-external-job"
+    assert engine.resume(job_id)["state"] == "succeeded"
 
 
 def test_reference_hash_change_invalidates_dependents(film, tmp_path, fake):

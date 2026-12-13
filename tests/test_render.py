@@ -31,6 +31,8 @@ def test_final_edit_stems_captions_and_intertitle(film, tmp_path, fake, media):
 
 
 def test_stills_are_only_an_explicit_animatic(film, tmp_path, fake):
+    film["sound"] = [{"id": "missing_room", "path": str(tmp_path/"missing.wav"), "at": 0,
+                      "duration": 1, "track": "ambience", "license": "Unfinished production sound"}]
     plan = validate(film)
     engine = Engine(plan, tmp_path, fake)
     engine.run(["image:frame"])
@@ -39,6 +41,9 @@ def test_stills_are_only_an_explicit_animatic(film, tmp_path, fake):
         render(plan, assets, tmp_path)
     assert render(plan, assets, tmp_path, draft=True, log=lambda _: None).name == "animatic.mp4"
     assert not (tmp_path/"master.mp4").exists()
+    report = json.loads((tmp_path/"animatic-report.json").read_text())
+    assert report["draft_missing_audio"]
+    assert report["missing_audio"] == ["sound:missing_room"]
 
 
 def test_short_video_and_audio_are_refused(film, tmp_path, fake):

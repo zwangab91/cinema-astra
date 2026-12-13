@@ -96,7 +96,8 @@ min_seconds = 4
 max_seconds = 30
 reference_audio = true
 evidence_date = "2026-12-13"
-evidence_source = "Runway connector supports reference audio; timing and performance still require review"
+evidence_source = "Runway connector accepts reference audio with reference images, not an exact start frame; timing and performance still require review"
+transport = { audio_image_mode = "reference" }
 
 [routes."gemini:gemini-3.8-flash-tts"]
 capability = "speech"

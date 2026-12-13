@@ -292,6 +292,7 @@ def validate(data: dict) -> Plan:
                     "source_in": source_in, "used_seconds": duration,
                     "speech": [{"id": x, "offset": speech[x]["at"] - cursor + source_in,
                                 "slot": speech[x]["slot"]} for x in visible]}
+        settings["image_mode"] = route.transport.get("audio_image_mode", "start_frame") if visible else "start_frame"
         for key in ("continuity_in", "continuity_out"):
             if key in row:
                 text(row[key], key)

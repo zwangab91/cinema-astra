@@ -73,7 +73,8 @@ def audio_events(plan: Plan, assets: dict, root: Path, *, draft=False) -> dict[s
             if source_in + duration > meta["duration"] + 0.03:
                 raise FilmError(f"{event['id']}: sound is shorter than the requested edit")
             destination = event.get("track", "effects") if kind == "sound" else track
-            result[destination].append({**event, "path": str(path), "duration": duration, "source_in": source_in})
+            result[destination].append({**event, "asset_id": f"{kind}:{event['id']}", "path": str(path),
+                                        "duration": duration, "source_in": source_in})
     return result
 
 
@@ -114,6 +115,9 @@ def render(plan: Plan, assets: dict, root: Path, *, draft=False, log=print) -> P
             raise FilmError(f"Short clip for {shot['id']}; holding its last frame is not allowed")
         selections.append((shot, inside(root, asset["path"])))
     events = audio_events(plan, assets, root, draft=draft)
+    included_audio = {row["asset_id"] for rows in events.values() for row in rows}
+    missing_audio = [f"{kind}:{row['id']}" for kind in ("speech", "music", "sound")
+                     for row in plan.data.get(kind, []) if f"{kind}:{row['id']}" not in included_audio]
     captions(plan, assets, root)
     segments = []
     cursor = 0
@@ -125,6 +129,10 @@ def render(plan: Plan, assets: dict, root: Path, *, draft=False, log=print) -> P
         else:
             args += ["-ss", str(shot.get("source_in", 0))]
         picture_filter = f"scale={w}:{h}:force_original_aspect_ratio=decrease,pad={w}:{h}:(ow-iw)/2:(oh-ih)/2,setsar=1,fps={fps}"
+        if draft:
+            picture_filter += (f",drawtext=text='STORYBOARD PREVIEW':fontcolor=white@0.8:"
+                               f"fontsize={max(10, round(h/45))}:x=w*0.025:y=h*0.025:"
+                               "box=1:boxcolor=black@0.45:boxborderw=6")
         title_rows = []
         for title in plan.data.get("titles", []):
             start, end = max(0, title["at"]-cursor), min(shot["duration"], title["at"]+title["duration"]-cursor)
@@ -167,7 +175,7 @@ def render(plan: Plan, assets: dict, root: Path, *, draft=False, log=print) -> P
                  "target_seconds": plan.duration, "shots": len(selections),
                  "source_media": {shot["id"]: assets[f"image:{shot['frame']}" if draft else f"video:{shot['id']}"]["media"]
                                   for shot, _ in selections},
-                 "draft_missing_audio": draft and any(f"speech:{x['id']}" not in assets for x in plan.data.get("speech", [])),
+                 "draft_missing_audio": draft and bool(missing_audio), "missing_audio": missing_audio,
                  "sound_review": "pending human listening", "performance_review": "pending human review",
                  "captions": ["subtitles.zh.srt", "subtitles.en.srt"], "mix_peak_limiter": 0.95})
     return target

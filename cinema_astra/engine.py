@@ -48,9 +48,12 @@ class Engine:
         elif job["state"] == "running":
             request = AssetRequest(**job["request"])
             route = Route(**job["route_spec"])
-            receipt = self.adapters.collect(request, route, job)
-            if receipt:
-                self._receipt(job, receipt)
+            # Connector/local jobs are collected by their owning tool or worker, then imported.
+            # A known external ticket must not fall through to an unrelated API transport.
+            if route.execution == "api":
+                receipt = self.adapters.collect(request, route, job)
+                if receipt:
+                    self._receipt(job, receipt)
         elif job["state"] in ("submitting", "outcome_unknown"):
             raise FilmError("Submission outcome is unknown; reconcile the original provider job before resuming")
         self.attempts.checkpoint()

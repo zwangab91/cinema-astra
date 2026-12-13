@@ -4,9 +4,10 @@ A Mandarin dramatic fantasy film inspired by Li Bai's 《梦游天姥吟留别�
 10–15 minutes. Photorealistic CGI joins physical human spaces to an extraordinary dream; dialogue, performance,
 action, and sound carry the film. Only three selected poem excerpts are spoken.
 
-**Development draft.** Durations are editorial targets awaiting a timed table read and animatic. The executable
-pilot accompanies the editorial material. No rendered footage, generated performances, or final score is included
-in Git; the example manifest has generation disabled by default.
+**In production.** A 90-second storyboard preview with timed generated performances has been exported privately;
+moving-shot and sound review remain pending. Full-film durations are still editorial targets. The executable
+pilot accompanies the editorial material. Generated media is excluded from Git, and the example manifest has
+generation disabled by default.
 
 | Read | Purpose |
 | --- | --- |
@@ -15,6 +16,7 @@ in Git; the example manifest has generation disabled by default.
 | [90-second pilot plan](PILOT_PLAN.md) | Farewell → guest room → dream lake; 16 shots, sound direction, assets, acceptance criteria and preliminary video quantities/costs |
 | [Pilot shot worksheet](pilot_shots.csv) | 90 seconds in the cut, 122 planned source seconds including handles, before retakes |
 | [Executable pilot](pilot.json) | Validated scene manifest with image, clip, performance, music and required sound requests |
+| [Production status](PRODUCTION_STATUS.md) | Completed storyboard pass, observed provider constraints, remaining work and resume steps |
 | [Adaptation notes](ADAPTATION_NOTES.md) | Source fidelity, invented material, register, continuity and editorial intention |
 | [Complete source poem](SOURCE_POEM.md) | The full Chinese source text, retained separately from spoken film dialogue |
 
@@ -22,5 +24,6 @@ The [creative brief](../../docs/TIANMU_CREATIVE_BRIEF.md) describes the agreed d
 The [multi-model design](../../docs/PIPELINE_DESIGN.md) explains the architecture; the
 [runtime guide](../../docs/RUNTIME.md) covers the implemented CLI and its remaining production checks.
 
-The next practical step is a timed performance and animatic. The executable dry-run identifies four unpriced
-speaking clips; a complete production budget still needs sound, finishing, review and infrastructure costs.
+The next practical step is the first moving dialogue shot once generation availability is restored. The executable
+dry-run identifies four unpriced speaking clips; a complete production budget still needs sound, finishing,
+review and infrastructure costs.

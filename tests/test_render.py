@@ -3,8 +3,10 @@ import json
 import pytest
 
 from cinema_astra.assets import probe
+from cinema_astra.adapters import Adapters
 from cinema_astra.engine import Engine
 from cinema_astra.plan import validate
+from cinema_astra.plan import AssetRequest
 from cinema_astra.render import render
 from cinema_astra.routes import FilmError
 
@@ -55,3 +57,29 @@ def test_short_video_and_audio_are_refused(film, tmp_path, fake):
     assets["video:T01"]["media"]["duration"] = 1
     with pytest.raises(FilmError, match="Short clip"):
         render(plan, assets, tmp_path)
+
+
+def test_moving_rough_cut_preserves_unaccepted_older_take(film, tmp_path, fake, media):
+    engine = Engine(validate(film), tmp_path, fake)
+    engine.run(max_new_jobs=2)
+    job = next(j for j in engine.attempts.jobs.values() if j["request"]["id"] == "video:T01")
+    receipt = Adapters(tmp_path).save_output(AssetRequest(**job["request"]), job,
+                                           media["video"].read_bytes(), "video/mp4")
+    job["review_file"] = receipt["path"]
+    engine.attempts.waiting(job)
+    film["shots"][0]["take"] = 2
+    engine = Engine(validate(film), tmp_path, fake)
+    assets = engine.review_assets()
+    assert assets["video:T01"]["review_only"]
+    assert not assets["video:T01"]["matches_current_request"]
+    with pytest.raises(FilmError, match="Review-only clip"):
+        render(engine.plan, assets, tmp_path)
+    result = render(engine.plan, assets, tmp_path, rough_cut=True, log=lambda _: None)
+    assert result.name == "rough-cut.mp4" and not (tmp_path/"master.mp4").exists()
+    report = json.loads((tmp_path/"rough-cut-report.json").read_text())
+    assert report["kind"] == "motion_rough_cut" and "T01" in report["review_only_clips"]
+    assert "video:T01" not in engine.attempts.accepted()
+    assert engine.attempts.jobs[job["id"]]["state"] == "waiting_for_asset"
+    (tmp_path/receipt["path"]).write_bytes(b"changed")
+    with pytest.raises(FilmError, match="does not match"):
+        engine.review_assets()

@@ -4,8 +4,9 @@ A Mandarin dramatic fantasy film inspired by Li Bai's 《梦游天姥吟留别�
 10–15 minutes. Photorealistic CGI joins physical human spaces to an extraordinary dream; dialogue, performance,
 action, and sound carry the film. Only three selected poem excerpts are spoken.
 
-**In production.** A 90-second storyboard preview with timed generated performances has been exported privately;
-moving-shot and sound review remain pending. Full-film durations are still editorial targets. The executable
+**In production.** A 90-second moving rough cut with dialogue, score, ambience and Foley now accompanies the
+earlier storyboard preview. Three dialogue shots still need finishing; further fal generation requires an account
+credit top-up. Full-film durations are still editorial targets. The executable
 pilot accompanies the editorial material. Generated media is excluded from Git, and the example manifest has
 generation disabled by default.
 
@@ -25,6 +26,6 @@ The [multi-model design](../../docs/PIPELINE_DESIGN.md) explains the architectur
 [runtime guide](../../docs/RUNTIME.md) covers the implemented CLI and its remaining production checks.
 
 The current video provider is fal.ai, using Seedance 2.5 with image/audio references for visible dialogue and
-image-to-video for other shots. Inspect the first moving performance before expanding generation. The executable
+image-to-video for other shots. All pilot motion sources are retained; thirteen shots are selected for the edit. The executable
 dry-run identifies four unpriced speaking clips; a complete production budget still needs sound, finishing,
 review and infrastructure costs.

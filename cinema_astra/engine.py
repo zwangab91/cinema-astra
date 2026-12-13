@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from .adapters import Adapters
-from .assets import atomic_json, file_hash, inside
+from .assets import atomic_json, file_hash, inside, probe
 from .attempts import Attempts
 from .fal_video import prepare_video
 from .plan import AssetRequest, Plan
@@ -26,6 +26,29 @@ class Engine:
         atomic_json(self.root / "requests.json", {"film_id": self.plan.data["id"], "pending": pending})
         self.attempts.checkpoint()
         return pending
+
+    def review_assets(self):
+        """Use retained moving takes for an explicitly marked rough cut; never accept them."""
+        assets = dict(self.attempts.accepted())
+        for request in self.plan.requests:
+            if request.capability != "video" or request.id in assets:
+                continue
+            candidates = sorted((j for j in self.attempts.jobs.values()
+                                 if j["request"]["id"] == request.id and j.get("review_file")),
+                                key=lambda j: j["created_at"], reverse=True)
+            if not candidates:
+                continue
+            job = candidates[0]
+            receipt = json.loads((self.root / "receipts" / f"{job['id']}.json").read_text())
+            path = inside(self.root, job["review_file"])
+            sha = file_hash(path)
+            if receipt.get("fingerprint") != job["id"] or receipt.get("path") != job["review_file"] or receipt.get("sha256") != sha:
+                raise FilmError("Retained review media does not match its receipt")
+            current = (request.fingerprint(assets) if all(k in assets for k in request.references) else None)
+            assets[request.id] = {"id": request.id, "path": job["review_file"], "sha256": sha,
+                                  "media": probe(path, "video"), "review_only": True,
+                                  "attempt_id": job["id"], "matches_current_request": current == job["id"]}
+        return assets
 
     def _receipt(self, job, receipt):
         if receipt.get("fingerprint") != job["id"]:

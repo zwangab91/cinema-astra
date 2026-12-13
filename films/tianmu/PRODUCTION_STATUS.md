@@ -52,15 +52,37 @@ request-specific pricing and billing rounding were unavailable. Two short transc
 $0.008 reservation. These reservations are separate from the video quotes and are not confirmed charges.
 Account balances, private media locations, upload URLs and job identifiers remain outside Git.
 
-The other fifteen pilot moving shots and eleven planned ambience/Foley inputs are still missing.
-The storyboard report lists missing audio explicitly;
-final rendering continues to require those files and moving video clips. The preview is not evidence of
-successful lip synchronization, oar/water motion or final sound design.
+## Moving pilot continuation
+
+After the owner explicitly resumed the goal, all fifteen remaining pilot motion jobs completed through fal.
+Their combined request estimate was $52.98426 before account discounts: exact for the three reference-mode inputs,
+approximate for the twelve image-to-video inputs. Actual invoice amounts remain unconfirmed. Along with the two
+earlier T01 takes, seventeen Seedance results are retained. No completed job was resubmitted to recover its file.
+
+All eleven planned ambience/Foley sources were generated with `elevenlabs/sound-effects/v3` through fal and
+prepared for the edit. The listed rate was $0.002 per generated second, totaling $0.20 for 100 source seconds.
+Loopable lake ambience was extended for its editorial bed; no video or speech was looped or stretched. Original
+audio, edited files, request provenance and separate dialogue/music/ambience/effects stems are retained.
+
+Source samples from every new shot were inspected for character, costume, props and action progression. Twelve
+new non-speaking shots were selected, bringing the moving selection to thirteen. The three new speaking shots
+remain review-only. T03 changed the friend's indigo outer robe to gray; its corrective request retains the same
+keyframe with explicit costume direction. T02 and T04 require selected-recording synchronization.
+
+The first finishing batch—two Sync 3 passes and the T03 costume retake—was definitively rejected with HTTP 403,
+`balance_exhausted`. None of those three jobs started, and their unused reservations were released. The connected
+fal account needs credits before further uploads or generation. The account's credits panel has been shown;
+there is no automatic retry, account change or purchase.
+
+A 90-second, 1920×1080, 24 fps **MOTION ROUGH CUT** now uses all sixteen moving sources with all planned pilot
+audio present. Its report explicitly identifies T02, T03 and T04 as review-only, including the older T03 take
+while its correction is pending. Rendering a rough cut does not accept these takes or create a final master.
+The full 10–15 minute film remains unfinished.
 
 ## Resume
 
-The active video plan uses fal Seedance 2.5, with the finished second T01 take selected. Review its six-second
-delivery before scaling visible-dialogue work. Do not rerun completed requests to fetch them: original files,
-submission keys and returned job IDs are retained. Reuse accepted images/audio and the finished T01 source.
-Refresh exact request prices and expand the bounded calibration budget only for an intentional production pass.
-Complete Foley and sound review, then test the 90-second scene before expanding production to the full screenplay.
+Keep the goal active while completing independent editorial work. Once the owner reports adding credits, check
+fal readiness, resume the explicitly rejected finishing work with retained provenance, and continue the full
+screenplay. Do not poll account readiness or retry billed generation while the credit block remains unresolved.
+Routine review and correction are authorized and do not require a user checkpoint. Reuse all saved media;
+refresh request estimates for new work and keep charges separate from conservative reservations.

@@ -37,7 +37,10 @@ def main(argv=None):
             cmd.add_argument("--failed", action="store_true")
             cmd.add_argument("--charged", type=float)
         if name == "render":
-            cmd.add_argument("--animatic", action="store_true")
+            mode = cmd.add_mutually_exclusive_group()
+            mode.add_argument("--animatic", action="store_true")
+            mode.add_argument("--rough-cut", action="store_true",
+                              help="Use retained moving review takes with a visible label; does not accept them")
     args = parser.parse_args(argv)
     try:
         if args.command == "routes":
@@ -62,8 +65,9 @@ def main(argv=None):
                         ticket = json.loads(args.ticket.read_text()) if args.ticket else None
                         result = engine.reconcile(args.job, ticket=ticket, failed=args.failed, amount=args.charged)
                     else:
-                        assets = engine.attempts.accepted()
+                        assets = engine.review_assets() if args.rough_cut else engine.attempts.accepted()
                         result = {"file": str(render(plan, assets, args.project, draft=args.animatic,
+                                                     rough_cut=args.rough_cut,
                                                      log=lambda line: print(line, file=sys.stderr)))}
         print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
         return 0

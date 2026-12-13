@@ -147,13 +147,21 @@ output; it does not poll a direct API. Collect through that provider and use `im
 
 ```sh
 .venv/bin/cinema-astra render films/tianmu/pilot.json --project work/tianmu-pilot --animatic
+.venv/bin/cinema-astra render films/tianmu/pilot.json --project work/tianmu-pilot --rough-cut
 .venv/bin/cinema-astra render films/tianmu/pilot.json --project work/tianmu-pilot
 ```
 
 The first makes an explicitly named and visibly marked `animatic.mp4` from accepted keyframes, permitting
 missing temporary audio. Its report lists every missing speech, music, ambience or effects input.
-The second makes `master.mp4` from accepted moving clips and required audio. Short clips and overlong performances
+The second makes `rough-cut.mp4`, visibly marked **MOTION ROUGH CUT**, using accepted clips and retained moving
+review takes. Every shot must have a real moving source. The report identifies review-only clips and whether each
+matches the current request; an older take may remain visible while its correction is pending. Files are checked
+against their retained receipts. This does not accept the takes, submit jobs, or relax final-export requirements.
+Missing temporary audio is listed explicitly. `--animatic` and `--rough-cut` cannot be combined.
+
+The third makes `master.mp4` from accepted moving clips and required audio. Short clips and overlong performances
 are refused; the renderer never pads shots with frozen faces, loops footage or speeds up speech to make it fit.
+Review-only clips cannot be passed off as a final export.
 
 Outputs include Chinese/English dialogue SRTs, bilingual intertitles composed in the picture, four WAV stems
 (`dialogue`, `music`, `ambience`, `effects`), and a measured render report. Native clip audio is removed in favor

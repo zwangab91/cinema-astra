@@ -2,7 +2,8 @@
 
 Updated 2026-12-13. This records an actual production pass, not completion of the film.
 
-**Current deliverable:** a labeled 90-second moving rough cut. The 12:30 film remains in production.
+**Current deliverables:** a labeled 90-second moving rough cut and a 12:30 unfinished story reel containing
+that footage plus 660 seconds of still keyframes. The completed moving film remains in production.
 The private project has 174 selected assets: 115 images, 32 Mandarin performances, thirteen moving clips and
 fourteen music sources. All 44 accepted pilot assets remain reusable. All 114 planned image requests are complete,
 alongside the supplied concept. Forty new sound sources, 113 new moving sources and three unfinished pilot dialogue shots remain. Fal generation is still
@@ -225,6 +226,24 @@ The 113 new Seedance inputs are prepared offline against their selected image an
 24 source-length timed speech guides. They cover 885 source seconds. This preparation made no upload, quote,
 account-readiness or generation request and left the attempt journal and spend ledger unchanged. Fresh pricing
 and durable submission records are still required when funded production resumes.
+
+## Full-length story reel
+
+A separate 12:30 story reel now covers all 130 cuts. It uses 660 seconds of selected still keyframes and the
+existing 90 seconds of pilot motion at 02:35–04:05. The picture continuously identifies the reel as unfinished,
+with separate storyboard/motion labels. T02, T03 and T04 remain explicitly review-only; this export does not
+accept them or substitute stills for the final moving film.
+
+All 32 selected Mandarin performances and fourteen score sources are present, with 32 bilingual caption entries
+and the time-change intertitle. Forty missing sound sources affect 47 planned sound events and are listed in the
+report. Four separate full-length stems, the source selection, file hashes, exact assembly commands, caption
+files and an offline assembly script are retained privately. The pilot's original files and stems are unchanged.
+
+The exported H.264/AAC file measures 750.000 seconds, 18,000 decoded frames, 1920×1080 at 24 fps and 151,567,740
+bytes. Its measured loudness is −25.8 LUFS, range 18.3 LU and true peak −2.8 dBFS; no extra gain adjustment was
+needed. Twenty sampled frames and three full-size caption/intertitle frames were visually checked. Listening,
+pronunciation, continuous acting, synchronization and final picture/sound review remain pending. The moving
+sources are still native 1280×720; the delivery dimensions do not claim native 1080p motion.
 
 Keep the goal active while completing independent editorial work. Once the owner reports adding credits, check
 fal readiness, resume the explicitly rejected finishing work with retained provenance, and continue the full

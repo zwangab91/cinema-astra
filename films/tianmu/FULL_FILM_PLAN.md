@@ -123,7 +123,11 @@ The attempt journal and spend ledger are unchanged; these prepared inputs are no
 
 Final delivery still requires all missing media, natural Mandarin and synchronization review, a continuous
 picture/sound review, subtitle checks, final loudness and frame-count checks, and a playable master with retained
-stems and provenance. Only the pilot motion rough cut is currently playable.
+stems and provenance. The pilot motion rough cut and a separate 12:30 unfinished story reel are now playable.
+The story reel combines 90 seconds of pilot motion with 660 seconds of labeled still keyframes; it is a timing
+and story review export, not the completed moving film. All speech/music sources are included, while its report
+lists the 47 sound events affected by forty missing source files. Its exact 18,000-frame decode and measured
+−2.8 dBFS true peak pass the technical review checks; listening and continuous performance review remain pending.
 
 The current audio edit preserves a 750-second film target. D24 has a two-second slot inside the same three-second
 shot; the final music cue uses 27.5 seconds to fit its returned source and leave the last footsteps exposed.

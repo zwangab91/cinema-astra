@@ -113,6 +113,31 @@ while the balance block remained unresolved.
 
 ## Continuing production
 
+All 32 Mandarin performance sources and all fourteen music sources are now retained. The 25 new speech requests
+keep Charon for Li Bai and Fenrir for the friend, with Orus for the attendant. The new inn, waking and farewell
+lines have individual acting directions. Measured speech totals 77.76 seconds, including 21.32 seconds across
+the three selected poem excerpts; the rest of the film is planned as acted and physical action, not narration.
+
+Every selected recording fits its editorial slot without time stretching. D24's slot increased from 1.6 to 2.0
+seconds inside its unchanged three-second shot. Full-film Chinese and English subtitles now use the measured
+recording durations. This timing check does not establish pronunciation, natural acting or phoneme-level lip
+sync; transcription and listening review remain pending.
+
+The twelve new orchestral sources range from approximately 27.85 to 30.77 seconds. The final cue uses 27.5 seconds
+of its actual source, leaving the last footsteps exposed. One music submission returned HTTP 502 without a task
+ID. Recovery checked recent assets and the eleven known successful charges, then repeated the unchanged request
+once with the connector's default duplicate protection. Its recovered task, original error and final source are
+retained under the same local request. No completed music source was deliberately regenerated.
+
+The 25 speech and twelve music requests use a combined listed 73 Runway credits; actual invoice amounts are not
+independently confirmed. New video and effects still use fal. Its credit block was not retried or bypassed.
+
+Existing loopable inn and lake recordings now also supply exact 80-second and 70-second scene beds, with original
+files, hashes and editing commands retained. These are ambience extensions, not picture or speech loops.
+The private full-film project has 95 accepted assets and preserves all 44 pilot assets. Forty additional sound
+sources, 78 images, 113 new moving sources and the three unfinished pilot dialogue shots remain. Final sound,
+performance, continuity and continuous-playback review remain outstanding.
+
 Keep the goal active while completing independent editorial work. Once the owner reports adding credits, check
 fal readiness, resume the explicitly rejected finishing work with retained provenance, and continue the full
 screenplay. Do not poll account readiness or retry billed generation while the credit block remains unresolved.

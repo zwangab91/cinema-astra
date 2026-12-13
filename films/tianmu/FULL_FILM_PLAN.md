@@ -60,7 +60,9 @@ shoes return on the morning road. The immortal's invitation remains voluntary an
 The table is the baseline beyond the pilot. Since this plan was created, fourteen of its 92 new images have
 been selected: five locations, two characters and seven opening court keyframes. **78 images remain.** Four
 additional image attempts corrected actor leakage, character identity and the parcel's starting state. The
-moving-video, performance and music quantities below have not yet changed.
+moving-video quantities below have not yet changed. All 25 additional speech recordings and twelve music sources
+have since been generated and retained, and the two longer ambience beds are prepared. Listening and performance
+review remain pending. The remaining sound work is forty new source designs.
 
 | Asset | Full plan | Remaining beyond the pilot |
 | --- | ---: | ---: |
@@ -115,3 +117,7 @@ audio, editorial and code preparation can continue within the existing authoriza
 Final delivery still requires all missing media, natural Mandarin and synchronization review, a continuous
 picture/sound review, subtitle checks, final loudness and frame-count checks, and a playable master with retained
 stems and provenance. Only the pilot motion rough cut is currently playable.
+
+The current audio edit preserves a 750-second film target. D24 has a two-second slot inside the same three-second
+shot; the final music cue uses 27.5 seconds to fit its returned source and leave the last footsteps exposed.
+All 32 speech recordings pass measured slot checks. Timed Chinese/English caption files are retained privately.

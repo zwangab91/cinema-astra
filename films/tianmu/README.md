@@ -10,6 +10,10 @@ credit top-up. The full-film manifest now covers 130 cuts in 12:30; durations re
 pilot and full-film plan accompany the editorial material. Generated media is excluded from Git, and the example manifests have
 generation disabled by default.
 
+All 32 Mandarin performance sources and fourteen music sources are now saved, along with fourteen new full-film
+image assets. Timing checks pass; listening, the remaining images, motion, sound effects and final edit remain in
+production. The playable deliverable is still the 90-second pilot rough cut.
+
 | Read | Purpose |
 | --- | --- |
 | [Mandarin screenplay](SCREENPLAY_ZH.md) | Complete 14-scene dramatic draft, with scene durations and stable spoken-line IDs |

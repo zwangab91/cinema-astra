@@ -24,6 +24,7 @@ The [creative brief](../../docs/TIANMU_CREATIVE_BRIEF.md) describes the agreed d
 The [multi-model design](../../docs/PIPELINE_DESIGN.md) explains the architecture; the
 [runtime guide](../../docs/RUNTIME.md) covers the implemented CLI and its remaining production checks.
 
-The next practical step is the first moving dialogue shot once generation availability is restored. The executable
+The current video provider is fal.ai, using Seedance 2.5 with image/audio references for visible dialogue and
+image-to-video for other shots. Inspect the first moving performance before expanding generation. The executable
 dry-run identifies four unpriced speaking clips; a complete production budget still needs sound, finishing,
 review and infrastructure costs.

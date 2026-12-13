@@ -140,7 +140,7 @@ class Attempts:
                            "references": [assets[x] for x in request.references if x in assets]})
         return result
 
-    def begin(self, request: AssetRequest) -> dict:
+    def begin(self, request: AssetRequest, *, execution=None) -> dict:
         assets = self.accepted()
         fingerprint = request.fingerprint(assets)
         existing = self.jobs.get(fingerprint)
@@ -157,9 +157,12 @@ class Attempts:
             raise FilmError(f"{request.id}: reconcile the earlier unresolved attempt before starting a new take")
         self.check_performances(assets)
         route = self.plan.routes[request.route]
+        if execution not in (None, "api", "agent", "local"):
+            raise FilmError("Invalid attempt executor")
         job = {"id": fingerprint, "request": asdict(request), "state": "submitting", "ticket": None,
                "created_at": time.time(), "asset": None,
-               "inputs": {key: assets[key] for key in request.references}, "route_spec": asdict(route)}
+               "inputs": {key: assets[key] for key in request.references}, "route_spec": asdict(route),
+               "execution": execution or route.execution}
         # Intent comes first. A crash before reservation is conservative, not permission to repeat a request.
         self.jobs[fingerprint] = job
         self.save()

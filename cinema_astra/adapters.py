@@ -19,6 +19,7 @@ import wave
 from . import transports as G
 from .transports import Fal
 from .assets import atomic_json, inside
+from .fal_video import bind_video, prepare_video
 from .routes import FilmError
 
 
@@ -73,23 +74,22 @@ class Adapters:
 
     def submit(self, request, route, job):
         self.check_access(route)
-        refs = self.references(job)
         if route.provider == "fal":
-            urls = [self.fal.upload(raw, mime, f"reference-{i}.png") for i, (_, raw, mime) in enumerate(refs)]
             if request.capability == "image":
+                refs = self.references(job)
+                urls = [self.fal.upload(raw, mime, f"reference-{i}.png") for i, (_, raw, mime) in enumerate(refs)]
                 spec = route.transport
                 endpoint = spec["edit"] if urls else spec["t2i"]
                 args = {"prompt": request.prompt, **spec["args"]}
                 if urls:
                     args["image_urls"] = urls
             elif request.capability == "video":
-                spec = route.transport
-                if len(urls) > 1:
-                    raise FilmError("Selected fal route cannot receive secondary character references")
-                endpoint = spec["endpoint"]
-                seconds = request.settings["seconds"]
-                args = {"prompt": request.prompt, spec["frame"]: urls[0],
-                        "duration": str(int(seconds)) if spec["duration"] == "text" else seconds, **spec["args"]}
+                prepared = prepare_video(self.root, request, route, job)
+                urls = {}
+                for field, files in prepared["media_inputs"].items():
+                    urls[field] = [self.fal.upload(inside(self.root, f["path"]).read_bytes(),
+                                                  f["mime_type"], Path(f["path"]).name) for f in files]
+                endpoint, args = prepared["endpoint_id"], bind_video(prepared, urls)
             else:
                 raise FilmError("This fal transport supports images and video")
             ticket = self.fal.submit(endpoint, args)
@@ -100,6 +100,7 @@ class Adapters:
             return {"ticket": {"provider": "fal", "id": ticket["request_id"], **ticket}}
         if route.provider != "gemini":
             raise FilmError(f"No standalone API transport for {route.name}; use its declared handoff")
+        refs = self.references(job)
         if request.capability == "video":
             inputs = [{"type": "image", "mime_type": mime, "data": base64.b64encode(raw).decode()}
                       for _, raw, mime in refs]

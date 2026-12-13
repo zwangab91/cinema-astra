@@ -63,7 +63,7 @@ left-to-right until the later geographic transition is established.
 4. Review and select the two final voices and their performances. The same Li Bai voice serves verse and dialogue.
    Use the recorded take as the timing master for T01–T04; a generic silent image-to-video adapter does not prove
    lip synchronization. Verify audio-conditioned performance or a separate synchronization step before dispatch.
-   Runway's selected-audio path takes the picture as a visual reference, not an exact start frame. Check the
+   The selected fal reference endpoint takes the picture as a visual reference, not an exact start frame. Check the
    returned opening pose and composition against the edit; the still alone cannot guarantee them.
 5. Generate the sixteen shots, keeping inputs, selected performances, references, effective model/provider and
    output settings in the attempt ledger. Start with one take each. Inspect motion and cuts before using the
@@ -104,8 +104,11 @@ at most 48 seconds: **170 generated seconds total**. Recompute if provider durat
 
 These are **video-only planning figures, not a complete pilot budget or a cost-based quality ranking**. The same
 family name through different providers does not establish identical revision, controls, output, or quality.
-Retain the current Gemini route as the provisional implementation baseline; use the same accepted frames and edit
-if a different route is explicitly selected. Neither route has passed this pilot's performance test.
+The owner selected fal Seedance 2.5 for production. The executable plan uses its image-to-video endpoint for
+T05–T16 and `fal:seedance-2.5-reference` for T01–T04, preserving accepted frames and performances. The historical
+122-second figures above compare hypothetical single-route passes; they do not price this mixed-endpoint plan.
+On 2026-12-13, fal quoted the exact eight-second T01 request at $3.71718 list price before account discounts.
+That quote applies only to its verified 720p image/audio inputs and settings, not the entire pilot or other shots.
 
 The complete pre-dispatch estimate must also price: speech auditions and final takes; lip synchronization or
 performance transfer if needed; music; sound assets and their rights; final image handoff usage; review services;
@@ -114,7 +117,7 @@ here, so its 25-request bound is not a $0 line. Local model compute is not autom
 private upload paths do not belong in the public repository.
 
 The executable [pilot.json](pilot.json) accounts for these generation quantities, provider limits and native
-billing units. Its dry-run separately identifies the four unpriced Runway speaking clips. The standalone runtime
+billing units. Its dry-run separately identifies the four reference-mode speaking clips that need current quotes. The standalone runtime
 imports shots and audio, records attempts and spend, checks measured performance fit and renders the cut.
 Required sound recordings and the full production budget still need to be supplied.
 

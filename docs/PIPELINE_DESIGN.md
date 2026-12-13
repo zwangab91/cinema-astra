@@ -15,7 +15,7 @@ Use one scene plan and four independently selectable capabilities:
 | Selection | Purpose | Project preference |
 | --- | --- | --- |
 | `image_model` | Character/location references and shot keyframes | `chatgpt:built-in-image` for agent-assisted work |
-| `clip_model` | Motion and performances from accepted frames | Gemini Omni as a provisional baseline; explicit per-shot exceptions for required capabilities |
+| `clip_model` | Motion and performances from accepted frames | fal Seedance 2.5 for this pilot; explicit reference-mode overrides for visible dialogue |
 | `speech_model` | Stable character voices and selected poetic voiceover | Gemini TTS or a provisioned Qwen3-TTS worker |
 | `music_model` | Editable orchestral cues | A verified Lyria Clip or Pro route |
 
@@ -64,7 +64,8 @@ a tested production result. Current transport and price evidence belong in the r
 | Image | `fal:flux-3.1` | Hosted fal model; distinct from local FLUX.2 klein |
 | Image | `local:flux-2-klein-4b` | Isolated worker based on Cinema; weights/dependencies must be provisioned and pinned |
 | Video | `gemini:gemini-omni-1.2-flash` | Native Interactions request pattern demonstrated in StoryVid |
-| Video | `fal:seedance-2.5` | Existing fal image-to-video request pattern; its current reference adapter has audio off |
+| Video | `fal:seedance-2.5` | US image-to-video endpoint; exact start image, generated audio off |
+| Video | `fal:seedance-2.5-reference` | Live schema verified: image/audio references, timed speech conditioning, direct API or explicit connector handoff; performance review required |
 | Video | `runway:seedance-2.5` | Connector supports image and audio references; agent handoff until standalone API access is verified |
 | Speech | `gemini:gemini-3.8-flash-tts` | Native Gemini speech request pattern |
 | Speech | `runway:gemini-3.8-flash-tts` | Connected Runway speech capability; distinct billing |
@@ -85,6 +86,11 @@ estimates. An agent uses the selected connected tool and returns a receipt with 
 model metadata and source job ID. This is how ChatGPT's built-in image generator participates; a Python program
 cannot directly call that built-in tool as a public API.
 
+An API route can also use `run --handoff` when a connected provider tool is available. This changes the executor,
+not the selected provider/model or asset fingerprint. The attempt records its actual executor so a connector job
+is collected through that connector, even when the route also has a direct API adapter. A connected fal account
+can use its own credits in chat without exposing its API key; standalone execution requires `FAL_KEY`.
+
 **Unattended:** use API adapters and accepted imports. Local workers initially use an explicit handoff, not an
 automatically managed process. Refuse missing handoff work before paid dispatch. Reusing accepted ChatGPT images
 does not require a new ChatGPT session: the later
@@ -100,6 +106,12 @@ A speaking close-up needs a verified path that conditions motion on the selected
 validated synchronization step. A generic image-to-video route is not enough. Include the selected audio hashes
 and timing in the video fingerprint. Connector support for reference audio is a capability claim, not proof of
 convincing acting: review the resulting scene for eyes, listening, expression, timing and mouth movement.
+
+The fal reference route creates a source-length MP3 guide from selected speech, including the source in-point,
+silent handles and any cross-cut trim. It binds that guide to `audio_urls` and the selected stills to `image_urls`.
+The picture is a visual reference, not a promised first frame. The final mix uses original speech recordings.
+API speaking outputs wait for inspection and explicit import; accepting reference audio is not proof of accurate
+Mandarin or lip synchronization. Both the guide's recipe and original performance hashes are retained.
 
 Keep dialogue, score, ambience and effects as editable stems. Use actual audio sample rates and measured durations;
 preserve original subtitle spelling when pronunciation controls alter synthesized text. Music generation supplies

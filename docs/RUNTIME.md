@@ -17,7 +17,7 @@ python -m venv .venv
 ```
 
 `plan` validates references, scene IDs, timing, capabilities and price overrides without network access or media
-files. The pilot has four unpriced Runway speaking clips. Historical Gemini estimates are not current quotes or
+files. The pilot selects fal video and has four unpriced reference-mode speaking clips. Historical model estimates are not current quotes or
 an all-in production budget; sound acquisition, review, storage and upscaling are outside these subtotals.
 
 ## Prepare and budget
@@ -49,6 +49,29 @@ API routes use `GEMINI_API_KEY` or `FAL_KEY` from the execution environment. Nev
 commit them. ChatGPT images and Runway connectors use session-assisted handoffs. Local FLUX/Qwen routes export the
 same protocol for a separately provisioned worker; this package does not download weights or install GPU libraries.
 
+The pilot uses `fal:seedance-2.5` for twelve non-speaking shots and `fal:seedance-2.5-reference` for four
+visible-dialogue shots. They are explicit endpoint variants of the same model family:
+
+| Route | Exact endpoint | Image and audio behavior |
+| --- | --- | --- |
+| `fal:seedance-2.5` | `bytedance/seedance-2.5/us/image-to-video` | One starting image; generated audio off |
+| `fal:seedance-2.5-reference` | `bytedance/seedance-2.5/reference-to-video` | Image references and a timed selected-speech guide; generated speech on when a guide is supplied |
+
+For an authenticated fal connector in chat, use the same route with an explicit handoff:
+
+```sh
+.venv/bin/cinema-astra run /absolute/path/to/private-plan.json --project work/tianmu-pilot \
+  --asset video:T01 --handoff
+```
+
+This needs no workspace API key, but still enforces approval, a dated quote, the native-unit budget and dependency
+hashes. The handoff includes `provider_request.endpoint_id`, native parameters and local `media_inputs` bindings.
+Upload those files using the connected provider's supported method, bind actual returned URLs, and submit once.
+Persist the connector's submission key before dispatch and its returned job handles before polling. Import the
+actual result through the same attempt. The connector may require attachments or hosted URLs for larger inputs;
+do not interpret a local path as a public URL. Without `--handoff`, fal runs through the standalone API and needs
+`FAL_KEY`. Switching executors does not create a second take or let `resume` poll a connector job with an API key.
+
 ```sh
 .venv/bin/cinema-astra run films/tianmu/pilot.json --project work/tianmu-pilot --asset image:li_bai
 ```
@@ -68,6 +91,13 @@ Receipt fields are `reported_model`, `reported_revision`, `source_job_id`, `amou
 amount in the route's unit; token-based dollar calculations remain estimates. Speaking clips must identify the
 selected performance hashes, e.g. `{"synced_audio_hashes":{"speech:D15":"SHA256_OF_SELECTED_AUDIO"}}`. This records
 provenance; it does not prove convincing lip synchronization. Inspect the performance.
+
+Fal speaking clips use `conditioning/<attempt-id>/speech.mp3`, a timed reference generated from the original
+recordings without speeding them up. Short lines receive silence around them to fit the complete source shot;
+lines crossing a cut are trimmed at the source boundary. The guide satisfies the endpoint's minimum audio length.
+Its source hashes, timing recipe and own hash are retained. The editor still mixes the original recordings.
+Direct API speaking results remain `waiting_for_asset` with a `review_file` until an explicit reviewed import
+supplies the performance hashes. This gate prevents a successful API response from being mistaken for good lip sync.
 
 Runway's current selected-audio path uses the shot image as `referenceImages[0]` together with
 `referenceAudio`, not `startFrame`. Handoffs mark this as `settings.image_mode: reference`. The image guides
@@ -94,7 +124,7 @@ After checking the provider, use `reconcile --job ID --ticket ticket.json` to at
 for a confirmed failure. `--charged AMOUNT` records an actual charge, including zero only when confirmed.
 Otherwise the reservation remains conservative. Known failures need an explicit new `take`; unresolved jobs
 block another submission for that asset. No automatic paid retry or provider fallback occurs.
-For agent/local routes, `resume` retains a known external ticket while waiting for the connector or worker's
+For agent/local attempts, including API routes exported with `--handoff`, `resume` retains a known external ticket while waiting for the connector or worker's
 output; it does not poll a direct API. Collect through that provider and use `import` with the same job ID.
 
 ## Render

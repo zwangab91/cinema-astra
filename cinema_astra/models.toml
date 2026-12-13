@@ -86,6 +86,19 @@ per_second = 0.473
 evidence_date = "2026-12-09"
 transport = { endpoint = "bytedance/seedance-2.5/us/image-to-video", frame = "image_url", duration = "text", args = { resolution = "720p", generate_audio = false } }
 
+[routes."fal:seedance-2.5-reference"]
+capability = "video"
+execution = "api"
+native_model = "seedance-2.5"
+unit = "fal_usd"
+max_refs = 30
+min_seconds = 4
+max_seconds = 30
+reference_audio = true
+evidence_date = "2026-12-13"
+evidence_source = "Live fal schema: bytedance/seedance-2.5/reference-to-video accepts image_urls, audio_urls and synchronized speech; output timing and Mandarin performance need review"
+transport = { endpoint = "bytedance/seedance-2.5/reference-to-video", frame = "image_urls", duration = "text", audio_image_mode = "reference", args = { resolution = "720p", generate_audio = true, task = "reference", output_format = "mp4" } }
+
 [routes."runway:seedance-2.5"]
 capability = "video"
 execution = "agent"

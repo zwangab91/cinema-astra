@@ -8,6 +8,7 @@ from pathlib import Path
 from .adapters import Adapters
 from .assets import atomic_json, file_hash, inside
 from .attempts import Attempts
+from .fal_video import prepare_video
 from .plan import AssetRequest, Plan
 from .routes import FilmError, Route
 
@@ -32,6 +33,15 @@ class Engine:
         path = inside(self.root, receipt["path"])
         if file_hash(path) != receipt.get("sha256"):
             raise FilmError("Receipt media hash does not match the file")
+        if job["state"] == "succeeded":
+            return job["asset"]
+        if job["request"]["settings"].get("speech") and not receipt.get("synced_audio_hashes"):
+            # API output is retained for inspection; never infer successful lip sync from submission.
+            job["review_file"] = receipt["path"]
+            self.attempts.waiting(job)
+            self.attempts.ledger.finish(job["id"], receipt.get("amount"),
+                                        confirmed=receipt.get("confirmed", False), state="generated_review_pending")
+            return None
         return self.attempts.complete(job, path, reported_model=receipt.get("reported_model"),
                                      reported_revision=receipt.get("reported_revision"),
                                      amount=receipt.get("amount"), confirmed=receipt.get("confirmed", False),
@@ -50,16 +60,17 @@ class Engine:
             route = Route(**job["route_spec"])
             # Connector/local jobs are collected by their owning tool or worker, then imported.
             # A known external ticket must not fall through to an unrelated API transport.
-            if route.execution == "api":
+            if job.get("execution", route.execution) == "api":
                 receipt = self.adapters.collect(request, route, job)
                 if receipt:
                     self._receipt(job, receipt)
         elif job["state"] in ("submitting", "outcome_unknown"):
             raise FilmError("Submission outcome is unknown; reconcile the original provider job before resuming")
         self.attempts.checkpoint()
-        return {"attempt_id": job_id, "request_id": job["request"]["id"], "state": job["state"]}
+        return {"attempt_id": job_id, "request_id": job["request"]["id"], "state": job["state"],
+                **({"review_file": job["review_file"]} if job.get("review_file") else {})}
 
-    def run(self, selected=None, *, max_new_jobs=1):
+    def run(self, selected=None, *, max_new_jobs=1, handoff=False):
         selected = set(selected or [r.id for r in self.plan.requests])
         unknown = selected - {r.id for r in self.plan.requests}
         if unknown:
@@ -69,7 +80,7 @@ class Engine:
         if self.plan.data.get("execution_mode") == "unattended":
             accepted = self.attempts.accepted()
             required = sorted({r.route for r in self.plan.requests if r.id in selected and r.id not in accepted
-                               and self.plan.routes[r.route].execution != "api"})
+                               and (handoff or self.plan.routes[r.route].execution != "api")})
             if required:
                 raise FilmError(f"Unattended execution requires imported assets for handoff routes: {required}")
         result, started = [], 0
@@ -93,19 +104,23 @@ class Engine:
                 result.append({"request_id": request.id, "state": "ready"})
                 continue
             route = self.plan.routes[request.route]
-            self.adapters.check_access(route)
-            job = self.attempts.begin(request)
+            execution = "agent" if handoff else route.execution
+            if execution == "api":
+                self.adapters.check_access(route)
+            job = self.attempts.begin(request, execution=execution)
             started += 1
             try:
-                if route.execution in ("agent", "local"):
+                if execution in ("agent", "local"):
                     self.attempts.waiting(job)
-                    handoff = {"attempt_id": job["id"], "request": job["request"],
-                               "route": asdict(route), "references": job["inputs"],
+                    payload = {"attempt_id": job["id"], "request": job["request"],
+                               "route": asdict(route), "execution": execution, "references": job["inputs"],
                                "receipt_fields": ["reported_model", "reported_revision", "amount", "confirmed",
                                                   "source_job_id", "synced_audio_hashes"],
                                "note": "Import the actual generated file. Do not claim an unreported model identity."}
+                    if route.provider == "fal" and request.capability == "video":
+                        payload["provider_request"] = prepare_video(self.root, request, route, job)
                     target = self.root / "handoffs" / f"{job['id']}.json"
-                    atomic_json(target, handoff)
+                    atomic_json(target, payload)
                     result.append({"request_id": request.id, "state": "waiting_for_asset", "handoff": str(target),
                                    "attempt_id": job["id"]})
                 else:

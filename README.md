@@ -24,14 +24,17 @@ python -m venv .venv
 .venv/bin/python -m pytest -q
 ```
 
-The standalone CLI validates plans, estimates native billing units, exports image/Runway handoffs, dispatches
+The standalone CLI validates plans, estimates native billing units, exports connector handoffs, dispatches
 Gemini/fal requests, resumes known jobs, imports media, and renders accepted shots with four editable audio stems.
+The current pilot uses fal Seedance 2.5; `--handoff` also lets its API routes use an authenticated chat connector.
 See [the runtime guide](docs/RUNTIME.md) for credentials, imports, resume and rendering.
 
 The executable [pilot](films/tianmu/pilot.json) is 90 seconds, with 16 shots, 21 image requests, seven speech
 performances and two music cues. Its production switch is off and four speaking clips remain unpriced.
 The full film is still in production; the repository does not contain a finished film. Generated media and
 private inputs are ignored by Git. Live provider access and performance quality require production validation.
+One eight-second fal dialogue test has completed; phrase timing still needs correction before it can enter the
+final edit. See the [production status](films/tianmu/PRODUCTION_STATUS.md) for the observed result.
 
 ## Reference implementations
 

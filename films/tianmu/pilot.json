@@ -9,7 +9,7 @@
   "execution_mode": "agent-assisted",
   "visual_style": "cinematic_photoreal",
   "image_model": "chatgpt:built-in-image",
-  "clip_model": "gemini:gemini-omni-1.2-flash",
+  "clip_model": "fal:seedance-2.5",
   "speech_model": "gemini:gemini-3.8-flash-tts",
   "music_model": "gemini:lyria-3-clip-preview",
   "production_approved": false,
@@ -253,7 +253,7 @@
       "visible_speech": [
         "D15"
       ],
-      "model": "runway:seedance-2.5"
+      "model": "fal:seedance-2.5-reference"
     },
     {
       "id": "T02",
@@ -270,7 +270,7 @@
       "visible_speech": [
         "D16"
       ],
-      "model": "runway:seedance-2.5"
+      "model": "fal:seedance-2.5-reference"
     },
     {
       "id": "T03",
@@ -287,7 +287,7 @@
       "visible_speech": [
         "D17"
       ],
-      "model": "runway:seedance-2.5"
+      "model": "fal:seedance-2.5-reference"
     },
     {
       "id": "T04",
@@ -304,7 +304,7 @@
       "visible_speech": [
         "D18"
       ],
-      "model": "runway:seedance-2.5"
+      "model": "fal:seedance-2.5-reference"
     },
     {
       "id": "T05",

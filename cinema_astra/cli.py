@@ -25,6 +25,8 @@ def main(argv=None):
         if name == "run":
             cmd.add_argument("--asset", action="append")
             cmd.add_argument("--max-new-jobs", type=int, default=1)
+            cmd.add_argument("--handoff", action="store_true",
+                             help="Export for an authenticated connector instead of calling the API")
         if name in ("resume", "import", "reconcile"):
             cmd.add_argument("--job", required=True)
         if name == "import":
@@ -50,7 +52,7 @@ def main(argv=None):
                     if args.command == "prepare":
                         result = engine.prepare()
                     elif args.command == "run":
-                        result = engine.run(args.asset, max_new_jobs=args.max_new_jobs)
+                        result = engine.run(args.asset, max_new_jobs=args.max_new_jobs, handoff=args.handoff)
                     elif args.command == "resume":
                         result = engine.resume(args.job)
                     elif args.command == "import":

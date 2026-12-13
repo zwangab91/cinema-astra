@@ -687,120 +687,123 @@
       "id": "forest_wind",
       "references": [
         "gorge_env",
-        "li_bai"
+        "mountain_li",
+        "T11_frame"
       ],
-      "prompt": "Wide storm-dark forest, Li Bai near the left rock wall with staff and bundle. Tall trees bend above him while the ground beneath is not yet rainy. The path ahead leads toward the narrow stone ledge. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide storm-dark forest, Li Bai near the left rock wall with staff and bundle. Tall trees bend above him while the ground beneath is not yet rainy. The path ahead leads toward the narrow stone ledge. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Compose a new forest angle. Use the gorge reference for geology and threatening sky, the portrait for Li Bai and the found branch, and the footwear insert for wooden clogs only. This is the moment BEFORE rainfall: no rain streaks or falling droplets, no sun disk, no warm sunset, no buildings. The tall forest trunks and wind-bent crowns dominate. Exactly one person; brown bundle on his back, staff now in his right hand, both feet safely on the path."
     },
     {
       "id": "flooded_path",
       "references": [
         "gorge_env",
-        "li_bai"
+        "forest_wind"
       ],
-      "prompt": "Over-shoulder Li Bai looking back at the path he used: rising water now fills the gully and carries small branches over the steps. He remains on safe foreground stone with staff and bundle; geography of the retreat is clear. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Over-shoulder Li Bai looking back at the path he used: rising water now fills the gully and carries small branches over the steps. He remains on safe foreground stone with staff and bundle; geography of the retreat is clear. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New over-shoulder camera facing the RETREAT route. Show a clear raised foreground rock where Li Bai is safe and the same path submerged just beyond it. Exactly one person and one staff. No buildings, lanterns, magical glyphs or extra travelers. Cool dark forest light; the earlier sunrise is gone."
     },
     {
       "id": "storm_li",
       "references": [
         "gorge_env",
-        "li_bai"
+        "mountain_li"
       ],
-      "prompt": "Close Li Bai against wet dark rock, listening toward a low resonance inside the mountain. Fine rain begins on his linen and face; staff held low, bundle on his back. Restrained fear with alert eyes, no shouting. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close Li Bai against wet dark rock, listening toward a low resonance inside the mountain. Fine rain begins on his linen and face; staff held low, bundle on his back. Restrained fear with alert eyes, no shouting. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Create a genuinely close chest-up view of the same adult actor. The only background is defocused wet rock and dark forest, not the sunrise scene from the identity reference. His eyes listen toward the reachable ledge. Exactly one person; one staff held below the face, brown bundle on back; no screaming or theatrical gesture."
     },
     {
       "id": "ledge_crossing",
       "references": [
         "gorge_env",
-        "li_bai"
+        "forest_wind"
       ],
-      "prompt": "Wide side view of Li Bai poised to traverse a narrow stone ledge with his back against the cliff. Staff tip reaches ahead; the shoulder-width fissure is visible at the far end. Flooded gully below, wind and first rain, credible foot placement. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide side view of Li Bai poised to traverse a narrow stone ledge with his back against the cliff. Staff tip reaches ahead; the shoulder-width fissure is visible at the far end. Flooded gully below, wind and first rain, credible foot placement. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New side-on full-body view that makes the narrow ledge, his feet and the destination fissure readable together. One person wearing the same wooden clogs; back pressed to solid cliff, hands and staff used for balance. Do not suspend him in midair, enlarge the ledge into a road, or add a bridge. Cold storm light, no buildings or extra people."
     },
     {
       "id": "rain_hand",
       "references": [
         "gorge_env",
-        "li_bai"
+        "scraped_palm"
       ],
-      "prompt": "Close hand braced on rough stone as the first large raindrop touches its back. Gray-beige wet sleeve and tiny superficial palm scrape only partly visible. Natural droplets and skin texture, no glowing marks. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close hand braced on rough stone as the first large raindrop touches its back. Gray-beige wet sleeve and tiny superficial palm scrape only partly visible. Natural droplets and skin texture, no glowing marks. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Extreme close-up of ONE right hand and gray-beige cuff against rough wet rock. Frame the knuckles, thumb and fingertips at natural scale; the existing tiny thumb-base palm scrape is visible only if the angle naturally exposes it. Do not add an injury on the back of the hand. No face, torso, whole person, second hand, staff, writing or glowing markings.",
+      "take": 2
     },
     {
       "id": "water_ledge",
       "references": [
-        "gorge_env",
-        "li_bai"
+        "ledge_crossing"
       ],
-      "prompt": "Medium-wide Li Bai crouched low against the cliff on the same narrow ledge. A shallow sheet of runoff is about to sweep across the ledge before him. Staff anchored and bundle held close, no airborne heroic leap. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium-wide Li Bai crouched low against the cliff on the same narrow ledge. A shallow sheet of runoff is about to sweep across the ledge before him. Staff anchored and bundle held close, no airborne heroic leap. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Preserve the exact cliff, narrow ledge, clothing, wooden clogs and single staff from the reference. Li Bai crouches with a secure low center of gravity; the near runoff is a shallow sheet flowing across stone, not a giant wave through his body. One person and one bundle only. No leaping or magic."
     },
     {
       "id": "narrow_fissure",
       "references": [
         "gorge_env",
-        "li_bai"
+        "forest_wind"
       ],
-      "prompt": "Medium side view inside a shoulder-width rock fissure: Li Bai has turned his brown bundle toward his chest so it can pass, holding his plain staff close along his body. Wet cloth rubs rough stone, feet remain on the narrow floor. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium side view inside a shoulder-width rock fissure: Li Bai has turned his brown bundle toward his chest so it can pass, holding his plain staff close along his body. Wet cloth rubs rough stone, feet remain on the narrow floor. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Compose a new tight side camera within two close wet rock walls. Exactly ONE bundle has been moved from his back to his chest and held there; his back is empty. One wooden staff is held vertically alongside his torso without passing through his body. Same wooden clogs on solid rock. No duplicate backpack, extra limbs, buildings or other people."
     },
     {
       "id": "stone_wall",
       "references": [
         "gorge_env",
-        "li_bai"
+        "narrow_fissure"
       ],
-      "prompt": "Wide roofless stone recess beyond the fissure. Li Bai stands facing an immense unbroken wall, holding the staff; his bundle is still shifted toward his front. Rain and lightning clouds above, wet ground, no visible door seam yet. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide roofless stone recess beyond the fissure. Li Bai stands facing an immense unbroken wall, holding the staff; his bundle is still shifted toward his front. Rain and lightning clouds above, wet ground, no visible door seam yet. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New wide composition inside a roofless stone recess. His only bundle remains against his FRONT, never duplicated on his back. Exactly one person and one intact wooden staff. The wall is natural solid rock, with no visible seam, portal, door hardware, carvings or golden light yet. Storm-blue wet stone and lightning clouds."
     },
     {
       "id": "stone_crouch",
       "references": [
-        "gorge_env",
-        "li_bai"
+        "stone_wall",
+        "narrow_fissure"
       ],
-      "prompt": "Medium Li Bai in the stone recess, starting to crouch near a sheltered rock hollow. His plain staff lies on the ground beside him and his bundle rests against his chest. Falling grit and rain, readable cliff geography. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium Li Bai in the stone recess, starting to crouch near a sheltered rock hollow. His plain staff lies on the ground beside him and his bundle rests against his chest. Falling grit and rain, readable cliff geography. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Keep the same enclosed recess and unbroken stone wall. Exactly one person, one brown bundle against his chest, and one intact staff lying on the wet ground beside him. A shallow rock hollow provides shelter. No portal light or visible doorway yet; no extra possessions."
     },
     {
       "id": "staff_break",
       "references": [
-        "gorge_env"
+        "stone_crouch"
       ],
-      "prompt": "Close wet ground beside the stone recess: one plain wooden staff lies across a small rock, with a falling stone just above it. The staff is ready to break into two believable pieces; no person or blood. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close wet ground beside the stone recess: one plain wooden staff lies across a small rock, with a falling stone just above it. The staff is ready to break into two believable pieces; no person or blood. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Empty ground-level insert: ONLY the same single wooden staff, a small support rock, one descending stone, wet ground and rain. No person, body, hand, foot, face, bundle or other prop appears. The staff is intact in this starting frame and the descending rock is about to strike its middle. Credible physical contact and scale; no writing or magic."
     },
     {
       "id": "gate_opening",
       "references": [
-        "gorge_env",
+        "stone_wall",
         "celestial_env"
       ],
-      "prompt": "Very wide view of the immense stone wall beginning to split along a central seam. Rainwater streams down its surface and wind pushes out through the opening. The dry gold-lit celestial space is only glimpsed through a narrow gap. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Very wide view of the immense stone wall beginning to split along a central seam. Rainwater streams down its surface and wind pushes out through the opening. The dry gold-lit celestial space is only glimpsed through a narrow gap. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Environment-only wide shot, with NO people, hands, faces, silhouettes or belongings. Preserve the immense wet wall and rough recess from the first reference, but introduce a narrow vertical seam of warm light. Through the small opening, only a partial glimpse of the second reference's luminous bridge is visible; most of the celestial world is still concealed. No modern doors, metal hinges, symbols or inscriptions."
     },
     {
       "id": "shelter_li",
       "references": [
-        "gorge_env",
-        "li_bai"
+        "stone_crouch",
+        "mountain_li"
       ],
-      "prompt": "Close Li Bai within the rock hollow, one arm lowered from protecting his head as he prepares to look beyond the shelter. Wet linen, bundle close to his chest, no staff in hand. Lightning has passed; warm reflected light begins to reach his face. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close Li Bai within the rock hollow, one arm lowered from protecting his head as he prepares to look beyond the shelter. Wet linen, bundle close to his chest, no staff in hand. Lightning has passed; warm reflected light begins to reach his face. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Close face-and-shoulders angle of exactly one Li Bai within the established rock hollow. Wet travel linen and the single brown bundle against his chest; his protecting arm lowers naturally. No staff in his hands. Cool storm fill with a new narrow warm reflection from the opening, rather than full sunlight."
     },
     {
       "id": "portal_view",
       "references": [
+        "gate_opening",
         "celestial_env",
-        "li_bai"
+        "forest_wind"
       ],
-      "prompt": "Over-shoulder Li Bai at the parted stone doors, facing the wet bridge and gold-silver terraces under simultaneous sun and moon. He stands small in the physical threshold, bundle back on his shoulders, empty hands; cliff rain contrasts with the clear realm. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Over-shoulder Li Bai at the parted stone doors, facing the wet bridge and gold-silver terraces under simultaneous sun and moon. He stands small in the physical threshold, bundle back on his shoulders, empty hands; cliff rain contrasts with the clear realm. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New rear wide camera inside the dark wet threshold, looking outward. Exactly one small Li Bai stands within the vast opening; his single bundle is back on his shoulders and his hands are empty. No additional travelers. The bright wet bridge and distant gold-silver pavilions follow the established celestial reference. The sun and moon are distinct celestial bodies in one physical sky, not symbols or a graphic overlay."
     },
     {
       "id": "broken_staff",
       "references": [
-        "gorge_env",
-        "li_bai"
+        "portal_view",
+        "staff_break"
       ],
-      "prompt": "Close Li Bai’s hand holding the shorter broken half of the wooden staff beside the open stone doorway. He is about to lean it against the door rock; the brown bundle strap is back on his shoulder. Warm portal light on wet stone. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close Li Bai’s hand holding the shorter broken half of the wooden staff beside the open stone doorway. He is about to lean it against the door rock; the brown bundle strap is back on his shoulder. Warm portal light on wet stone. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Tight hand-and-prop insert at the same wet stone threshold. One natural hand holds ONE shorter broken wooden half, with a rough splintered end and matching bark; the other half is outside the frame. He is about to set this half against the rock. Only sleeve, hand, bundle strap edge, broken wood and wet rock are visible; no full-body portrait or duplicate staff."
     },
     {
       "id": "threshold_step",
       "references": [
-        "celestial_env",
-        "li_bai"
+        "portal_view",
+        "T11_frame",
+        "broken_staff"
       ],
-      "prompt": "Low rear three-quarter of Li Bai at the dripping stone threshold, one wooden clog lifted to cross onto the bridge. Wet robe hem, bundle on back, empty hands. Broken staff is left leaning behind at the door. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Low rear three-quarter of Li Bai at the dripping stone threshold, one wooden clog lifted to cross onto the bridge. Wet robe hem, bundle on back, empty hands. Broken staff is left leaning behind at the door. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Low camera follows the actual step: same dark-strapped wooden clogs, wet linen hem and solid stone contact. The intact staff is gone. Only ONE short broken half remains leaning against the doorway behind him, out of his hands. The bridge lies ahead in warm light; no extra people, limbs or magic footwear."
     },
     {
       "id": "bridge_feet",
@@ -2177,7 +2180,7 @@
       "source_seconds": 7,
       "source_in": 1,
       "frame": "rain_hand",
-      "framing": "Close hand braced on rough stone as the first large raindrop touches its back. Gray-beige wet sleeve and tiny superficial palm scrape only partly visible. Natural droplets and skin texture, no glowing marks.",
+      "framing": "Close hand braced on rough stone as larger raindrops strike its back. Gray-beige wet sleeve; the earlier tiny palm scrape stays hidden from this dorsal angle. Natural droplets and skin texture, no glowing marks.",
       "camera": "Locked tactile insert.",
       "action": "A raindrop lands on the braced hand; more droplets follow, darkening the sleeve.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
@@ -2193,7 +2196,7 @@
       "frame": "water_ledge",
       "framing": "Medium-wide Li Bai crouched low against the cliff on the same narrow ledge. A shallow sheet of runoff is about to sweep across the ledge before him. Staff anchored and bundle held close, no airborne heroic leap.",
       "camera": "Medium-wide held physical action.",
-      "action": "Runoff crosses the ledge. Li Bai lowers his body and waits for it to pass before moving again.",
+      "action": "Runoff crosses the ledge. Li Bai lowers his body, draws his single bundle forward against his chest and waits for the water to pass before moving again.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
       "continuity_out": "End in the stated action state with natural breathing and a brief editable reaction; do not invent dialogue, props or characters.",
       "visible_speech": []
@@ -2207,7 +2210,7 @@
       "frame": "narrow_fissure",
       "framing": "Medium side view inside a shoulder-width rock fissure: Li Bai has turned his brown bundle toward his chest so it can pass, holding his plain staff close along his body. Wet cloth rubs rough stone, feet remain on the narrow floor.",
       "camera": "Close steady follow with rock contacts visible.",
-      "action": "His bundle catches. He retreats half a step, moves it to his chest and squeezes through sideways with the staff.",
+      "action": "Keeping the single bundle at his chest, he edges sideways into the fissure. It catches against the rock; he backs off slightly, turns it edge-on and squeezes through with the staff held close.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
       "continuity_out": "End in the stated action state with natural breathing and a brief editable reaction; do not invent dialogue, props or characters.",
       "visible_speech": []

@@ -3,8 +3,8 @@
 Updated 2026-12-13. This records an actual production pass, not completion of the film.
 
 **Current deliverable:** a labeled 90-second moving rough cut. The 12:30 film remains in production.
-The private project has 125 selected assets: 66 images, 32 Mandarin performances, thirteen moving clips and
-fourteen music sources. All 44 accepted pilot assets remain reusable. Forty-eight images, forty new sound
+The private project has 140 selected assets: 81 images, 32 Mandarin performances, thirteen moving clips and
+fourteen music sources. All 44 accepted pilot assets remain reusable. Thirty-three images, forty new sound
 sources, 113 new moving sources and three unfinished pilot dialogue shots remain. Fal generation is still
 blocked by exhausted credits; no billing retry is running. The sections below retain the production history.
 
@@ -166,6 +166,24 @@ The 750-second manifest validates, all three private full-film plans select the 
 44-asset pilot reuse audit passes. An isolated reconstruction of the editorial manifest matches the saved public
 manifest after aligning six ungenerated shots' framing directions with their refined image descriptions.
 No new fal upload, moving generation or effect generation was attempted during this pass.
+
+## Storm and stone threshold
+
+Fifteen more keyframes now cover the wind, flooded retreat, ledge crossing, narrow fissure, shelter, broken staff
+and opening into the celestial realm. Sixteen image generations include one retained correction, removing
+unrequested buildings and a new hand injury from the rain insert. The selected frames carry the wooden clogs,
+single staff and single bundle through the sequence. The bundle moves forward during the ledge crouch and stays
+against his chest through the fissure and shelter; the screenplay and shot actions now match that progression.
+
+The narrow slit of warm light precedes the full realm reveal. A broken staff half is set down before the crossing,
+leaving Li Bai's hands empty. All fifteen selected images are 1672×941. Exact requests, source originals, reference
+hashes and the correction chain are retained privately. The image ledger records 93 session requests, not dollar
+charges; the backend image model identity remains unreported.
+
+All three private full-film plans select the same 140 intact assets, including all 44 pilot assets. Thirty-three
+image requests remain. The 750-second manifest and its shot worksheet match an isolated reconstruction. No new
+moving footage or effects were generated; the fal credit block remains unresolved. The still selections require
+motion and continuous-playback review before a final film can be delivered.
 
 Keep the goal active while completing independent editorial work. Once the owner reports adding credits, check
 fal readiness, resume the explicitly rejected finishing work with retained provenance, and continue the full

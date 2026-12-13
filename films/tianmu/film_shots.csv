@@ -75,8 +75,8 @@ D102,S08,403,410,7,9,,flooded_path,,Water fills the retreat path and carries bra
 D103,S08,410,417,7,9,,storm_li,,"A low resonance seems to come through the cliff. Li Bai listens, then turns toward the reachable ledge."
 D104,S08,417,425,8,10,,ledge_crossing,,"He crosses sideways with his back against the cliff, placing staff and feet carefully toward the fissure."
 D105,S08,425,430,5,7,,rain_hand,,"A raindrop lands on the braced hand; more droplets follow, darkening the sleeve."
-D106,S08,430,436,6,8,,water_ledge,,Runoff crosses the ledge. Li Bai lowers his body and waits for it to pass before moving again.
-D107,S08,436,444,8,10,,narrow_fissure,,"His bundle catches. He retreats half a step, moves it to his chest and squeezes through sideways with the staff."
+D106,S08,430,436,6,8,,water_ledge,,"Runoff crosses the ledge. Li Bai lowers his body, draws his single bundle forward against his chest and waits for the water to pass before moving again."
+D107,S08,436,444,8,10,,narrow_fissure,,"Keeping the single bundle at his chest, he edges sideways into the fissure. It catches against the rock; he backs off slightly, turns it edge-on and squeezes through with the staff held close."
 D108,S08,444,450,6,8,,stone_wall,,The fissure opens into a recess but a sheer wall blocks the way. Li Bai looks up as lightning illuminates his shadow.
 E01,S09,450,457,7,9,,stone_crouch,,A tremor drops Li Bai to a protective crouch. He lets go of the staff and shelters his head from falling grit.
 E02,S09,457,462,5,7,,staff_break,,A falling rock strikes and breaks the abandoned staff into two pieces.

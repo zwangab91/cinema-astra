@@ -87,10 +87,23 @@ supported settings in the selected tool, then import its actual output:
 ```
 
 Receipt fields are `reported_model`, `reported_revision`, `source_job_id`, `amount`, `confirmed`, and
-`synced_audio_hashes`. Leave unreported identities unknown. Use `confirmed: true` only with the actual charged
-amount in the route's unit; token-based dollar calculations remain estimates. Speaking clips must identify the
+`synced_audio_hashes`, with optional `processing` for finishing. Leave unreported identities unknown. Use
+`confirmed: true` only with the actual charged amount in the route's unit; token-based dollar calculations remain
+estimates. Speaking clips must identify the
 selected performance hashes, e.g. `{"synced_audio_hashes":{"speech:D15":"SHA256_OF_SELECTED_AUDIO"}}`. This records
 provenance; it does not prove convincing lip synchronization. Inspect the performance.
+
+If a retained `review_file` is changed by lip sync, an audio replacement or another finishing operation, the import
+must include a `processing` array. Each step requires `operation`, `tool`, `input_path`, `input_sha256`,
+`output_path` and `output_sha256`. Optional `endpoint_id` and `provider_job_id` identify a paid finishing job;
+`references` contains objects with `path` and `sha256` for its audio or other inputs. All paths resolve inside the
+private project. Retain every referenced file: import verifies its hash, continuity between steps, the original
+review file and the final imported bytes. These records describe completed work; importing them never runs it.
+
+Keep the base generation's `source_job_id` and cost in the receipt. Record finishing charges separately in the
+spend ledger, with durable submission/job records before polling, so finishing does not erase or double-count the
+base generation. This is an explicit reviewed operation, not an automatic paid retry. For T01, the chain is
+Seedance output → Sync 3 using the timed speech guide → FFmpeg audio replacement using the original recording.
 
 Fal speaking clips use `conditioning/<attempt-id>/speech.mp3`, a timed reference generated from the original
 recordings without speeding them up. Short lines receive silence around them to fit the complete source shot;
@@ -98,6 +111,9 @@ lines crossing a cut are trimmed at the source boundary. The guide satisfies the
 Its source hashes, timing recipe and own hash are retained. The editor still mixes the original recordings.
 Direct API speaking results remain `waiting_for_asset` with a `review_file` until an explicit reviewed import
 supplies the performance hashes. This gate prevents a successful API response from being mistaken for good lip sync.
+In the live T01 trial, two Seedance takes changed phrase timing; explicit timestamps in the second prompt did not correct it.
+A separate `fal-ai/sync-lipsync/v3` finishing pass restored the guide's audio timing; the original WAV supplies the
+review mix. This single-shot result does not establish reliable lip synchronization for every shot or speaker.
 
 Runway's current selected-audio path uses the shot image as `referenceImages[0]` together with
 `referenceAudio`, not `startFrame`. Handoffs mark this as `settings.image_mode: reference`. The image guides

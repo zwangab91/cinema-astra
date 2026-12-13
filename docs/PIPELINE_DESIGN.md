@@ -113,6 +113,13 @@ The picture is a visual reference, not a promised first frame. The final mix use
 API speaking outputs wait for inspection and explicit import; accepting reference audio is not proof of accurate
 Mandarin or lip synchronization. Both the guide's recipe and original performance hashes are retained.
 
+The T01 calibration required a separate Sync 3 pass through fal: Seedance's native speech did not preserve the
+selected phrase timing in either of two takes. Treat synchronization as explicit finishing of the existing clip,
+with its own price, job and review; do not silently switch providers or regenerate the scene. An import's
+`processing` chain binds the retained source, finishing outputs and audio references by SHA256 while preserving
+the original generation identity. The final mix uses the original selected recording. This keeps the four model
+selections unchanged and makes any extra paid processing visible.
+
 Keep dialogue, score, ambience and effects as editable stems. Use actual audio sample rates and measured durations;
 preserve original subtitle spelling when pronunciation controls alter synthesized text. Music generation supplies
 cue material, which still needs editorial placement, restrained dynamics, transitions and listening review.

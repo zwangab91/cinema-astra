@@ -45,7 +45,7 @@ class Engine:
         return self.attempts.complete(job, path, reported_model=receipt.get("reported_model"),
                                      reported_revision=receipt.get("reported_revision"),
                                      amount=receipt.get("amount"), confirmed=receipt.get("confirmed", False),
-                                     synced_audio_hashes=receipt.get("synced_audio_hashes"))
+                                     synced_audio_hashes=receipt.get("synced_audio_hashes"), processing=receipt.get("processing"))
 
     def resume(self, job_id):
         job = self.attempts.jobs.get(job_id)
@@ -115,7 +115,7 @@ class Engine:
                     payload = {"attempt_id": job["id"], "request": job["request"],
                                "route": asdict(route), "execution": execution, "references": job["inputs"],
                                "receipt_fields": ["reported_model", "reported_revision", "amount", "confirmed",
-                                                  "source_job_id", "synced_audio_hashes"],
+                                                  "source_job_id", "synced_audio_hashes", "processing"],
                                "note": "Import the actual generated file. Do not claim an unreported model identity."}
                     if route.provider == "fal" and request.capability == "video":
                         payload["provider_request"] = prepare_video(self.root, request, route, job)
@@ -144,7 +144,7 @@ class Engine:
         if not job:
             raise FilmError("Import requires an existing exported attempt ID")
         metadata = dict(metadata or {})
-        allowed = {"reported_model", "reported_revision", "amount", "confirmed", "source_job_id", "synced_audio_hashes"}
+        allowed = {"reported_model", "reported_revision", "amount", "confirmed", "source_job_id", "synced_audio_hashes", "processing"}
         if set(metadata) - allowed:
             raise FilmError(f"Unknown receipt fields: {sorted(set(metadata)-allowed)}")
         if "confirmed" in metadata and type(metadata["confirmed"]) is not bool:

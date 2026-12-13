@@ -7,6 +7,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import tempfile
@@ -42,6 +43,50 @@ def inside(root: Path, relative: str) -> Path:
     if path == root.resolve() or not path.is_relative_to(root.resolve()):
         raise FilmError(f"Asset path is outside the project: {relative}")
     return path
+
+
+def validate_processing(root: Path, source: Path, steps, *, original=None) -> list:
+    """Verify a retained finishing chain; receipts describe work, they never execute it."""
+    if steps is None:
+        steps = []
+    if not isinstance(steps, list):
+        raise FilmError("processing must be a list of finishing steps")
+    final_hash = file_hash(source)
+    previous = file_hash(inside(root, original)) if original else None
+    if not steps:
+        if previous and previous != final_hash:
+            raise FilmError("A changed review file requires its processing chain")
+        return []
+    required = {"operation", "tool", "input_path", "input_sha256", "output_path", "output_sha256"}
+    allowed = required | {"endpoint_id", "provider_job_id", "references"}
+
+    def checked_file(path, sha):
+        if not isinstance(path, str) or not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{64}", sha):
+            raise FilmError("Processing media requires a project path and SHA256")
+        if file_hash(inside(root, path)) != sha:
+            raise FilmError("Processing media changed from its recorded SHA256")
+
+    for step in steps:
+        if not isinstance(step, dict) or set(step) - allowed or required - set(step):
+            raise FilmError("Invalid processing step fields")
+        for field in ("operation", "tool", "endpoint_id", "provider_job_id"):
+            if field in step and (not isinstance(step[field], str) or not step[field].strip()):
+                raise FilmError(f"processing.{field} must be nonempty text")
+        checked_file(step["input_path"], step["input_sha256"])
+        checked_file(step["output_path"], step["output_sha256"])
+        if previous and step["input_sha256"] != previous:
+            raise FilmError("Processing chain does not continue the retained source")
+        references = step.get("references", [])
+        if not isinstance(references, list):
+            raise FilmError("processing.references must be a list")
+        for ref in references:
+            if not isinstance(ref, dict) or set(ref) != {"path", "sha256"}:
+                raise FilmError("Processing references require path and sha256")
+            checked_file(ref["path"], ref["sha256"])
+        previous = step["output_sha256"]
+    if previous != final_hash:
+        raise FilmError("Processing chain does not end at the imported file")
+    return json.loads(json.dumps(steps))
 
 
 @contextmanager

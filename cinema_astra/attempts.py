@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 import time
 
-from .assets import accept_file, atomic_json, file_hash, inside, source_assets
+from .assets import accept_file, atomic_json, file_hash, inside, source_assets, validate_processing
 from .plan import AssetRequest, Plan, digest, number
 from .routes import FilmError
 
@@ -190,7 +190,7 @@ class Attempts:
         self.save()
 
     def complete(self, job: dict, source: Path, *, reported_model=None, reported_revision=None,
-                 amount=None, confirmed=False, synced_audio_hashes=None):
+                 amount=None, confirmed=False, synced_audio_hashes=None, processing=None):
         request = AssetRequest(**job["request"])
         if job["state"] == "succeeded":
             if file_hash(source) != job["asset"]["sha256"]:
@@ -201,9 +201,12 @@ class Attempts:
         needed = {key: job["inputs"][key]["sha256"] for key in request.references if key.startswith("speech:")}
         if needed and synced_audio_hashes != needed:
             raise FilmError("Speaking clip must identify the exact selected performances it was synchronized to")
+        finishing = validate_processing(self.root, source, processing, original=job.get("review_file"))
         asset = accept_file(self.root, source, request, job["id"], reported_model=reported_model,
                             reported_revision=reported_revision, source_job_id=(job.get("ticket") or {}).get("id"),
                             synced_audio_hashes=synced_audio_hashes)
+        if finishing:
+            asset["processing"] = finishing
         self.ledger.finish(job["id"], amount, confirmed=confirmed)
         job.update(state="succeeded", asset=asset)
         job.pop("error", None)

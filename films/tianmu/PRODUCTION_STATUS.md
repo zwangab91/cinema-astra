@@ -26,28 +26,41 @@ reference audio, but not an exact start frame with that audio. The runtime now m
 After correcting that request and uploading the reference image, Runway rejected the first moving shot for
 insufficient credits; no Runway video job was submitted. The owner then selected fal.ai using its separate credits.
 
-One Seedance 2.5 reference-to-video request completed through the connected fal account. It reused the selected
-T01 image and D15 performance, with a source-length timed audio guide. The returned file is approximately
-8.04 seconds, 1280×720, 24 fps, with audio. Its exact request was quoted at $3.71718 list price before account
-discounts; the invoice amount is not independently confirmed. It is a retained review take, not an accepted
-final-edit clip. The other fifteen pilot moving shots remain ungenerated.
+Two Seedance 2.5 reference-to-video requests completed through the connected fal account. Both reused the selected
+T01 image and D15 performance through a source-length timed audio guide. Each returned approximately 8.04 seconds
+at 1280×720, 24 fps, with audio. Each exact request was quoted at $3.71718 list price before account discounts;
+invoice amounts are not independently confirmed. Both original takes are retained.
 
-Sampled frames retain the composition, lantern lighting, seated eyeline and props, with restrained facial motion.
-Signal-level audio analysis found first-phrase activity around 0.78–1.72 seconds, versus 1.91–2.96 seconds in the
-selected guide. Later activity occurs around 3.9–4.8 seconds in both. The supplied timing was therefore not
-preserved closely enough to assume synchronized replacement with the selected recording. These measurements
-do not verify the Mandarin words, voice identity or phoneme-level lip sync. Listening review remains pending.
-The runtime keeps the output in `waiting_for_asset` for explicit review/import rather than accepting it on API
-success. Account balances, private media locations, upload URLs and job identifiers remain outside Git.
+The first take drifted from the friend's indigo outer robe to gray and moved the first phrase earlier. The second
+retained the indigo robe but still changed phrase timing despite explicit prompt timestamps. Independent Mandarin
+transcription matched the words “你留个去处，若有信来” in the selected guide and second take. Its word timestamps placed
+the first phrase approximately 0.78–1.00 seconds early and the second 1.06–1.10 seconds late. ASR timestamps are
+estimates; they do not measure mouth accuracy or acting quality.
 
-The eleven planned ambience/Foley inputs are still missing. The storyboard report lists them explicitly;
+A separate `fal-ai/sync-lipsync/v3` pass used the second take and selected timed guide. Returned audio had 0.9991
+sample correlation with that guide at zero offset, confirming close preservation of its audio timing. Frames
+sampled once per second show the intended speech windows and a quiet reaction afterward, with the indigo robe,
+composition, lantern lighting and props retained. The final source uses the original D15 WAV at the intended
+offset without speeding it up. It is imported as the first moving pilot candidate, with an exact six-second,
+144-frame review cut. Listening review and detailed performance approval remain pending; this is not a guarantee
+of phoneme-level lip synchronization.
+
+The imported asset records both the Seedance source job and the Sync 3 finishing job, hashes of their inputs and
+outputs, and the final audio replacement. Import validates this chain rather than treating the modified file as
+an untouched Seedance output. Sync 3's listed rate is $8/minute; a conservative $8 reservation was retained because
+request-specific pricing and billing rounding were unavailable. Two short transcription checks each retain a
+$0.008 reservation. These reservations are separate from the video quotes and are not confirmed charges.
+Account balances, private media locations, upload URLs and job identifiers remain outside Git.
+
+The other fifteen pilot moving shots and eleven planned ambience/Foley inputs are still missing.
+The storyboard report lists missing audio explicitly;
 final rendering continues to require those files and moving video clips. The preview is not evidence of
 successful lip synchronization, oar/water motion or final sound design.
 
 ## Resume
 
-The active video plan uses fal Seedance 2.5. Review the retained first take and correct its phrase timing or
-validate a separate synchronization step before bulk dialogue generation. Do not rerun the completed request
-to fetch it: its original file, submission key and returned job ID are retained. Reuse accepted images/audio.
+The active video plan uses fal Seedance 2.5, with the finished second T01 take selected. Review its six-second
+delivery before scaling visible-dialogue work. Do not rerun completed requests to fetch them: original files,
+submission keys and returned job IDs are retained. Reuse accepted images/audio and the finished T01 source.
 Refresh exact request prices and expand the bounded calibration budget only for an intentional production pass.
 Complete Foley and sound review, then test the 90-second scene before expanding production to the full screenplay.

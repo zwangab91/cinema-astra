@@ -33,8 +33,9 @@ The executable [pilot](films/tianmu/pilot.json) is 90 seconds, with 16 shots, 21
 performances and two music cues. Its production switch is off and four speaking clips remain unpriced.
 The full film is still in production; the repository does not contain a finished film. Generated media and
 private inputs are ignored by Git. Live provider access and performance quality require production validation.
-One eight-second fal dialogue test has completed; phrase timing still needs correction before it can enter the
-final edit. See the [production status](films/tianmu/PRODUCTION_STATUS.md) for the observed result.
+A six-second dialogue candidate now combines Seedance 2.5 footage, Sync 3 lip-sync finishing and the original
+selected voice recording. Its processing history is retained; listening and performance review remain pending.
+The other fifteen pilot moving shots are still ungenerated. See the [production status](films/tianmu/PRODUCTION_STATUS.md).
 
 ## Reference implementations
 

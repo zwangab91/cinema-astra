@@ -59,6 +59,29 @@ def test_short_video_and_audio_are_refused(film, tmp_path, fake):
         render(plan, assets, tmp_path)
 
 
+def test_flashback_cuts_original_footage_without_a_new_request(film, tmp_path, fake):
+    film["shots"].append({**film["shots"][0], "id": "flashback", "source_shot": "T01",
+                          "duration": 1, "source_in": 2})
+    plan = validate(film)
+    assert [r.id for r in plan.requests if r.capability == "video"] == ["video:T01"]
+    engine = Engine(plan, tmp_path, fake)
+    engine.run(max_new_jobs=2)
+    engine.run()
+    output = render(plan, engine.attempts.accepted(), tmp_path, log=lambda _: None)
+    assert probe(output, "video")["duration"] == pytest.approx(3, abs=1/24)
+    assert fake.calls == ["image:frame", "video:T01"]
+    report = json.loads((tmp_path/"render-report.json").read_text())
+    assert report["reused_shots"]["flashback"] == {
+        "source_shot": "T01", "source_in": 2, "duration": 1,
+        "sha256": engine.attempts.accepted()["video:T01"]["sha256"]}
+    film["shots"][1]["source_in"] = 4
+    with pytest.raises(FilmError, match="source is shorter"):
+        validate(film)
+    film["shots"][1].update(source_in=2, source_shot="flashback")
+    with pytest.raises(FilmError, match="earlier generated shot"):
+        validate(film)
+
+
 def test_moving_rough_cut_preserves_unaccepted_older_take(film, tmp_path, fake, media):
     engine = Engine(validate(film), tmp_path, fake)
     engine.run(max_new_jobs=2)

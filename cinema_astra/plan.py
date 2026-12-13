@@ -81,6 +81,13 @@ class AssetRequest:
             refs.append({"id": key, "sha256": assets[key]["sha256"]})
         return digest({"request": asdict(self), "references": refs, "profile_version": PROFILE_VERSION})
 
+    def timing_key(self, assets: dict) -> str:
+        """Compare old floating-point offsets without rewriting their original fingerprints."""
+        settings = {**self.settings, "speech": [
+            {**line, "offset": round(line["offset"], 9)}
+            for line in self.settings.get("speech", [])]}
+        return replace(self, settings=settings).fingerprint(assets)
+
 
 @dataclass(frozen=True)
 class ImageRequest(AssetRequest):
@@ -260,9 +267,10 @@ def validate(data: dict) -> Plan:
                                      references, take(row), {"aspect_ratio": "16:9", "image_size": "1K"}))
 
     cursor = 0
+    previous_shots = set()
     for row in shots.values():
         fields(row, "id scene_id duration source_seconds source_in frame action framing camera references "
-               "visible_speech continuity_in continuity_out model take", "id scene_id duration frame action framing camera",
+               "visible_speech continuity_in continuity_out model take source_shot", "id scene_id duration frame action framing camera",
                "shot")
         duration = number(row["duration"], "shot.duration", minimum=0.001)
         if abs(duration * delivery["fps"] - round(duration * delivery["fps"])) > 1e-6:
@@ -276,6 +284,22 @@ def validate(data: dict) -> Plan:
         visible = row.get("visible_speech", [])
         if not isinstance(visible, list) or any(not isinstance(x, str) for x in visible) or len(visible) != len(set(visible)) or any(x not in speech for x in visible):
             raise FilmError(f"{row['id']}: visible_speech must name distinct speech events")
+        if "source_shot" in row:
+            source_id = row["source_shot"]
+            if not isinstance(source_id, str) or source_id not in previous_shots or "source_shot" in shots[source_id]:
+                raise FilmError(f"{row['id']}: source_shot must name an earlier generated shot directly")
+            original = shots[source_id]
+            source_length = original.get("source_seconds", original["duration"] + original.get("source_in", 0))
+            if row["frame"] != original["frame"] or seconds != source_length:
+                raise FilmError(f"{row['id']}: reused footage must retain its source frame and source length")
+            if visible or any(key in row for key in ("model", "take", "references")):
+                raise FilmError(f"{row['id']}: reused footage cannot request new generation or visible dialogue")
+            for key in ("action", "framing", "camera", "continuity_in", "continuity_out"):
+                if key in row:
+                    text(row[key], key)
+            previous_shots.add(row["id"])
+            cursor += duration
+            continue
         image_refs = (f"image:{row['frame']}",) + refs(row)
         if len(set(image_refs)) != len(image_refs):
             raise FilmError(f"{row['id']}: first frame must not be repeated as a reference")
@@ -290,7 +314,7 @@ def validate(data: dict) -> Plan:
                 raise FilmError(f"{row['id']}: visible speech {line} does not overlap this shot")
         settings = {"seconds": seconds, "aspect_ratio": "16:9", "resolution": "720p",
                     "source_in": source_in, "used_seconds": duration,
-                    "speech": [{"id": x, "offset": speech[x]["at"] - cursor + source_in,
+                    "speech": [{"id": x, "offset": round(speech[x]["at"] - cursor + source_in, 9),
                                 "slot": speech[x]["slot"]} for x in visible]}
         settings["image_mode"] = ("reference" if route.transport.get("frame") == "image_urls" else
                                   route.transport.get("audio_image_mode", "start_frame") if visible else "start_frame")
@@ -301,6 +325,7 @@ def validate(data: dict) -> Plan:
                             text(row["action"], "action"), row.get("continuity_in", ""), row.get("continuity_out", "")])
         requests.append(VideoRequest(f"video:{row['id']}", route.name, prompt,
                                      image_refs + tuple(f"speech:{x}" for x in visible), take(row), settings))
+        previous_shots.add(row["id"])
         cursor += duration
     for row in speech.values():
         fields(row, "id speaker text caption at slot delivery pronunciation model take", "id speaker text caption at slot delivery",

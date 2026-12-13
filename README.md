@@ -9,7 +9,7 @@ dramatic turns. Speech does not determine every shot's duration.
 ## Film development
 
 - [Tianmu screenplay and pilot package](films/tianmu/README.md): 14-scene Mandarin screenplay targeting 12:30,
-  English captions, source notes, and a 90-second farewell-to-dream pilot with 16 shots.
+  English captions, source notes, a 130-cut full-film manifest and a 90-second farewell-to-dream pilot with 16 shots.
 - [Creative brief](docs/TIANMU_CREATIVE_BRIEF.md): dramatic and visual direction.
 - [Pipeline design](docs/PIPELINE_DESIGN.md): four model routes, asset provenance, resume behavior, and native-unit budgets.
 
@@ -37,6 +37,8 @@ All sixteen pilot shots now have moving footage, assembled into a visibly labele
 dialogue, score, ambience and Foley. Thirteen shots are selected; three speaking shots still require finishing.
 The next fal requests were rejected because the connected account exhausted its credits.
 See the [production status](films/tianmu/PRODUCTION_STATUS.md) for the remaining work and billing evidence.
+The [full-film plan](films/tianmu/FULL_FILM_PLAN.md) preserves all accepted pilot assets and specifies the remaining
+coverage, sound and finishing. Its public manifest also has generation disabled.
 
 ## Reference implementations
 

@@ -6,8 +6,8 @@ action, and sound carry the film. Only three selected poem excerpts are spoken.
 
 **In production.** A 90-second moving rough cut with dialogue, score, ambience and Foley now accompanies the
 earlier storyboard preview. Three dialogue shots still need finishing; further fal generation requires an account
-credit top-up. Full-film durations are still editorial targets. The executable
-pilot accompanies the editorial material. Generated media is excluded from Git, and the example manifest has
+credit top-up. The full-film manifest now covers 130 cuts in 12:30; durations remain editorial targets. The executable
+pilot and full-film plan accompany the editorial material. Generated media is excluded from Git, and the example manifests have
 generation disabled by default.
 
 | Read | Purpose |
@@ -17,6 +17,9 @@ generation disabled by default.
 | [90-second pilot plan](PILOT_PLAN.md) | Farewell → guest room → dream lake; 16 shots, sound direction, assets, acceptance criteria and preliminary video quantities/costs |
 | [Pilot shot worksheet](pilot_shots.csv) | 90 seconds in the cut, 122 planned source seconds including handles, before retakes |
 | [Executable pilot](pilot.json) | Validated scene manifest with image, clip, performance, music and required sound requests |
+| [Full-film production plan](FULL_FILM_PLAN.md) | Complete coverage, pilot reuse, continuity, remaining quantities and cost assumptions |
+| [Executable full film](film.json) | 750-second manifest with 130 cuts, 129 distinct video sources, 32 performances and 14 music cues |
+| [Full-film shot worksheet](film_shots.csv) | Cut in/out points, source lengths, frame references, dialogue and actions |
 | [Production status](PRODUCTION_STATUS.md) | Completed storyboard pass, observed provider constraints, remaining work and resume steps |
 | [Adaptation notes](ADAPTATION_NOTES.md) | Source fidelity, invented material, register, continuity and editorial intention |
 | [Complete source poem](SOURCE_POEM.md) | The full Chinese source text, retained separately from spoken film dialogue |

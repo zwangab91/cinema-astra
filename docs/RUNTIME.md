@@ -20,6 +20,16 @@ python -m venv .venv
 files. The pilot selects fal video and has four unpriced reference-mode speaking clips. Historical model estimates are not current quotes or
 an all-in production budget; sound acquisition, review, storage and upscaling are outside these subtotals.
 
+The complete Tianmu edit is in `films/tianmu/film.json`. A silent flashback may set `source_shot` to an earlier
+generated shot. It must retain that source's frame and source length, use an in-point within the actual media,
+and omit generation overrides and visible dialogue. It creates no new video request; rendering records the
+reused source hash and trim. Reuse chains and forward references are refused.
+
+Moving a scene and its dialogue together preserves local synchronization. Calculated offsets are rounded to
+nanosecond precision. The journal also recognizes older floating-point representations without changing their
+original job IDs, receipt fingerprints or spend entries; a real timing, prompt, take or reference change remains
+a different request.
+
 ## Prepare and budget
 
 Place the approved concept image at `inputs/visual_concept.png`. Its SHA256 is pinned in the plan; other users must

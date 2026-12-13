@@ -1,4 +1,4 @@
-# Tianmu pilot production status
+# Tianmu production status
 
 Updated 2026-12-13. This records an actual production pass, not completion of the film.
 
@@ -80,6 +80,17 @@ while its correction is pending. Rendering a rough cut does not accept these tak
 The full 10–15 minute film remains unfinished.
 
 ## Resume
+
+The complete [full-film manifest](film.json) now validates at 750 seconds, with 130 editorial cuts, 129 distinct
+moving sources, 113 image requests, 32 performances, 14 music cues and 59 sound events. Its 90-second pilot segment
+is placed at 02:35 without changing the local timing or generation inputs. All 44 accepted pilot assets pass the
+full-film reuse check. The one-second celestial flashback reuses A05's actual footage through `source_shot`.
+
+Testing exposed floating-point drift when moving dialogue later in the edit. Offsets now normalize to nanosecond
+precision, with lookup compatibility for old journal entries; original job IDs, receipts and spend records remain
+unchanged. Regression coverage also verifies direct flashback reuse without a new generation. All 46 tests pass.
+The [production plan](FULL_FILM_PLAN.md) records remaining quantities and explicitly provisional cost scenarios.
+These are preparation results; no additional full-film video has been generated.
 
 Keep the goal active while completing independent editorial work. Once the owner reports adding credits, check
 fal readiness, resume the explicitly rejected finishing work with retained provenance, and continue the full

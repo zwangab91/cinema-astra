@@ -1,0 +1,131 @@
+shot,scene,in_seconds,out_seconds,used_seconds,source_seconds,source_shot,frame,visible_lines,action
+A01,S01,0,6,6,8,,court_wide,,Li Bai waits on the mat. Passing footsteps make him listen before he looks up. The chamber has ordinary movement at its far edge.
+A02,S01,6,11,5,7,,court_hems,,Two officials pass the waiting place. Their cloth shoes land with real weight; hems follow the steps.
+A03,S01,11,17,6,8,,court_li,,"Li Bai hears the inner door and raises his gaze, allowing a restrained expectation to reach his eyes."
+A04,S01,17,24,7,9,,court_wide,,"Another official is called through the inner door. Li Bai rises half a pace to make room, then returns to his place."
+A05,S01,24,28,4,6,,court_sleeve,,Li Bai quietly pinches one crease into his sleeve. The fingers hold it a moment.
+A06,S01,28,34,6,8,,court_wide,,The attendant approaches with the folded parcel. Li Bai stands and straightens his collar.
+A07,S01,34,39,5,7,,court_attendant,D01,"The attendant delivers the first message without triumph or apology, then waits."
+A08,S01,39,43,4,6,,court_li,D02,"Li Bai asks a short question, trying to keep his expectation from showing."
+A09,S01,43,49,6,8,,court_attendant,D03,The attendant states the order plainly and begins lowering the parcel.
+A10,S01,49,55,6,8,,court_parcel,,"The parcel touches the table. The attendant opens the cloth to reveal two rolled manuscripts and personal belongings, with no readable writing."
+A11,S01,55,60,5,7,,court_li,D04,"Li Bai looks past the attendant toward the inner door and mentions the remaining scrolls, trailing off."
+A12,S01,60,63,3,5,,court_attendant,D05,The attendant answers with quiet finality and gives Li Bai room.
+A13,S01,63,70,7,9,,court_exit,,"Li Bai gathers the parcel and walks toward the outer door. A sound from the inner door stops his feet briefly, but he does not turn."
+A14,S02,70,77,7,9,,palace_gate,,"Li Bai crosses from shadow into bright daylight, narrows his eyes and settles his grip on the parcel. The attendant stops inside."
+A15,S02,77,81,4,6,,gate_li,D06,"Li Bai turns just enough to dismiss the escort courteously, then faces the road."
+A16,S02,81,88,7,9,,palace_road,,Li Bai walks beside the wall. Approaching hoofbeats make him glance back without fully stopping.
+A17,S02,88,93,5,7,,palace_rider,,"The courier and horse pass into the side gate, which begins closing behind them."
+A18,S02,93,96,3,5,,palace_road,,Li Bai tightens the parcel against his ribs and keeps walking toward the street.
+A19,S02,96,100,4,6,,leaf_water,,One leaf drifts past a timber post as the water carries the story into a later autumn.
+A20,S03,100,106,6,8,,inn_pair,,The friend lifts the warm wine flask from its water vessel and settles opposite Li Bai. Their cups and bundle remain grounded.
+A21,S03,106,110,4,6,,T01_frame,D07,The friend offers more warmed wine with an easy practical glance.
+A22,S03,110,115,5,7,,T02_frame,D08,"Li Bai gently declines, looking toward the road briefly before returning to his friend."
+A23,S03,115,118,3,5,,T03_frame,D09,"The friend asks where the journey will take him, keeping his hand near the flask."
+A24,S03,118,121,3,5,,T02_frame,D10,"Li Bai gives the place name simply, as if the decision should be enough."
+A25,S03,121,125,4,6,,T03_frame,D11,The friend names the mountain with a small sign of recognition.
+A26,S03,125,129,4,6,,T02_frame,D12,Li Bai is surprised that the name is familiar and asks about it.
+A27,S03,129,136,7,9,,T01_frame,D13,The friend gently teases Li Bai for repeating the destination without asking the way. The humor is affectionate.
+A28,S03,136,140,4,6,,T02_frame,,Li Bai gives one brief real laugh and settles his cup near the damp table edge.
+A29,S03,140,145,5,7,,T04_frame,D14,Li Bai answers with quiet humor and lets his fingers leave the cup.
+A30,S03,145,149,4,6,,T05_frame,,The friend moves the cup a little farther from the wet table edge. Li Bai lets him do it.
+A31,S03,149,155,6,8,,T02_frame,,A passing horse draws Li Bai’s eyes toward the inn entrance. He catches himself and returns his attention to his friend.
+T01,S03,155,161,6,8,,T01_frame,D15,"The friend offers to keep a letter for Li Bai, gently but directly. His hands stay near the brown flask. Keep the glance after the line; restrained listening, natural Mandarin mouth motion. One continuous 8-second take. Follow this source-clip timing exactly, matching @Audio1: 0.00-1.85 seconds: the friend listens with mouth closed, breathing naturally; no words yet. 1.90-3.05 seconds: he says only “你留个去处。” in the reference voice and rhythm. 3.05-3.90 seconds: he pauses, mouth at rest, holding the same gentle eyeline. 3.95-4.80 seconds: he says only “若有信来——” and lets the thought hang. 4.80-8.00 seconds: he stops speaking and waits for Li Bai to answer; only subtle listening motion. Do not move the first phrase into the opening silence. The two quoted phrases and their pause are one restrained Mandarin performance, not narration. No cuts or camera movement."
+T02,S03,161,164,3,5,,T02_frame,D16,"Li Bai’s attention sharpens, then he asks whether the letter would come from Chang’an. After the brief question he listens. No broad smile."
+T03,S03,164,167,3,5,,T03_frame,D17,"The friend realizes the hope he has stirred. A small pause, then a quiet “perhaps”; he does not look toward the entrance. The friend wears a deep faded INDIGO BLUE outer robe with a beige inner collar throughout, exactly as the image reference. Preserve the indigo dye and weave in every frame. Keep the restrained worried expression after his brief reply."
+T04,S03,167,173,6,8,,T04_frame,D18,"Li Bai looks down, slides his thumb once along the cup’s rim and quietly asks that the letter be kept here. Stay on him as his friend answers offscreen. End with Li Bai listening."
+T05,S03,173,177,4,6,,T05_frame,,"Li Bai’s hand slides the pale ceramic cup toward his friend. The friend’s hand reaches to receive it. The request for more wine is offscreen. One deliberate transfer, no floating cup."
+T06,S03,177,180,3,5,,T06_frame,,"Later, the friend leads with a lantern and Li Bai follows, carrying the same pale cup in one hand and wearing the travel bundle on his back. They climb two ordinary steps. No speech."
+T07,S04,180,185,5,7,,T07_frame,,"Li Bai places the pale cup on the low bedside table. His worn bundle is already on the floor beside the bed. A gentle ceramic touch, fingers release naturally."
+T08,S04,185,190,5,7,,T08_frame,,"From outside, the friend closes the door; warm lantern light narrows to a slit and vanishes. Li Bai remains beside the bed, then settles."
+T09,S04,190,200,10,12,,T09_frame,,"Later, Li Bai lies fully clothed, gazing at moving shadows, then lets his eyes close. Tiny breath and eyelid movement; no slow-motion stretch. Candle in background is shorter."
+T10,S05,200,205,5,7,,T10_frame,,One drop falls from a rough wooden oar blade and makes a clear expanding ring in moonlit water. Oar remains physically connected to unseen hands.
+T11,S05,205,209,4,6,,T11_frame,,"Wooden clogs shift slightly on damp boards as the small boat rocks. Hem of Li Bai’s grey-beige robe moves with the body. Small real rocking, no exaggerated waves."
+T12,S05,209,216,7,9,,T12_frame,,"Li Bai feels the worn bundle behind him, then scans the unfamiliar mist. His mouth stays closed; the poem is selected voiceover. He holds the oar without yet completing a stroke."
+T13,S05,216,224,8,10,,T13_frame,,"Li Bai makes one complete, physically grounded oar stroke. The wooden skiff turns away from foreground reeds and moves into open lake. Water displacement and oar contact must be credible."
+T14,S05,224,231,7,9,,T14_frame,,"The full moon’s reflection gradually slides ahead along the water as the boat glides. Delicate ripples, coherent reflection, dark mountain silhouettes. No abstract graphic transition."
+T15,S05,231,238,7,9,,T15_frame,,"He lays the oar crosswise on the seat, then leans toward the water’s reflection. His eyes register an unfamiliar shadow before his head begins to rise. Stay with the uncertainty."
+T16,S05,238,245,7,9,,T16_frame,,The current carries Li Bai’s skiff into a broad mountain-shaped shadow that extends across the water. The distant mountains remain partly hidden. End before the full impossible mountain reveal.
+A32,S05,245,253,8,10,,lake_reveal,,The low ridge no longer contains the mountain: a much taller peak emerges through cloud and continues beyond the upper frame. The skiff drifts forward.
+A33,S05,253,259,6,8,,lake_reaction,,"Li Bai looks higher, catches his breath and brings his hands firmly to the gunwales. He does not smile at the spectacle."
+A34,S05,259,264,5,7,,lake_rocking,,"He starts to rise halfway, feels the skiff rock and settles back into a safe seat. The oar stays across the seat."
+A35,S05,264,270,6,8,,stream_approach,,The boat enters the narrower water between banks. Mist parts enough to reveal a landing beside the ruined lodging.
+B01,S06,270,277,7,9,,creek_landing,,The bow gently touches the landing stone. Li Bai leaves the oar in the boat and prepares to step ashore.
+B02,S06,277,283,6,8,,creek_foot,,A wooden clog slips slightly on wet stone; Li Bai steadies himself against the tree before transferring his weight.
+B03,S06,283,290,7,9,,ruined_lodging,,Li Bai approaches the half-collapsed lodging and pauses beneath the surviving eaves. The boat remains behind.
+B04,S06,290,295,5,7,,creek_li,,A distant ape call makes him turn back toward the water and listen to its answering echo.
+B05,S06,295,301,6,8,,creek_boat,,"The skiff rocks gently against the landing stone, still where he left it. The oar has not moved."
+B06,S06,301,307,6,8,,staff_pickup,,"Li Bai picks up the fallen branch and tests it once against the stone, finding a useful walking staff."
+B07,S06,307,313,6,8,,clog_knot,,"He leans the staff against the rock, ties the loose clog binding, then reaches for the staff again."
+B08,S06,313,320,7,9,,first_stairs,,"Li Bai climbs the first few stone stairs, using the staff for balance. The stream recedes below."
+C01,S07,320,328,8,10,,mountain_path,,"Li Bai follows the narrow cliff path, turning his body at its tightest point. Staff tests each new foothold."
+C02,S07,328,334,6,8,,cliff_feet,,The staff tip tests a shallow step; a clog follows only when the support is secure.
+C03,S07,334,340,6,8,,mountain_li,,A long bird call makes Li Bai look up beyond the ridge. His breathing shows effort without theatrical strain.
+C04,S07,340,346,6,8,,cloud_bird,,The distant bird glides across the ridge and disappears into bright cloud.
+C05,S07,346,354,8,10,,sunrise_overlook,,"Li Bai plants his staff, stands securely and watches the sun clear the cloud sea. Light gradually reaches his face."
+C06,S07,354,360,6,8,,flowers_path,,"He parts the flowering branches with one hand and follows the stone turn, keeping the staff in his other hand."
+C07,S07,360,365,5,7,,broken_stairs,,"Li Bai stops at the broken stairs, tests the limit with his staff and decides against crossing."
+C08,S07,365,371,6,8,,path_fork,,"He returns to the marked fork, recognizes the broken twig and chooses the steeper worn ascent."
+C09,S07,371,379,8,10,,climb_hands,,"With the staff secured in his bundle loop, Li Bai climbs using both hands, moving one grip and one foot at a time."
+C10,S07,379,385,6,8,,falling_pebble,,"A small stone tumbles from the ledge, strikes lower rock and disappears into the deep valley."
+C11,S07,385,390,5,7,,scraped_palm,,"Li Bai opens his scraped palm, flexes the fingers once and closes it gently before continuing."
+C12,S07,390,395,5,7,,dusk_overlook,,"He reaches the upper ledge, catches his breath, tightens the bundle and retrieves the staff as the valley darkens."
+D101,S08,395,403,8,10,,forest_wind,,"Wind bends the tree crowns in waves. Li Bai pauses below, sensing the change before rain arrives."
+D102,S08,403,410,7,9,,flooded_path,,Water fills the retreat path and carries branches over the steps. Li Bai realizes he cannot go back.
+D103,S08,410,417,7,9,,storm_li,,"A low resonance seems to come through the cliff. Li Bai listens, then turns toward the reachable ledge."
+D104,S08,417,425,8,10,,ledge_crossing,,"He crosses sideways with his back against the cliff, placing staff and feet carefully toward the fissure."
+D105,S08,425,430,5,7,,rain_hand,,"A raindrop lands on the braced hand; more droplets follow, darkening the sleeve."
+D106,S08,430,436,6,8,,water_ledge,,Runoff crosses the ledge. Li Bai lowers his body and waits for it to pass before moving again.
+D107,S08,436,444,8,10,,narrow_fissure,,"His bundle catches. He retreats half a step, moves it to his chest and squeezes through sideways with the staff."
+D108,S08,444,450,6,8,,stone_wall,,The fissure opens into a recess but a sheer wall blocks the way. Li Bai looks up as lightning illuminates his shadow.
+E01,S09,450,457,7,9,,stone_crouch,,A tremor drops Li Bai to a protective crouch. He lets go of the staff and shelters his head from falling grit.
+E02,S09,457,462,5,7,,staff_break,,A falling rock strikes and breaks the abandoned staff into two pieces.
+E03,S09,462,470,8,10,,gate_opening,,The central seam widens and the huge stone doors begin turning apart. Wind and rainwater rush outward.
+E04,S09,470,476,6,8,,shelter_li,,"Li Bai waits for loose stones to settle, then carefully leans out of the shelter to look."
+E05,S09,476,484,8,10,,portal_view,,"The opening reveals the bridge, terraces and simultaneous sun and moon. Li Bai stays small against the immense space."
+E06,S09,484,489,5,7,,broken_staff,,"He places the broken staff against the door rock, secures the bundle on his back and frees his hands."
+E07,S09,489,495,6,8,,threshold_step,,"At the first distant string tone, Li Bai steps over the dripping threshold onto the bridge."
+F01,S10,495,501,6,8,,bridge_feet,,Wet clogs leave two believable prints as water runs along the bridge’s stone grooves.
+F02,S10,501,509,8,10,,bridge_li,,"Li Bai walks toward the pavilion, noticing the figures and lifted curtains before him."
+F03,S10,509,516,7,9,,pavilion,,The terrace opens in depth as curtains rise in a shared breeze and the robed figures drift lightly between columns.
+F04,S10,516,524,8,10,,phoenix_chariot,,The bird-drawn chariot turns through the distant cloud; its moving wings cast a large passing shadow over the bridge.
+F05,S10,524,530,6,8,,tiger_zither,,"The tiger gently draws one paw across the se strings, making a visible row of strings vibrate while it remains calm."
+F06,S10,530,535,5,7,,celestial_li,,Li Bai follows the unexpected sound and lets out one small spontaneous laugh. His mouth is not speaking words.
+F07,S10,535,543,8,10,,host_approach,,"The host approaches, notices Li Bai’s dripping sleeve and makes room beside her on the dry stone."
+F08,S10,543,548,5,7,,host_hand,,"She offers her open hand toward the dry space, allowing him to choose whether to come closer."
+F09,S10,548,556,8,10,,empty_seat,,"The gathered guests gently make room, revealing an empty place. No one demands a bow."
+F10,S10,556,560,4,6,,celestial_li,,Li Bai instinctively lowers his head and tightens his shoulders as he recognizes the posture of waiting to be admitted.
+F11,S10,560,561,1,6,A05,court_sleeve,,A brief subjective memory of Li Bai pinching his palace sleeve; no supernatural transformation occurs.
+F12,S10,561,566,5,7,,host_waits,,The host waits in the same open posture without pressing him. Her gaze remains kind and steady.
+F13,S10,566,573,7,9,,celestial_hands,,"Li Bai releases the cloth, raises his posture and turns toward the open view beyond the terrace rather than the empty seat."
+F14,S10,573,580,7,9,,terrace_pair,,"The host understands his glance, smiles and leads him along the terrace edge toward the mountain view."
+F15,S10,580,587,7,9,,realm_landscape,,Cloud layers part to reveal distant rivers and mountain ranges beneath the terrace.
+F16,S10,587,591,4,6,,joined_hands,,Li Bai lightly accepts the offered hand while continuing to look at the water far below.
+F17,S10,591,595,4,6,,terrace_pair,,They remain together at the open view. Their sleeves move in the same breeze as a distant chariot passes without interrupting the moment.
+G01,S11,595,601,6,8,,terrace_pair,,A first heartbeat changes Li Bai’s attention. He brings a free hand to his chest; the host turns toward him.
+G02,S11,601,606,5,7,,heart_li,,He feels another heartbeat and tries to understand what is slipping away. The look reaches his eyes before he moves.
+G03,S11,606,612,6,8,,dissolving_palace,,Far columns and roof edges lose solidity into sunlight. The world dissolves without an attack or a collapsing explosion.
+G04,S11,612,618,6,8,,hands_parting,,"Both reach to maintain the light handhold as the terrace gap widens, but their fingertips gradually separate."
+G05,S11,618,622,4,6,,dream_footfall,,Li Bai takes a forward step and the clog finds no solid stone. Cut at the loss of support.
+G06,S11,622,630,8,10,,wake_mat,,"The reaching hand grips the woven mat. Li Bai wakes abruptly and draws one breath, then slowly lets his raised hand lower."
+H01,S12,630,635,5,7,,dawn_room,,Li Bai sits on the mat edge as the paper window gradually brightens. His hand remains pressed to the mat.
+H02,S12,635,638,3,5,,dawn_palm,,He looks at the uninjured palm; there is no trace of the mountain scrape.
+H03,S12,638,641,3,5,,dawn_friend,D21,The friend enters with the pitcher after a gentle knock and speaks without reproach.
+H04,S12,641,645,4,6,,dawn_li,D22,"Li Bai looks toward the ordinary distant hills and says he arrived, still half inside the memory."
+H05,S12,645,648,3,5,,dawn_friend,D23,"The friend asks the place, giving him time to answer."
+H06,S12,648,651,3,5,,dawn_li,D24,Li Bai names the mountain quietly and finally looks back to his friend.
+H07,S12,651,657,6,8,,dawn_pour,,"The friend pours water into the cup from last night, without laughing at the dream."
+H08,S12,657,667,10,12,,dawn_li,P02,"Li Bai speaks the brief verse quietly. He then picks up the cup, lets the water settle, and drinks, releasing his other hand from the mat."
+H09,S12,667,672,5,7,,dawn_friend,D25,"The friend offers a few more days of shelter, watching rather than persuading."
+H10,S12,672,678,6,8,,bundle_tie,,Li Bai turns to his bundle and ties the loose knot as he answers offscreen from this rear angle.
+H11,S12,678,685,7,9,,bundle_friend,,The friend kneels and tucks the loose cloth corner inside while Li Bai holds the bundle steady.
+I01,S13,685,691,6,8,,inn_morning,,A small delivery cart crosses the doorway. Li Bai waits and gives it room before stepping out.
+I02,S13,691,696,5,7,,farewell_friend,D27,The friend steadies the bundle on Li Bai’s shoulder and mentions the remaining wine.
+I03,S13,696,701,5,7,,farewell_li,D28,Li Bai leaves the wine for another visit with a small warm look.
+I04,S13,701,707,6,8,,farewell_friend,D29,The friend’s smile pauses; he asks the unresolved question about Chang’an.
+I05,S13,707,719,12,14,,farewell_li,P03,"Li Bai turns fully to his friend and answers with the final verse, calm and direct. He does not shout or wait for applause."
+I06,S13,719,723,4,6,,farewell_friend,,The friend accepts the answer with a small nod and releases the bundle strap.
+I07,S13,723,730,7,9,,doorway_departure,,Li Bai adjusts the strap and crosses the threshold. The friend follows only as far as the eaves and stays there.
+J01,S14,730,737,7,9,,morning_path,,Li Bai follows the climbing road. Hoofbeats approach from behind; he keeps his gaze on the bend ahead.
+J02,S14,737,743,6,8,,roadside_rider,,"He steps aside and lets the rider pass, then returns to the road without looking back toward the court."
+J03,S14,743,750,7,9,,last_road,,Li Bai continues into the distance. The friend remains under the inn eaves below; wind parts a little cloud over the next bend.

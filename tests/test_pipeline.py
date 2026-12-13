@@ -1,5 +1,5 @@
 import copy
-from dataclasses import asdict
+from dataclasses import asdict, replace
 import json
 
 import pytest
@@ -54,6 +54,42 @@ def test_timeline_changes_do_not_remake_speech(film):
     assert first.fingerprint({}) == later.fingerprint({})
     assert first.prompt == "天母。"
     assert first.settings["original_text"] == "天姥。"
+
+
+def test_scene_move_reuses_legacy_dialogue_without_new_submission(film, tmp_path, fake, media):
+    film["shots"][0].update(model="runway:seedance-2.5", visible_speech=["D01"],
+                            duration=3, source_seconds=4, source_in=1)
+    film["speech"] = [{**line(), "at": .6}]
+    film["prices"] = {"runway:seedance-2.5": {"base": 1, "source": "Test only", "checked_at": "2026-12-13"}}
+    engine = Engine(validate(film), tmp_path, fake)
+    engine.run(["image:frame", "speech:D01"], max_new_jobs=2)
+    request = next(r for r in engine.plan.requests if r.capability == "video")
+    legacy = replace(request, settings={**request.settings, "speech": [
+        {**request.settings["speech"][0], "offset": 1.5999999999999996}]})
+    job = engine.attempts.begin(legacy)
+    engine.attempts.waiting(job)
+    original_id = job["id"]
+    original_request = json.loads(json.dumps(job["request"]))
+
+    # Put the whole scene later in the edit without changing its local performance timing.
+    film["shots"].insert(0, {**film["shots"][0], "id": "prefix", "visible_speech": []})
+    film["speech"][0]["at"] += 3
+    moved = Engine(validate(film), tmp_path, fake)
+    current = next(r for r in moved.plan.requests if r.id == "video:T01")
+    assert current.fingerprint(moved.attempts.accepted()) == request.fingerprint(moved.attempts.accepted())
+    result = moved.run(["video:T01"])
+    assert result[0]["attempt_id"] == original_id
+    assert fake.calls == ["image:frame", "speech:D01"]
+    assert len(moved.attempts.ledger.records) == 3
+    sha = moved.attempts.accepted()["speech:D01"]["sha256"]
+    moved.import_asset(original_id, media["video"], {"synced_audio_hashes": {"speech:D01": sha}})
+    assert moved.run(["video:T01"])[0]["state"] == "cached"
+    assert moved.attempts.accepted()["video:T01"]["fingerprint"] == original_id
+    assert moved.attempts.jobs[original_id]["request"] == original_request
+
+    film["speech"][0]["at"] += .05
+    retimed = Engine(validate(film), tmp_path, fake)
+    assert "video:T01" not in retimed.attempts.accepted()
 
 
 def test_price_change_does_not_remake_image(film):

@@ -44,10 +44,11 @@ class Engine:
             sha = file_hash(path)
             if receipt.get("fingerprint") != job["id"] or receipt.get("path") != job["review_file"] or receipt.get("sha256") != sha:
                 raise FilmError("Retained review media does not match its receipt")
-            current = (request.fingerprint(assets) if all(k in assets for k in request.references) else None)
+            current = (self.attempts.find_attempt(request, assets)
+                       if all(k in assets for k in request.references) else None)
             assets[request.id] = {"id": request.id, "path": job["review_file"], "sha256": sha,
                                   "media": probe(path, "video"), "review_only": True,
-                                  "attempt_id": job["id"], "matches_current_request": current == job["id"]}
+                                  "attempt_id": job["id"], "matches_current_request": bool(current and current["id"] == job["id"])}
         return assets
 
     def _receipt(self, job, receipt):
@@ -118,10 +119,9 @@ class Engine:
             if missing:
                 result.append({"request_id": request.id, "state": "blocked", "blocked_by": missing})
                 continue
-            fingerprint = request.fingerprint(assets)
-            existing = self.attempts.jobs.get(fingerprint)
+            existing = self.attempts.find_attempt(request, assets)
             if existing:
-                result.append(self.resume(fingerprint))
+                result.append(self.resume(existing["id"]))
                 continue
             if started >= max_new_jobs:
                 result.append({"request_id": request.id, "state": "ready"})

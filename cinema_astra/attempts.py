@@ -105,18 +105,36 @@ class Attempts:
     def save(self):
         atomic_json(self.path, self.jobs)
 
+    def find_attempt(self, request: AssetRequest, assets: dict):
+        """Reuse pre-normalization jobs while retaining their receipts, IDs and spend entries."""
+        exact = self.jobs.get(request.fingerprint(assets))
+        if exact or request.capability != "video" or not request.settings.get("speech"):
+            return exact
+        target = request.timing_key(assets)
+        matches = []
+        for job in self.jobs.values():
+            if job["request"]["id"] != request.id:
+                continue
+            previous = AssetRequest(**job["request"])
+            if previous.timing_key(job["inputs"]) == target:
+                if previous.fingerprint(job["inputs"]) != job["id"]:
+                    raise FilmError("Original job inputs no longer match its fingerprint")
+                matches.append(job)
+        if len(matches) > 1:
+            raise FilmError(f"{request.id}: multiple equivalent legacy attempts; reconcile before reuse")
+        return matches[0] if matches else None
+
     def accepted(self) -> dict:
         """Only recursively current, intact assets are reusable; old attempts stay in the journal."""
         assets = source_assets(self.root, self.plan)
         for request in self.plan.requests:
             if any(ref not in assets for ref in request.references):
                 continue
-            fp = request.fingerprint(assets)
-            job = self.jobs.get(fp)
+            job = self.find_attempt(request, assets)
             if not job or job.get("state") != "succeeded":
                 continue
             asset = job.get("asset") or {}
-            if asset.get("fingerprint") != fp or asset.get("requested_route") != request.route:
+            if asset.get("fingerprint") != job["id"] or asset.get("requested_route") != request.route:
                 raise FilmError(f"Corrupt accepted asset metadata for {request.id}")
             path = inside(self.root, asset["path"])
             if not path.is_file() or file_hash(path) != asset["sha256"]:
@@ -131,8 +149,9 @@ class Attempts:
             if request.id in assets:
                 continue
             route = self.plan.routes[request.route]
+            existing = None if missing else self.find_attempt(request, assets)
             result.append({"request": asdict(request), "capability": request.capability,
-                           "fingerprint": None if missing else request.fingerprint(assets),
+                           "fingerprint": None if missing else existing["id"] if existing else request.fingerprint(assets),
                            "execution": route.execution, "unit": route.unit,
                            "estimate": route.estimate(request.settings.get("seconds", 0),
                                                        sum(x.startswith("image:") for x in request.references)),
@@ -143,7 +162,7 @@ class Attempts:
     def begin(self, request: AssetRequest, *, execution=None) -> dict:
         assets = self.accepted()
         fingerprint = request.fingerprint(assets)
-        existing = self.jobs.get(fingerprint)
+        existing = self.find_attempt(request, assets)
         if existing:
             if existing["state"] in ("submitting", "outcome_unknown"):
                 raise FilmError(f"{request.id}: previous submission outcome unknown; reconcile it before another take")
@@ -226,7 +245,7 @@ class Attempts:
         for i, shot in enumerate(self.plan.data["shots"], 1):
             shots.append({"id": shot["id"], "index": i, "title": shot["action"], "durationSec": shot["duration"],
                           "keyframeImage": accepted.get(f"image:{shot['frame']}", {}).get("path"),
-                          "videoClipUrl": accepted.get(f"video:{shot['id']}", {}).get("path")})
+                          "videoClipUrl": accepted.get(f"video:{shot.get('source_shot', shot['id'])}", {}).get("path")})
         return {"id": self.plan.data["id"], "title": self.plan.data["title"],
                 "nativeTitle": self.plan.data.get("native_title", self.plan.data["title"]),
                 "language": self.plan.data.get("language", "zh"), "storyMode": "dramatic_film",

@@ -109,8 +109,9 @@ def render(plan: Plan, assets: dict, root: Path, *, draft=False, rough_cut=False
     work.mkdir(exist_ok=True)
     # Validate every dependency before starting an expensive encode.
     selections = []
+    selected_assets = {}
     for shot in plan.data["shots"]:
-        asset = assets.get(f"image:{shot['frame']}" if draft else f"video:{shot['id']}")
+        asset = assets.get(f"image:{shot['frame']}" if draft else f"video:{shot.get('source_shot', shot['id'])}")
         if not asset:
             raise FilmError(f"Missing {'keyframe' if draft else 'clip'} for {shot['id']}")
         if asset.get("review_only") and not rough_cut:
@@ -118,6 +119,7 @@ def render(plan: Plan, assets: dict, root: Path, *, draft=False, rough_cut=False
         if not draft and asset["media"]["duration"] + 1/60 < shot.get("source_in", 0) + shot["duration"]:
             raise FilmError(f"Short clip for {shot['id']}; holding its last frame is not allowed")
         selections.append((shot, inside(root, asset["path"])))
+        selected_assets[shot["id"]] = asset
     events = audio_events(plan, assets, root, draft=draft or rough_cut)
     included_audio = {row["asset_id"] for rows in events.values() for row in rows}
     missing_audio = [f"{kind}:{row['id']}" for kind in ("speech", "music", "sound")
@@ -178,12 +180,16 @@ def render(plan: Plan, assets: dict, root: Path, *, draft=False, rough_cut=False
     atomic_json(root / ("animatic-report.json" if draft else "rough-cut-report.json" if rough_cut else "render-report.json"),
                 {"kind": "animatic" if draft else "motion_rough_cut" if rough_cut else "film", "file": target.name, "media": measured,
                  "target_seconds": plan.duration, "shots": len(selections),
-                 "source_media": {shot["id"]: assets[f"image:{shot['frame']}" if draft else f"video:{shot['id']}"]["media"]
+                 "source_media": {shot["id"]: selected_assets[shot["id"]]["media"]
                                   for shot, _ in selections},
+                 "reused_shots": {shot["id"]: {"source_shot": shot["source_shot"],
+                                              "sha256": selected_assets[shot["id"]]["sha256"],
+                                              "source_in": shot.get("source_in", 0), "duration": shot["duration"]}
+                                  for shot, _ in selections if "source_shot" in shot},
                  "draft_missing_audio": (draft or rough_cut) and bool(missing_audio), "missing_audio": missing_audio,
-                 "review_only_clips": {shot["id"]: {key: assets[f"video:{shot['id']}"][key]
+                 "review_only_clips": {shot["id"]: {key: selected_assets[shot["id"]][key]
                                                    for key in ("attempt_id", "sha256", "matches_current_request")}
-                                       for shot, _ in selections if not draft and assets[f"video:{shot['id']}"].get("review_only")},
+                                       for shot, _ in selections if not draft and selected_assets[shot["id"]].get("review_only")},
                  "sound_review": "pending human listening", "performance_review": "pending human review",
                  "captions": ["subtitles.zh.srt", "subtitles.en.srt"], "mix_peak_limiter": 0.95})
     return target

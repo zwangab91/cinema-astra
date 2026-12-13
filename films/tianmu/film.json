@@ -356,14 +356,16 @@
         "concept",
         "mountain_env"
       ],
-      "prompt": "A storm-dark forest gorge with a flooded path behind and a narrow traversable stone ledge along the left cliff. A shoulder-width fissure at the ledge end leads into a small roofless stone recess. Wet physically detailed rock, wind-driven trees and heavy natural clouds. No people or luminous runes. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "A storm-dark forest gorge with a flooded path behind and a narrow traversable stone ledge along the left cliff. A shoulder-width fissure at the ledge end leads into a small roofless stone recess. Wet physically detailed rock, wind-driven trees and heavy natural clouds. No people or luminous runes. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos.",
+      "take": 2
     },
     {
       "id": "celestial_env",
       "references": [
         "concept"
       ],
-      "prompt": "A tangible Chinese celestial realm beyond enormous parted stone doors: a wet stone bridge leads to open gold-and-silver terraces and silk-curtained pavilions suspended above deep clouds. Sun and moon share the distant sky; warm directional sun lights pale stone while cool sky fills the shadows. Vast scale, traditional architecture, no neon or abstract geometry. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "A tangible Chinese celestial realm beyond enormous parted stone doors: a wet stone bridge leads to open gold-and-silver terraces and silk-curtained pavilions suspended above deep clouds. Sun and moon share the distant sky; warm directional sun lights pale stone while cool sky fills the shadows. Vast scale, traditional architecture, no neon or abstract geometry. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Empty location reference: remove all people, including the foreground traveler and distant figures. Architecture, bridge, water, landscape and sky only.",
+      "take": 2
     },
     {
       "id": "attendant",
@@ -377,7 +379,8 @@
       "references": [
         "celestial_env"
       ],
-      "prompt": "Character reference: an adult Chinese celestial host with an oval natural face, calm attentive dark eyes, high simple black bun and a small pale jade hairpin. Ivory and pale-silver layered silk moves gently in the terrace breeze; clothing is fully opaque and practical in its drape. Full-length three-quarter view, bare hands relaxed, no crown, weapon or glowing eyes. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Character reference: a new adult Chinese WOMAN, approximately thirty years old, the female celestial host with an oval natural face, calm attentive dark eyes, high simple black bun and a small pale jade hairpin. Ivory and pale-silver layered silk moves gently in the terrace breeze; clothing is fully opaque and practical in its drape. Full-length three-quarter view, bare hands relaxed, no crown, weapon or glowing eyes. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Use the location reference only for architecture and lighting. She is a distinct new female character, not Li Bai or a feminine version of him. She has no beard or moustache. Show only her, full-length with a clearly visible face, relaxed hands and natural skin texture.",
+      "take": 2
     },
     {
       "id": "court_wide",
@@ -426,7 +429,8 @@
         "li_bai",
         "attendant"
       ],
-      "prompt": "Close table insert: the attendant’s vermilion cuffs hold a folded cloth parcel just above the low dark wooden table. Li Bai’s pale-gray sleeve enters from left. Two rolled manuscripts and small old personal belongings are concealed inside, no readable text. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close table insert: the attendant’s vermilion cuffs hold a folded cloth parcel just above the low dark wooden table. Li Bai’s pale-gray sleeve enters from left. Two rolled manuscripts and small old personal belongings are concealed inside, no readable text. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos.",
+      "take": 2
     },
     {
       "id": "court_exit",

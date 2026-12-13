@@ -92,6 +92,27 @@ unchanged. Regression coverage also verifies direct flashback reuse without a ne
 The [production plan](FULL_FILM_PLAN.md) records remaining quantities and explicitly provisional cost scenarios.
 These are preparation results; no additional full-film video has been generated.
 
+## Full-film image production
+
+Image work continued independently of the fal credit block using ChatGPT's built-in generator. Fourteen new
+assets are selected: the palace, creek, mountain, storm gorge and celestial location references; the attendant
+and female celestial host; and seven keyframes covering the opening court scene. These are still images, not
+additional moving footage.
+
+Eighteen new image generations include four retained corrections. The storm and celestial references were
+cleaned of unwanted actors; the celestial host received an explicit distinct female identity after an incorrect
+first result; and the parcel was closed so its manuscripts can be revealed during the moving action. Original
+outputs, corrected files, reference hashes, tool directions and image-edit processing chains are retained.
+The tool still reports no backend model identity.
+
+The selected new images are 1672×941. Identity, wardrobe, screen direction, location geometry, hands and prop
+state were inspected. The private full-film project now reuses 58 accepted assets, including all 44 from the
+pilot; 78 planned image requests remain. The image ledger records 42 total session requests, including earlier
+and current corrections. These counts are not dollar charges. No further fal upload or generation was attempted
+while the balance block remained unresolved.
+
+## Continuing production
+
 Keep the goal active while completing independent editorial work. Once the owner reports adding credits, check
 fal readiness, resume the explicitly rejected finishing work with retained provenance, and continue the full
 screenplay. Do not poll account readiness or retry billed generation while the credit block remains unresolved.

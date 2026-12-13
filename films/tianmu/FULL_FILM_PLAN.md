@@ -57,6 +57,11 @@ shoes return on the morning road. The immortal's invitation remains voluntary an
 
 ## Remaining production quantities
 
+The table is the baseline beyond the pilot. Since this plan was created, fourteen of its 92 new images have
+been selected: five locations, two characters and seven opening court keyframes. **78 images remain.** Four
+additional image attempts corrected actor leakage, character identity and the parcel's starting state. The
+moving-video, performance and music quantities below have not yet changed.
+
 | Asset | Full plan | Remaining beyond the pilot |
 | --- | ---: | ---: |
 | Generated reference/keyframe images | 113 | 92 |

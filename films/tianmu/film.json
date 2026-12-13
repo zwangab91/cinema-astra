@@ -966,121 +966,114 @@
     {
       "id": "dawn_room",
       "references": [
-        "room",
-        "li_bai",
+        "T08_frame",
+        "wake_mat",
         "friend"
       ],
-      "prompt": "Wide established guest room at pale dawn, same bed and near bedside cup, brown bundle on floor, rear-right door. Li Bai sits on the mat edge; friend in indigo is just outside with a plain water pitcher. Dry linen, no mountain injuries, no celestial objects. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide established guest room at pale dawn, same bed and near bedside cup, brown bundle on floor, rear-right door. Li Bai sits on the mat edge; friend in indigo is just outside with a plain water pitcher. Dry linen, no mountain injuries, no celestial objects. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Use the exact room geography from the first reference: low woven bed along the LEFT wall, pillow at its far end, small bedside table at its NEAR end, ONE pale ceramic cup on that table, ONE brown bundle on the floor beside the bed, lattice window in the back wall and door at rear RIGHT. Change night to pale natural dawn with no visible moon, lantern glow or fantasy sky. Li Bai in dry gray-beige linen sits on the bed edge; no bundle on his body, no dream clogs or staff. The same indigo-robed friend stands just outside the partly open rear-right door holding ONE plain water pitcher, not his wine flask. Exactly two adults, ordinary quiet room."
     },
     {
       "id": "dawn_palm",
       "references": [
-        "room",
-        "li_bai"
+        "wake_mat"
       ],
-      "prompt": "Close Li Bai’s open hand resting on the woven mat at dawn. The palm is uninjured: the mountain scrape has vanished. Dry gray-beige sleeve, tactile straw, soft light through the same paper window. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close Li Bai’s open hand resting on the woven mat at dawn. The palm is uninjured: the mountain scrape has vanished. Dry gray-beige sleeve, tactile straw, soft light through the same paper window. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. True macro insert of ONE open human palm resting palm-up on the established woven mat. The wrist emerges from dry gray-beige linen. Skin is completely uninjured: NO cuts, red scratches, scar, glowing mark or dirt from the dream. No face, full body, second hand, staff, cup or fantasy object. Quiet pale dawn side light and tactile straw weave."
     },
     {
       "id": "dawn_friend",
       "references": [
-        "room",
+        "dawn_room",
         "friend"
       ],
-      "prompt": "Medium close the friend in the established guest room at dawn, faded indigo robe and salt-and-pepper beard unchanged. He holds a plain water pitcher low and looks toward seated Li Bai. Concern is practical, without a knowing mystical smile. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium close the friend in the established guest room at dawn, faded indigo robe and salt-and-pepper beard unchanged. He holds a plain water pitcher low and looks toward seated Li Bai. Concern is practical, without a knowing mystical smile. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New chest-up view of the same older Chinese friend with salt-and-pepper beard and faded INDIGO outer robe. He is now inside the guest room, looking toward seated Li Bai offscreen left. ONE plain water pitcher can appear low in his hand. Do not substitute the brown wine flask, change his outer robe to gray, add a backpack or include another person. Pale dawn through the established lattice window; practical concerned expression, no broad grin."
     },
     {
       "id": "dawn_li",
       "references": [
-        "room",
-        "li_bai"
+        "dawn_room",
+        "wake_mat"
       ],
-      "prompt": "Medium close Li Bai sitting at the mat edge in the dawn guest room, dry gray-beige robe and same loose topknot. One hand rests on the mat, eyes turned toward the paper window. He looks tired and inward, not feverish; no backpack worn indoors. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium close Li Bai sitting at the mat edge in the dawn guest room, dry gray-beige robe and same loose topknot. One hand rests on the mat, eyes turned toward the paper window. He looks tired and inward, not feverish; no backpack worn indoors. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New chest-up camera at the seated traveler's eye height beside the LEFT-wall bed. Same adult Li Bai in dry plain gray-beige linen and loose topknot, hands down near the mat. Only one person. His single bundle remains on the FLOOR outside this tight frame, never on his back. He gazes toward the ordinary pale dawn window with tired inward attention. No celestial light, mountain injury, staff or extra cup/table behind his head."
     },
     {
       "id": "dawn_pour",
       "references": [
-        "room",
-        "friend"
+        "dawn_room",
+        "dawn_friend"
       ],
-      "prompt": "Close the friend’s indigo sleeve and plain water pitcher above the same pale ceramic cup on the near bedside table. Pale dawn replaces candle light. The cup is ready to receive a modest stream, no wine flask or second duplicate cup. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close the friend’s indigo sleeve and plain water pitcher above the same pale ceramic cup on the near bedside table. Pale dawn replaces candle light. The cup is ready to receive a modest stream, no wine flask or second duplicate cup. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Tight tabletop insert at the NEAR bedside table, not a new table behind the pillow. Only the friend's indigo cuff and natural hand holding ONE plain water pitcher above the ONE existing pale ceramic cup. No visible face, whole person, wine flask, second cup, extra fingers or duplicate pitcher. Clear water is just poised to pour; natural morning light, extinguished short candle may remain off to one side."
     },
     {
       "id": "bundle_tie",
       "references": [
-        "room",
-        "li_bai"
+        "dawn_room",
+        "dawn_li"
       ],
-      "prompt": "Low medium rear three-quarter Li Bai kneeling beside his worn brown bundle on the guest-room floor at dawn, hands poised to retie the loosened cloth knot. Face mostly turned away; mat and cup remain in their established positions. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Low medium rear three-quarter Li Bai kneeling beside his worn brown bundle on the guest-room floor at dawn, hands poised to retie the loosened cloth knot. Face mostly turned away; mat and cup remain in their established positions. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Low floor-level side view at the SAME bed and bundle position. Exactly one Li Bai in dry gray-beige linen kneels beside ONE worn brown bundle. Two natural hands prepare to retie its single loosened top knot. No bundle on his back, second bag, staff, dream clogs or misplaced cup. Bedside table remains near the foot of the bed, not behind the pillow. Morning light, calm practical action.",
+      "take": 2
     },
     {
       "id": "bundle_friend",
       "references": [
-        "room",
-        "li_bai",
-        "friend"
+        "bundle_tie",
+        "dawn_friend"
       ],
-      "prompt": "Close two sets of hands beside the travel bundle on the guest-room floor. Li Bai’s gray-beige sleeves steady the knot; the friend’s indigo sleeve is about to tuck a protruding old cloth corner inside. Gentle practical care, no dialogue visible. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close two sets of hands beside the travel bundle on the guest-room floor. Li Bai’s gray-beige sleeves steady the knot; the friend’s indigo sleeve is about to tuck a protruding old cloth corner inside. Gentle practical care, no dialogue visible. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Close floor-level insert, cropped before all faces. Exactly TWO people's hands: the traveler's two gray-beige-cuffed hands steady the bundle knot, and ONE indigo-cuffed hand of the friend is about to tuck a small protruding old cloth corner inside. Only THREE hands visible, each with natural anatomy; the friend's other hand is outside the frame. ONE brown bundle only. Keep its exact knot, floor position and the existing woven bed edge."
     },
     {
       "id": "inn_morning",
       "references": [
         "inn",
-        "li_bai",
+        "dawn_li",
         "friend"
       ],
-      "prompt": "Wide exterior of the same waterside inn in clear early morning, wet dirt road and timber doorway. Li Bai with his bundle and friend in indigo stand near the threshold while a small ordinary delivery cart is about to pass. Brown wine flask remains on a small table by the door. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide exterior of the same waterside inn in clear early morning, wet dirt road and timber doorway. Li Bai with his bundle and friend in indigo stand near the threshold while a small ordinary delivery cart is about to pass. Brown wine flask remains on a small table by the door. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New exterior camera from the ordinary dirt road looking toward the same timber waterside inn, its veranda and doorway. Clear early-morning light, lanterns unlit, lake visible beyond the side railing. The dry gray-beige traveler with ONE brown bundle and the same INDIGO-robed friend stand at the doorway. The traveler wears plain brown cloth shoes, NOT the dream clogs, and has no staff. ONE small wooden handcart with ONE ordinary adult delivery worker is about to pass on the road, separated from the two friends. ONE brown wine flask sits on the small doorway table. No extra crowd, horse, grand palace, signage or written text."
     },
     {
       "id": "farewell_friend",
       "references": [
-        "inn",
-        "friend",
-        "li_bai"
+        "inn_morning",
+        "friend"
       ],
-      "prompt": "Medium close friend under the inn eaves in morning light, indigo robe unchanged, one hand near the strap on Li Bai’s shoulder at the left edge. His expression is fond but searching; brown wine flask out of focus behind, ordinary human farewell. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium close friend under the inn eaves in morning light, indigo robe unchanged, one hand near the strap on Li Bai’s shoulder at the left edge. His expression is fond but searching; brown wine flask out of focus behind, ordinary human farewell. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New intimate chest-up view of the same salt-and-pepper-bearded friend in his INDIGO outer robe under the inn eaves. The traveler's gray-beige shoulder and single brown bundle strap appear at the LEFT edge; the friend's one hand rests lightly near that strap. Their eyelines meet naturally, no direct address to camera. Clear ordinary morning light, subtle fond concern. No staff, new bag, raised toast or mystical expression."
     },
     {
       "id": "farewell_li",
       "references": [
-        "inn",
-        "li_bai",
-        "friend"
+        "inn_morning",
+        "dawn_li"
       ],
-      "prompt": "Reverse close Li Bai outside the inn in morning light, gray-beige linen and worn brown bundle, hand resting on its shoulder strap. He looks directly toward his friend under the eaves, alert and quietly resolved. Natural skin and soft side light, no heroic shouting pose. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Reverse close Li Bai outside the inn in morning light, gray-beige linen and worn brown bundle, hand resting on its shoulder strap. He looks directly toward his friend under the eaves, alert and quietly resolved. Natural skin and soft side light, no heroic shouting pose. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New reverse chest-up view of the same Li Bai in dry ordinary gray-beige linen, ONE familiar brown bundle on his back and his hand lightly on its strap. He looks toward his friend under the eaves just offscreen. Clear soft morning side light, quiet resolve, mouth relaxed. Do not add a staff, crown, elaborate embroidered fantasy robe, second bundle or extra person."
     },
     {
       "id": "doorway_departure",
       "references": [
-        "inn",
-        "li_bai",
-        "friend"
+        "inn_morning"
       ],
-      "prompt": "Medium-wide inn doorway from the road: Li Bai is about to step over the low threshold with bundle on his back, while his indigo-robed friend remains one pace behind under the eaves. Morning light, wet road and still brown flask, no theatrical gesture. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium-wide inn doorway from the road: Li Bai is about to step over the low threshold with bundle on his back, while his indigo-robed friend remains one pace behind under the eaves. Morning light, wet road and still brown flask, no theatrical gesture. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New medium-wide camera from the dirt road. Exactly TWO principal adults at the same timber doorway: Li Bai takes the front position with his single brown bundle, while the same indigo-robed friend stays one pace behind under the eaves. The delivery cart has passed and is out of frame. Li Bai wears ordinary brown cloth shoes, no wooden clogs and no staff. Keep the brown wine flask on the same small doorway table and the wet ordinary road."
     },
     {
       "id": "morning_path",
       "references": [
-        "li_bai",
-        "concept"
+        "doorway_departure"
       ],
-      "prompt": "Wide gently climbing countryside road above the inn in morning light. Li Bai walks away with his familiar bundle, gray-beige linen and ordinary cloth shoes; he no longer wears the dream clogs. Distant wooded hills and a small opening in low cloud, no staff. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide gently climbing countryside road above the inn in morning light. Li Bai walks away with his familiar bundle, gray-beige linen and ordinary cloth shoes; he no longer wears the dream clogs. Distant wooded hills and a small opening in low cloud, no staff. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New wide rear camera along the gently climbing dirt road above this same lakeside inn. Exactly one small Li Bai walks away in dry gray-beige linen, ordinary brown CLOTH shoes and his single familiar brown bundle. No wooden clogs, staff, other travelers or giant mountain stairs. The inn and ordinary green lakeside hills remain credible in the distance. Soft clear early-morning light, no golden fantasy structures or moon."
     },
     {
       "id": "roadside_rider",
       "references": [
-        "li_bai",
-        "concept"
+        "morning_path"
       ],
-      "prompt": "Side wide countryside road: Li Bai has space to step to the near roadside while a plain adult rider on one brown horse approaches from behind. He looks toward the road bend ahead. Morning sun, natural tack and grounded hooves, no military parade. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Side wide countryside road: Li Bai has space to step to the near roadside while a plain adult rider on one brown horse approaches from behind. He looks toward the road bend ahead. Morning sun, natural tack and grounded hooves, no military parade. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New side wide view of the SAME ordinary countryside road. Exactly TWO adults and ONE horse: Li Bai in dry gray-beige linen, ordinary brown cloth shoes and one bundle stands near the roadside; a separate plain-clothed adult rider approaches from behind on one brown horse. Clear space for passing, natural saddle and reins, four grounded or naturally stepping horse legs. No military uniform, weapon, cart, extra horse, staff or wooden clogs.",
+      "take": 2
     },
     {
       "id": "last_road",
       "references": [
-        "inn",
-        "li_bai",
-        "concept"
+        "morning_path",
+        "inn_morning"
       ],
-      "prompt": "Very wide view from a hillside fork. Li Bai is small on the rising road; the timber inn remains below and his friend is a tiny indigo figure under its eaves. Low cloud partly conceals the next bend. Quiet clear morning, an open road rather than a victory tableau. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Very wide view from a hillside fork. Li Bai is small on the rising road; the timber inn remains below and his friend is a tiny indigo figure under its eaves. Low cloud partly conceals the next bend. Quiet clear morning, an open road rather than a victory tableau. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Very wide final camera at a hillside fork, with the SAME ordinary lakeside timber inn below. Exactly two tiny human figures: Li Bai farther up the rising road with one bundle, and his indigo-robed friend standing under the inn eaves. The horse and rider have already passed and are out of frame. Low natural cloud partly hides the next bend; warm but restrained morning light. No giant staircase, fantasy pavilion, staff, signage, lettering or triumph pose."
     }
   ],
   "shots": [
@@ -2958,8 +2951,8 @@
       "source_seconds": 8,
       "source_in": 1,
       "frame": "roadside_rider",
-      "framing": "Side wide countryside road: Li Bai has space to step to the near roadside while a plain adult rider on one brown horse approaches from behind. He looks toward the road bend ahead. Morning sun, natural tack and grounded hooves, no military parade.",
-      "camera": "Wide side view with horse, man and safe clearance all visible.",
+      "framing": "Wide rear three-quarter view on the same lakeside road. Li Bai is ahead toward the upper-right bend; a plain rider on one brown horse approaches uphill from behind at lower left. Both travel in the same direction, with visible space to pass.",
+      "camera": "Wide rear three-quarter coverage with horse, man and safe clearance visible; preserve uphill direction.",
       "action": "He steps aside and lets the rider pass, then returns to the road without looking back toward the court.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
       "continuity_out": "End in the stated action state with natural breathing and a brief editable reaction; do not invent dialogue, props or characters.",

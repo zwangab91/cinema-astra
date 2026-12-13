@@ -3,9 +3,9 @@
 Updated 2026-12-13. This records an actual production pass, not completion of the film.
 
 **Current deliverable:** a labeled 90-second moving rough cut. The 12:30 film remains in production.
-The private project has 160 selected assets: 101 images, 32 Mandarin performances, thirteen moving clips and
-fourteen music sources. All 44 accepted pilot assets remain reusable. Fourteen images, forty new sound
-sources, 113 new moving sources and three unfinished pilot dialogue shots remain. Fal generation is still
+The private project has 174 selected assets: 115 images, 32 Mandarin performances, thirteen moving clips and
+fourteen music sources. All 44 accepted pilot assets remain reusable. All 114 planned image requests are complete,
+alongside the supplied concept. Forty new sound sources, 113 new moving sources and three unfinished pilot dialogue shots remain. Fal generation is still
 blocked by exhausted credits; no billing retry is running. The sections below retain the production history.
 
 The 90-second storyboard preview has been exported at 1920×1080, 24 fps with sixteen selected shot images,
@@ -88,7 +88,7 @@ The full 10–15 minute film remains unfinished.
 ## Resume
 
 The complete [full-film manifest](film.json) now validates at 750 seconds, with 130 editorial cuts, 129 distinct
-moving sources, 113 image requests, 32 performances, 14 music cues and 59 sound events. Its 90-second pilot segment
+moving sources, 114 image requests, 32 performances, 14 music cues and 59 sound events. Its 90-second pilot segment
 is placed at 02:35 without changing the local timing or generation inputs. All 44 accepted pilot assets pass the
 full-film reuse check. The one-second celestial flashback reuses A05's actual footage through `source_shot`.
 
@@ -203,6 +203,28 @@ chains are retained. The image ledger records 117 session requests, not dollar c
 select the same 160 intact assets; all 44 pilot assets remain reusable. Fourteen image requests remain. Isolated
 manifest and worksheet reconstruction passes. No additional moving footage or effects were generated, and
 continuous performance and sound review remain outstanding.
+
+## Dawn, farewell and the open road
+
+The final fourteen planned images are selected. They cover the uninjured waking palm, ordinary morning conversation,
+water pouring, packing, the friend's practical help, departure from the inn and the last road. The room retains the
+bed, nearby cup and single floor bundle; ordinary cloth shoes replace the dream clogs, and the staff stays behind.
+
+Sixteen image calls include two retained corrections: removing the friend from the doorway after he has already
+entered, and turning the rider uphill to approach from behind Li Bai. J02's framing and camera now match that rear
+three-quarter view without changing its action or duration. All fourteen selected images are 1672×941. Original
+outputs, exact requests, actual reference hashes and correction chains are retained privately.
+
+All 114 planned generated images are now selected, plus the supplied concept. The image ledger records 133 session
+requests, including nineteen corrections across the whole project; this is not a dollar amount. The three private
+full-film plans select the same 174 intact assets and preserve every one of the 44 accepted pilot assets. An isolated
+reconstruction matches the 750-second manifest and shot worksheet. No new moving footage or effects were generated.
+The still selections do not establish moving anatomy, horse gait, dialogue performance or continuous continuity.
+
+The 113 new Seedance inputs are prepared offline against their selected image and performance hashes, including
+24 source-length timed speech guides. They cover 885 source seconds. This preparation made no upload, quote,
+account-readiness or generation request and left the attempt journal and spend ledger unchanged. Fresh pricing
+and durable submission records are still required when funded production resumes.
 
 Keep the goal active while completing independent editorial work. Once the owner reports adding credits, check
 fal readiness, resume the explicitly rejected finishing work with retained provenance, and continue the full

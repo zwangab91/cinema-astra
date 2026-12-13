@@ -57,16 +57,16 @@ shoes return on the morning road. The immortal's invitation remains voluntary an
 
 ## Remaining production quantities
 
-The plan now needs 93 images beyond the pilot, including one added handhold-continuity frame. Seventy-nine are
-selected: five locations, two characters and 72 keyframes through the first waking moment. **14 images remain.**
-Fourteen additional image attempts retained corrections to characters, props, geography, the boat hull, footwear,
-hand continuity and unwanted figures or gestures. The moving-video quantities have not yet
+All 93 images beyond the pilot are selected, including one added handhold-continuity frame: five locations,
+two characters and 86 keyframes through the last road. **No planned image requests remain.**
+Sixteen additional image attempts retained corrections to characters, props, geography, the boat hull, footwear,
+hand continuity, rider direction and unwanted figures or gestures. The moving-video quantities have not yet
 changed. All 32 speech recordings and fourteen music sources are saved, and the two longer ambience beds are
 prepared. Listening and performance review remain pending. The remaining sound work is forty new source designs.
 
 | Asset | Full plan | Current remaining work |
 | --- | ---: | ---: |
-| Generated reference/keyframe images | 114 | 14 |
+| Generated reference/keyframe images | 114 | Sources complete; moving continuity review remains |
 | Distinct moving sources | 129 | 113 new sources, plus the T03 correction |
 | First-pass generated video duration, including handles | 1,007 s | 885 s, plus the T03 correction |
 | Selected Mandarin performances | 32 | Sources complete; listening and pronunciation review |
@@ -95,7 +95,7 @@ Account discounts, actual invoices, billing rounding and future prices are not c
 | T03 five-second costume correction | About **$2.33** from its rejected request quote |
 | 27 potential Sync 3 finishes, 184 source seconds | **$24.53** at $8/minute if billed exactly by duration; **$216** if reserving a full minute per request |
 | 40 new sound sources, 440 seconds | About **$0.88** at the pilot's $0.002/second rate |
-| Remaining images | 14 planned built-in image requests before further corrections; session units have no inferred dollar conversion |
+| Remaining images | No planned requests; any later corrections use separately recorded session units, without an inferred dollar conversion |
 
 The 25 additional speech recordings and twelve additional music sources are already saved. Their combined
 listed usage was 73 Runway credits; actual invoice amounts are not independently confirmed.
@@ -117,6 +117,10 @@ funding is an external prerequisite for further fal work. Do not resubmit comple
 change accounts or retry rejected work until the owner reports that credits have been added. Independent image,
 audio, editorial and code preparation can continue within the existing authorization.
 
+Local input preparation is complete for all 113 new Seedance sources, including 24 timed speech guides. Their
+image/audio hashes and native endpoint arguments are retained without remote URLs, uploads or submissions.
+The attempt journal and spend ledger are unchanged; these prepared inputs are not billed or running jobs.
+
 Final delivery still requires all missing media, natural Mandarin and synchronization review, a continuous
 picture/sound review, subtitle checks, final loudness and frame-count checks, and a playable master with retained
 stems and provenance. Only the pilot motion rough cut is currently playable.
@@ -124,6 +128,7 @@ stems and provenance. Only the pilot motion rough cut is currently playable.
 The current audio edit preserves a 750-second film target. D24 has a two-second slot inside the same three-second
 shot; the final music cue uses 27.5 seconds to fit its returned source and leave the last footsteps exposed.
 All 32 speech recordings pass measured slot checks. Timed Chinese/English caption files are retained privately.
-The current selection contains 125 assets and preserves all 44 accepted pilot assets. Thirty new keyframes in
-the latest pass cover the departure, inn opening, lake reveal, stream landing and ascent through dusk. A short
-rest under the ruined eaves is included in B03 without changing its duration or any spoken performance.
+The current selection contains 174 assets and preserves all 44 accepted pilot assets. All 114 generated reference
+and keyframe images are selected alongside the supplied concept. The final fourteen cover dawn, farewell and the
+open road. A short rest under the ruined eaves is included in B03 without changing its duration or any spoken
+performance; J02's rear three-quarter coverage preserves the rider's uphill approach from behind Li Bai.

@@ -10,9 +10,9 @@ credit top-up. The full-film manifest now covers 130 cuts in 12:30; durations re
 pilot and full-film plan accompany the editorial material. Generated media is excluded from Git, and the example manifests have
 generation disabled by default.
 
-All 32 Mandarin performance sources and fourteen music sources are now saved, along with 79 new reference and
-keyframe assets beyond the pilot. The project has 160 selected assets; 14 images remain. Timing and pilot-reuse
-checks pass; listening, the remaining images, motion, sound effects and final edit remain in production.
+All 32 Mandarin performance sources and fourteen music sources are now saved, along with all 93 new reference and
+keyframe assets beyond the pilot. The project has 174 selected assets; all 114 planned image requests are complete.
+Timing and pilot-reuse checks pass; listening, motion, sound effects and the final edit remain in production.
 The playable deliverable is still the 90-second pilot rough cut.
 
 | Read | Purpose |

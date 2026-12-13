@@ -86,7 +86,7 @@ music of the text, pictures/staging, and audience. Its inferred spirit matched t
 for recognition to choosing freedom after loss. No material prop contradiction remained; its three weakest
 passages were identified as matters of taste. The final caption pass added the nonspoken year-change title in
 English and simplified the last English phrase. Reader reports remain local; these are editorial opinions, not
-a certification of performance or film quality. The owner has not yet approved this screenplay for paid production.
+a certification of performance or film quality. Production still requires measured performances and a complete budget.
 
 Scene durations are editorial targets. The timed table read and animatic must establish the actual cut. These
 documents are editorial inputs; the timed scene manifest is a separate production artifact.

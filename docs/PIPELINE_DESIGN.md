@@ -3,7 +3,8 @@
 **Implementation target: this repository, `zwangab91/cinema-astra`.** StoryVid and Cinema are reference
 implementations. This project has its own film plan, runtime, and publication history.
 
-Status: design and screenplay are drafted; runtime implementation is in progress. The first film is a 10–15-minute
+Status: the standalone CLI and executable pilot are implemented; live production validation is pending. See the
+[runtime guide](RUNTIME.md). The first film is a 10–15-minute
 Mandarin fantasy drama inspired by 《梦游天姥吟留别》, developed in the
 [creative brief](TIANMU_CREATIVE_BRIEF.md) and [screenplay package](../films/tianmu/README.md).
 
@@ -22,8 +23,8 @@ A route is `provider:model`. Sharing a family name does not establish the same b
 quality, endpoint, or credit balance. Record requested and provider-reported identities separately; unknown model
 revisions remain unknown. Never silently switch providers after an error.
 
-The public interfaces are `render_image(ImageRequest)`, `render_video(VideoRequest)`,
-`synthesize_speech(SpeechRequest)`, and `generate_music(MusicRequest)`. They share validation, assets, attempts,
+Four typed requests—`ImageRequest`, `VideoRequest`, `SpeechRequest`, and `MusicRequest`—use one submit/collect
+adapter interface. They share validation, assets, attempts,
 budgets, and receipts. There is no need for a general-purpose workflow engine or a fifth generator for sound effects:
 recorded, licensed, procedural, or generated sound can be imported as editable audio assets.
 
@@ -84,8 +85,9 @@ estimates. An agent uses the selected connected tool and returns a receipt with 
 model metadata and source job ID. This is how ChatGPT's built-in image generator participates; a Python program
 cannot directly call that built-in tool as a public API.
 
-**Unattended:** select verified API adapters or provisioned local workers. Fail early with `agent_required` when
-uncached assets need a session. Reusing accepted ChatGPT images does not require a new ChatGPT session: the later
+**Unattended:** use API adapters and accepted imports. Local workers initially use an explicit handoff, not an
+automatically managed process. Refuse missing handoff work before paid dispatch. Reusing accepted ChatGPT images
+does not require a new ChatGPT session: the later
 video/edit stages can consume the stored files independently.
 
 An import must match its request fingerprint, identify actual output bytes and pass media validation. Importing an

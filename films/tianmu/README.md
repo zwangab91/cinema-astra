@@ -4,8 +4,9 @@ A Mandarin dramatic fantasy film inspired by Li Bai's 《梦游天姥吟留别�
 10–15 minutes. Photorealistic CGI joins physical human spaces to an extraordinary dream; dialogue, performance,
 action, and sound carry the film. Only three selected poem excerpts are spoken.
 
-**Development draft, not approved for paid production.** Durations are editorial targets awaiting a timed table
-read and animatic. These files are editorial source material; executable scene manifests are prepared separately. No rendered footage, generated performances, or final score is included.
+**Development draft.** Durations are editorial targets awaiting a timed table read and animatic. The executable
+pilot accompanies the editorial material. No rendered footage, generated performances, or final score is included
+in Git; the example manifest has generation disabled by default.
 
 | Read | Purpose |
 | --- | --- |
@@ -13,12 +14,13 @@ read and animatic. These files are editorial source material; executable scene m
 | [Mandarin / English caption list](DIALOGUE_EN.md) | All 32 spoken lines, including three verse excerpts, plus the nonspoken time-change intertitle; not timed subtitles yet |
 | [90-second pilot plan](PILOT_PLAN.md) | Farewell → guest room → dream lake; 16 shots, sound direction, assets, acceptance criteria and preliminary video quantities/costs |
 | [Pilot shot worksheet](pilot_shots.csv) | 90 seconds in the cut, 122 planned source seconds including handles, before retakes |
+| [Executable pilot](pilot.json) | Validated scene manifest with image, clip, performance, music and required sound requests |
 | [Adaptation notes](ADAPTATION_NOTES.md) | Source fidelity, invented material, register, continuity and editorial intention |
 | [Complete source poem](SOURCE_POEM.md) | The full Chinese source text, retained separately from spoken film dialogue |
 
 The [creative brief](../../docs/TIANMU_CREATIVE_BRIEF.md) describes the agreed direction.
-The [multi-model design](../../docs/PIPELINE_DESIGN.md) describes the proposed execution architecture;
-publishing these documents does not implement its dramatic-film schema or provider routes.
+The [multi-model design](../../docs/PIPELINE_DESIGN.md) explains the architecture; the
+[runtime guide](../../docs/RUNTIME.md) covers the implemented CLI and its remaining production checks.
 
-The next practical step is a timed performance and animatic of the pilot. A complete provider-specific production estimate accompanies the executable scene manifest. The pilot's video-only
-figures omit still-unpriced performance/synchronization, image handoff, sound, finishing and infrastructure work.
+The next practical step is a timed performance and animatic. The executable dry-run identifies four unpriced
+speaking clips; a complete production budget still needs sound, finishing, review and infrastructure costs.

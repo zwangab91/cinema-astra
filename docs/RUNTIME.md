@@ -1,0 +1,107 @@
+# Running Cinema Astra
+
+The standalone CLI uses one request journal and one spend ledger. It does not import StoryVid. Gemini/fal request
+shapes are based on the pinned reference code and tested with offline HTTP fixtures; listing a route does not
+claim a successful live account test.
+
+## Install and inspect
+
+Use Python 3.11+, FFmpeg/ffprobe and a Chinese font such as Noto Sans CJK.
+
+```sh
+python -m venv .venv
+.venv/bin/pip install -e '.[test]'
+.venv/bin/cinema-astra routes
+.venv/bin/cinema-astra plan films/tianmu/pilot.json
+.venv/bin/python -m pytest -q
+```
+
+`plan` validates references, scene IDs, timing, capabilities and price overrides without network access or media
+files. The pilot has four unpriced Runway speaking clips. Historical Gemini estimates are not current quotes or
+an all-in production budget; sound acquisition, review, storage and upscaling are outside these subtotals.
+
+## Prepare and budget
+
+Place the approved concept image at `inputs/visual_concept.png`. Its SHA256 is pinned in the plan; other users must
+supply their own reference and update its path, hash and provenance. It is not redistributed. Sound paths identify
+required recordings, which must exist for final rendering. Relative paths resolve against the plan file.
+
+```sh
+.venv/bin/cinema-astra prepare films/tianmu/pilot.json --project work/tianmu-pilot
+```
+
+This creates `requests.json` and `project.json`, copies pinned references into content-addressed storage and
+reports missing dependencies. Private inputs, generated media and project state are ignored by Git.
+
+For an authorized generation pass, use a private plan with `production_approved: true` and `budgets` for every
+used native unit: `gemini_usd`, `fal_usd`, `runway_credits`, `chatgpt_image_requests`, `local_compute_seconds`.
+`budget_usd` optionally caps combined Gemini/fal reservations. Request counts are not dollar charges. Missing
+prices or budgets refuse submission. A provider's actual bill can exceed its estimate; the next job is checked
+against updated totals. Keep contingency in the production budget.
+
+`prices` accepts a route-specific object with `base`, `per_second`, `per_reference`, `source` and `checked_at`.
+At least `base` or `per_second`, a real source, and a `YYYY-MM-DD` date are required. The unit comes from the route.
+Quotes must apply to the selected model, resolution, audio settings and duration.
+
+## Generate and hand off
+
+API routes use `GEMINI_API_KEY` or `FAL_KEY` from the execution environment. Never put credentials in a plan or
+commit them. ChatGPT images and Runway connectors use session-assisted handoffs. Local FLUX/Qwen routes export the
+same protocol for a separately provisioned worker; this package does not download weights or install GPU libraries.
+
+```sh
+.venv/bin/cinema-astra run films/tianmu/pilot.json --project work/tianmu-pilot --asset image:li_bai
+```
+
+`run` starts at most one new request by default; `--max-new-jobs N` explicitly allows a larger pass. It uses exactly
+the configured provider. API video jobs return tickets; another run polls existing jobs once instead of submitting
+again. Session/local routes write `handoffs/<attempt-id>.json`. Use the exact prompt, ordered references and
+supported settings in the selected tool, then import its actual output:
+
+```sh
+.venv/bin/cinema-astra import films/tianmu/pilot.json --project work/tianmu-pilot \
+  --job ATTEMPT_ID --file /absolute/path/to/output.png --receipt /absolute/path/to/receipt.json
+```
+
+Receipt fields are `reported_model`, `reported_revision`, `source_job_id`, `amount`, `confirmed`, and
+`synced_audio_hashes`. Leave unreported identities unknown. Use `confirmed: true` only with the actual charged
+amount in the route's unit; token-based dollar calculations remain estimates. Speaking clips must identify the
+selected performance hashes, e.g. `{"synced_audio_hashes":{"speech:D15":"SHA256_OF_SELECTED_AUDIO"}}`. This records
+provenance; it does not prove convincing lip synchronization. Inspect the performance.
+
+Requested settings and measured output properties are recorded separately. A portrait character reference may
+still be useful for a landscape film. Each rendered shot reports its native dimensions, frame rate and duration.
+
+`execution_mode: unattended` reuses accepted session-generated assets, but refuses missing handoff work before
+paid dispatch. Local workers currently require an explicit handoff rather than automatic process orchestration.
+
+## Recover without duplicate submissions
+
+```sh
+.venv/bin/cinema-astra resume films/tianmu/pilot.json --project work/tianmu-pilot --job ATTEMPT_ID
+```
+
+Original job inputs are retained, so a late result is saved even after the plan changes, without selecting it for
+the changed request. A saved download receipt can recover interrupted acceptance. Unknown submission outcomes
+require reconciliation; never delete the journal to retry.
+
+After checking the provider, use `reconcile --job ID --ticket ticket.json` to attach its known job, or `--failed`
+for a confirmed failure. `--charged AMOUNT` records an actual charge, including zero only when confirmed.
+Otherwise the reservation remains conservative. Known failures need an explicit new `take`; unresolved jobs
+block another submission for that asset. No automatic paid retry or provider fallback occurs.
+
+## Render
+
+```sh
+.venv/bin/cinema-astra render films/tianmu/pilot.json --project work/tianmu-pilot --animatic
+.venv/bin/cinema-astra render films/tianmu/pilot.json --project work/tianmu-pilot
+```
+
+The first makes an explicitly named `animatic.mp4` from accepted keyframes, permitting missing temporary audio.
+The second makes `master.mp4` from accepted moving clips and required audio. Short clips and overlong performances
+are refused; the renderer never pads shots with frozen faces, loops footage or speeds up speech to make it fit.
+
+Outputs include Chinese/English dialogue SRTs, bilingual intertitles composed in the picture, four WAV stems
+(`dialogue`, `music`, `ambience`, `effects`), and a measured render report. Native clip audio is removed in favor
+of selected tracks. Peak limiting is not loudness certification. Listening and performance review remain human
+production checks.

@@ -51,7 +51,7 @@ left-to-right until the later geographic transition is established.
 
 ## Assets and performance order
 
-1. Approve this script and time a scratch performance of D15–D20 and P01. The six dialogue lines must fit 22 seconds
+1. Time a scratch performance of D15–D20 and P01 against the script. The six dialogue lines must fit 22 seconds
    with listening and pauses; shorten the edit's pauses or revise the cut if actual delivery differs. Do not speed
    up Mandarin to force a fit. The CSV reserves T06 for the staircase ellipsis.
 2. Establish two character references (Li Bai and friend), three location/light references (pavilion, room, lake),
@@ -60,7 +60,7 @@ left-to-right until the later geographic transition is established.
    the proposed bound. Default image route: `chatgpt:built-in-image`, an agent handoff; backend model unknown.
 3. Make a timed animatic with temporary voices and sound. Check the unscored exchange first: the audience should
    understand what the possible letter means without explanatory voiceover. Then check the room-to-lake transition.
-4. Approve the two final voices and their selected performances. The same Li Bai voice serves verse and dialogue.
+4. Review and select the two final voices and their performances. The same Li Bai voice serves verse and dialogue.
    Use the recorded take as the timing master for T01–T04; a generic silent image-to-video adapter does not prove
    lip synchronization. Verify audio-conditioned performance or a separate synchronization step before dispatch.
 5. Generate the sixteen shots, keeping inputs, selected performances, references, effective model/provider and
@@ -69,8 +69,8 @@ left-to-right until the later geographic transition is established.
 6. Assemble the pilot, edit sound against the selected cut, caption it, and review it as a scene. Report which
    acceptance criteria passed, which did not, and the actual spend by billing unit.
 
-No full-film generation follows automatically. A failed pilot should lead to a specific rewrite, coverage change,
-or performance fix; it does not authorize a broad paid comparison of models.
+Validate the pilot before expanding to full-film generation. A failed pilot should lead to a specific rewrite,
+coverage change or performance fix rather than an open-ended paid comparison of models.
 
 ## Music and sound
 
@@ -111,9 +111,10 @@ upscaling if selected; rendering, storage, and transfer. ChatGPT image usage has
 here, so its 25-request bound is not a $0 line. Local model compute is not automatically free. Account balances and
 private upload paths do not belong in the public repository.
 
-The executable cinema-astra dry-run must account for these quantities, measured performances, provider limits,
-and each native billing unit. Implementation is in progress. The minimal path imports approved shots and audio,
-validates the selected routes, records attempts and spend, and renders this timed cut.
+The executable [pilot.json](pilot.json) accounts for these generation quantities, provider limits and native
+billing units. Its dry-run separately identifies the four unpriced Runway speaking clips. The standalone runtime
+imports shots and audio, records attempts and spend, checks measured performance fit and renders the cut.
+Required sound recordings and the full production budget still need to be supplied.
 
 ## Acceptance before expansion
 

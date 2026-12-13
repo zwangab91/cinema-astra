@@ -13,8 +13,25 @@ dramatic turns. Speech does not determine every shot's duration.
 - [Creative brief](docs/TIANMU_CREATIVE_BRIEF.md): dramatic and visual direction.
 - [Pipeline design](docs/PIPELINE_DESIGN.md): four model routes, asset provenance, resume behavior, and native-unit budgets.
 
-The screenplay and planning documents are available. Runtime implementation is in progress; this draft does not
-contain a completed film or authorize a production spend.
+## Run the pipeline
+
+Python 3.11+, FFmpeg/ffprobe, and a Chinese font such as Noto Sans CJK are required for rendering.
+
+```sh
+python -m venv .venv
+.venv/bin/pip install -e '.[test]'
+.venv/bin/cinema-astra plan films/tianmu/pilot.json
+.venv/bin/python -m pytest -q
+```
+
+The standalone CLI validates plans, estimates native billing units, exports image/Runway handoffs, dispatches
+Gemini/fal requests, resumes known jobs, imports media, and renders accepted shots with four editable audio stems.
+See [the runtime guide](docs/RUNTIME.md) for credentials, imports, resume and rendering.
+
+The executable [pilot](films/tianmu/pilot.json) is 90 seconds, with 16 shots, 21 image requests, seven speech
+performances and two music cues. Its production switch is off and four speaking clips remain unpriced.
+The full film is still in production; the repository does not contain a finished film. Generated media and
+private inputs are ignored by Git. Live provider access and performance quality require production validation.
 
 ## Reference implementations
 

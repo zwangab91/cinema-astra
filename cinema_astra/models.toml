@@ -1,0 +1,153 @@
+# Provider request patterns and historical estimates: StoryVid commit 109ee66c, 2026-12-09.
+# Catalog entries are integration options, not claims of a live access or quality test.
+# An absent price is unknown. ChatGPT's unit counts requests; it is not a dollar price.
+
+[routes."chatgpt:built-in-image"]
+capability = "image"
+execution = "agent"
+native_model = "unreported"
+unit = "chatgpt_image_requests"
+max_refs = 5
+base = 1
+price_is_estimate = false
+evidence_source = "Built-in image tool; backend identity is not reported"
+
+[routes."gemini:gemini-nano-banana-2.1"]
+capability = "image"
+execution = "api"
+native_model = "gemini-nano-banana-2.1"
+unit = "gemini_usd"
+max_refs = 4
+base = 0.05
+evidence_date = "2026-12-09"
+transport = { prices = { input = 1.50, output = 7.50, image_output = 30.00 } }
+
+[routes."gemini:gemini-nano-banana-3"]
+capability = "image"
+execution = "api"
+native_model = "gemini-nano-banana-3"
+unit = "gemini_usd"
+max_refs = 4
+base = 0.05
+evidence_date = "2026-12-09"
+transport = { prices = { input = 1.50, output = 7.50, image_output = 30.00 } }
+
+[routes."fal:gpt-image-2.6"]
+capability = "image"
+execution = "api"
+native_model = "gpt-image-2.6"
+unit = "fal_usd"
+max_refs = 16
+base = 0.06
+per_reference = 0.008
+evidence_date = "2026-12-09"
+transport = { edit = "openai/gpt-image-2.6/sunburst/edit", t2i = "openai/gpt-image-2.6/sunburst/text-to-image", args = { image_size = { width = 1344, height = 768 }, quality = "high", output_format = "png", num_images = 1 } }
+
+[routes."fal:flux-3.1"]
+capability = "image"
+execution = "api"
+native_model = "flux-3.1"
+unit = "fal_usd"
+max_refs = 10
+base = 0.03
+evidence_date = "2026-12-09"
+transport = { edit = "blackforestlabs/flux-3.1/edit-image", t2i = "blackforestlabs/flux-3.1/text-to-image", args = { aspect_ratio = "16:9", resolution = "1k", output_format = "png", enable_prompt_expansion = false } }
+
+[routes."local:flux-2-klein-4b"]
+capability = "image"
+execution = "local"
+native_model = "FLUX.2-klein-4B"
+unit = "local_compute_seconds"
+max_refs = 4
+evidence_source = "External worker required; pin model weights and environment in the receipt"
+
+[routes."gemini:gemini-omni-1.2-flash"]
+capability = "video"
+execution = "api"
+native_model = "gemini-omni-1.2-flash"
+unit = "gemini_usd"
+max_refs = 5
+min_seconds = 2
+max_seconds = 15
+per_second = 0.069504
+evidence_date = "2026-12-09"
+evidence_source = "StoryVid estimate: 5792 video tokens/s at $12/M; not a current provider quote"
+transport = { prices = { input = 1.50, output = 9.00, video_output = 12.00 } }
+
+[routes."fal:seedance-2.5"]
+capability = "video"
+execution = "api"
+native_model = "seedance-2.5"
+unit = "fal_usd"
+max_refs = 1
+min_seconds = 4
+max_seconds = 30
+per_second = 0.473
+evidence_date = "2026-12-09"
+transport = { endpoint = "bytedance/seedance-2.5/us/image-to-video", frame = "image_url", duration = "text", args = { resolution = "720p", generate_audio = false } }
+
+[routes."runway:seedance-2.5"]
+capability = "video"
+execution = "agent"
+native_model = "seedance-2.5"
+unit = "runway_credits"
+max_refs = 4
+min_seconds = 4
+max_seconds = 30
+reference_audio = true
+evidence_date = "2026-12-13"
+evidence_source = "Runway connector supports reference audio; timing and performance still require review"
+
+[routes."gemini:gemini-3.8-flash-tts"]
+capability = "speech"
+execution = "api"
+native_model = "gemini-3.8-flash-tts"
+unit = "gemini_usd"
+base = 0.03
+evidence_date = "2026-12-09"
+transport = { prices = { input = 0.50, output = 9.00 } }
+
+[routes."runway:gemini-3.8-flash-tts"]
+capability = "speech"
+execution = "agent"
+native_model = "gemini-3.8-flash-tts"
+unit = "runway_credits"
+
+[routes."local:qwen3-tts-customvoice"]
+capability = "speech"
+execution = "local"
+native_model = "Qwen3-TTS-CustomVoice"
+unit = "local_compute_seconds"
+evidence_source = "External worker required; configure a supported voice and record the sample rate"
+
+[routes."gemini:lyria-3-clip-preview"]
+capability = "music"
+execution = "api"
+native_model = "lyria-3-clip-preview"
+unit = "gemini_usd"
+min_seconds = 30
+max_seconds = 30
+base = 0.04
+evidence_date = "2026-12-09"
+
+[routes."gemini:lyria-3-pro-preview"]
+capability = "music"
+execution = "agent"
+native_model = "lyria-3-pro-preview"
+unit = "gemini_usd"
+evidence_source = "Direct transport and current pricing require verification"
+
+[routes."runway:lyria-3-clip"]
+capability = "music"
+execution = "agent"
+native_model = "lyria-3-clip"
+unit = "runway_credits"
+min_seconds = 30
+max_seconds = 30
+
+[routes."runway:lyria-3-pro"]
+capability = "music"
+execution = "agent"
+native_model = "lyria-3-pro"
+unit = "runway_credits"
+evidence_source = "Duration is determined by the provider; measure output before placing cues"

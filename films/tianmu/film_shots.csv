@@ -101,8 +101,8 @@ F13,S10,566,573,7,9,,celestial_hands,,"Li Bai releases the cloth, raises his pos
 F14,S10,573,580,7,9,,terrace_pair,,"The host understands his glance, smiles and leads him along the terrace edge toward the mountain view."
 F15,S10,580,587,7,9,,realm_landscape,,Cloud layers part to reveal distant rivers and mountain ranges beneath the terrace.
 F16,S10,587,591,4,6,,joined_hands,,Li Bai lightly accepts the offered hand while continuing to look at the water far below.
-F17,S10,591,595,4,6,,terrace_pair,,They remain together at the open view. Their sleeves move in the same breeze as a distant chariot passes without interrupting the moment.
-G01,S11,595,601,6,8,,terrace_pair,,A first heartbeat changes Li Bai’s attention. He brings a free hand to his chest; the host turns toward him.
+F17,S10,591,595,4,6,,terrace_companions,,They remain together at the open view. Their sleeves move in the same breeze as a distant chariot passes without interrupting the moment.
+G01,S11,595,601,6,8,,terrace_companions,,A first heartbeat changes Li Bai’s attention. He brings a free hand to his chest; the host turns toward him.
 G02,S11,601,606,5,7,,heart_li,,He feels another heartbeat and tries to understand what is slipping away. The look reaches his eyes before he moves.
 G03,S11,606,612,6,8,,dissolving_palace,,Far columns and roof edges lose solidity into sunlight. The world dissolves without an attack or a collapsing explosion.
 G04,S11,612,618,6,8,,hands_parting,,"Both reach to maintain the light handhold as the terrace gap widens, but their fingertips gradually separate."

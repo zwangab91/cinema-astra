@@ -808,155 +808,160 @@
     {
       "id": "bridge_feet",
       "references": [
-        "celestial_env",
-        "li_bai"
+        "threshold_step"
       ],
-      "prompt": "Low close wet wooden clogs on the celestial stone bridge. Real droplets follow carved stone channels and the soaked robe hem leaves a faint trail. No staff, grounded foot contacts, warm sun and cool cloud fill. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Low close wet wooden clogs on the celestial stone bridge. Real droplets follow carved stone channels and the soaked robe hem leaves a faint trail. No staff, grounded foot contacts, warm sun and cool cloud fill. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Extreme low close insert of ONLY his two wooden clogs, ankles and wet gray-beige robe hem on the bridge. Show damp footprints, drainage grooves and credible sole contact. The doorway, staff, face and whole body are outside this tight frame. Keep the established dark clog straps; no other feet."
     },
     {
       "id": "bridge_li",
       "references": [
-        "celestial_env",
-        "li_bai"
+        "portal_view",
+        "threshold_step"
       ],
-      "prompt": "Rear wide Li Bai partway along the wet bridge, linen and bundle physically damp, hands free. The open pavilion is ahead; distant figures under its raised curtains seem barely to touch the terrace. The bridge has a clear continuous surface. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Rear wide Li Bai partway along the wet bridge, linen and bundle physically damp, hands free. The open pavilion is ahead; distant figures under its raised curtains seem barely to touch the terrace. The bridge has a clear continuous surface. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Move the camera forward onto the bridge, well beyond the doorway. Rear wide composition, exactly one foreground traveler with one bundle and empty hands. No staff anywhere. The pavilion ahead contains a few tiny distant figures; no one stands beside him yet. Preserve the continuous bridge surface and ordinary soaked travel clothing."
     },
     {
       "id": "pavilion",
       "references": [
         "celestial_env"
       ],
-      "prompt": "Wide reveal of open celestial pavilions, fine silk curtains lifted by one coherent breeze and adult figures in flowing traditional robes moving lightly among columns. Every structure has tangible weight and depth over the cloud sea; no lettering or modern ornament. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide reveal of open celestial pavilions, fine silk curtains lifted by one coherent breeze and adult figures in flowing traditional robes moving lightly among columns. Every structure has tangible weight and depth over the cloud sea; no lettering or modern ornament. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New camera on the terrace facing an OPEN pavilion and its raised silk curtains, not a repeat view through the stone gateway. A small group of six adult Chinese guests in distinct ivory, muted sage and pale-gold robes stands among the columns. Bodies are anatomically coherent and widely spaced, with hems just above the stone. The host and Li Bai are not in this frame. No empty central throne, crowns, weapons or modern objects."
     },
     {
       "id": "phoenix_chariot",
       "references": [
-        "celestial_env"
+        "pavilion"
       ],
-      "prompt": "Wide distant ceremonial chariot drawn through cloud by two long-tailed phoenix-like birds, their wings and harnesses physically connected. The wheels sink partly into cloud. Terrace and bridge below provide scale; no battle, weapon or rider close-up. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide distant ceremonial chariot drawn through cloud by two long-tailed phoenix-like birds, their wings and harnesses physically connected. The wheels sink partly into cloud. Terrace and bridge below provide scale; no battle, weapon or rider close-up. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. A new distant wide sky view seen above the established terrace. Exactly TWO elegant long-tailed Chinese luan birds pull ONE small ceremonial wooden chariot, with separate readable harness lines joining birds to chariot. Small scale against enormous clouds; no giant bird close-up, battle, fire or glowing energy. Wheels and natural bird anatomy remain readable. No extra chariots or foreground people."
     },
     {
       "id": "tiger_zither",
       "references": [
-        "celestial_env"
+        "pavilion"
       ],
-      "prompt": "Medium side view of one lifelike tiger resting calmly beside a large ancient se zither on a low terrace platform. One forepaw is poised over the clearly strung instrument. Natural fur, whiskers, wooden soundboard and warm light; wondrous but not comic or anthropomorphic clothing. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium side view of one lifelike tiger resting calmly beside a large ancient se zither on a low terrace platform. One forepaw is poised over the clearly strung instrument. Natural fur, whiskers, wooden soundboard and warm light; wondrous but not comic or anthropomorphic clothing. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New medium SIDE camera at terrace level, framing exactly ONE calm natural tiger and ONE large ancient Chinese se zither on a low wooden platform. The tiger has ordinary four-legged tiger anatomy and no clothes. One forepaw is delicately poised above the parallel strings, with the other forepaw supporting it. The instrument has visible wooden bridges and many strings. No human musician, human hands, piano, magical beam or comic grin."
     },
     {
       "id": "celestial_li",
       "references": [
-        "celestial_env",
-        "li_bai"
+        "shelter_li",
+        "celestial_env"
       ],
-      "prompt": "Close Li Bai on the terrace, wet linen and familiar brown bundle, no staff. Warm sun touches his weathered face while cool sky fills the other side. He looks toward the tiger’s music with surprised, unforced delight. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close Li Bai on the terrace, wet linen and familiar brown bundle, no staff. Warm sun touches his weathered face while cool sky fills the other side. He looks toward the tiger’s music with surprised, unforced delight. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New genuine face-and-shoulders close-up on the open sunlit terrace, no cliff hollow or rain falling here. Preserve this same weathered Chinese man, wet gray-beige linen and one brown bundle on his BACK. Hands and staff are out of frame. A restrained beginning of delight, mouth relaxed, not a large posed grin. Soft pavilion and cloud depth behind him."
     },
     {
       "id": "host_approach",
       "references": [
-        "celestial_env",
-        "immortal",
-        "li_bai"
+        "pavilion",
+        "celestial_li",
+        "immortal"
       ],
-      "prompt": "Medium two-person terrace coverage: the celestial host in ivory-silver silk approaches from screen right while Li Bai stands on the wet bridge edge at left. A dry space beside her is visible. Their eyes meet at natural height; her bare hand is relaxed. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium two-person terrace coverage: the celestial host in ivory-silver silk approaches from screen right while Li Bai stands on the wet bridge edge at left. A dry space beside her is visible. Their eyes meet at natural height; her bare hand is relaxed. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New medium-wide two-person shot at the bridge-to-terrace landing. Exactly TWO principal adults: the wet gray-beige traveler on SCREEN LEFT and the same adult female ivory-silver host on SCREEN RIGHT. His single brown bundle stays on his back and both hands are empty. She approaches without touching him. His damp side of the landing and a dry stone patch beside her are readable. Equal natural eye height, calm human interaction, no extra foreground guests."
     },
     {
       "id": "host_hand",
       "references": [
-        "celestial_env",
-        "immortal",
-        "li_bai"
+        "host_approach"
       ],
-      "prompt": "Close view of the celestial host’s open hand inviting Li Bai toward a dry patch of stone. Her ivory-silver sleeve is wind-lifted; his damp gray-beige sleeve remains lower left. Natural hands with five fingers, no touching yet, warm stone light. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close view of the celestial host’s open hand inviting Li Bai toward a dry patch of stone. Her ivory-silver sleeve is wind-lifted; his damp gray-beige sleeve remains lower left. Natural hands with five fingers, no touching yet, warm stone light. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. A true hand insert, not a full-body portrait. Show ONLY the female host's relaxed open RIGHT hand, palm angled up, her ivory-silver cuff, a small out-of-focus edge of his wet gray-beige sleeve at lower left, and the dry patch of terrace stone. Her hand has five natural fingers. Their hands are not touching. No second offered hand, face, writing or jewelry."
     },
     {
       "id": "empty_seat",
       "references": [
-        "celestial_env",
-        "li_bai",
+        "pavilion",
         "immortal"
       ],
-      "prompt": "Li Bai’s view across the terrace: robed adult guests are parting to reveal one empty low seat among them. The host stands to the side, leaving the choice open. Magnificent but welcoming setting, no throne, bowing command or crowned ruler. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Li Bai’s view across the terrace: robed adult guests are parting to reveal one empty low seat among them. The host stands to the side, leaving the choice open. Magnificent but welcoming setting, no throne, bowing command or crowned ruler. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Subjective wide view from the traveler's position. Exactly ONE empty low cushioned seat is revealed as six adult guests gently stand aside. The same female host in ivory-silver stands at the right edge, her hand relaxed and invitation optional. Li Bai himself is not visible in his own point-of-view. No throne, king, crown, kneeling crowd, staff or duplicate empty seats.",
+      "take": 2
     },
     {
       "id": "host_waits",
       "references": [
-        "celestial_env",
+        "host_approach",
         "immortal"
       ],
-      "prompt": "Close celestial host still holding her invitation gently, looking screen left toward Li Bai. Natural adult face, ivory-silver silk, no demand or impatient expression. Warm sun, soft cloud background and one consistent breeze. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close celestial host still holding her invitation gently, looking screen left toward Li Bai. Natural adult face, ivory-silver silk, no demand or impatient expression. Warm sun, soft cloud background and one consistent breeze. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New intimate chest-up portrait of the same adult female host, turned slightly toward SCREEN LEFT. Her offered right hand can remain at the lower edge, relaxed and steady. One woman only; the traveler is outside the frame. Natural skin and the same jade hairpin and ivory-silver silk. Patient expression, no seductive pose, command, crown or glowing eyes."
     },
     {
       "id": "celestial_hands",
       "references": [
-        "celestial_env",
-        "li_bai"
+        "celestial_li",
+        "scraped_palm"
       ],
-      "prompt": "Close Li Bai’s hand lightly gripping the wet linen at his side on the terrace. The bundle strap is visible above; clean enough to see small mountain abrasion, not a dramatic wound. He is about to let the cloth go. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close Li Bai’s hand lightly gripping the wet linen at his side on the terrace. The bundle strap is visible above; clean enough to see small mountain abrasion, not a dramatic wound. He is about to let the cloth go. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Tight insert of ONE of the traveler's hands lightly pinching his own gray-beige wet sleeve beside his hip. The tiny existing scrape is at the thumb-base PALM only if naturally exposed; never create a wound on the back of the hand. One bundle strap edge may appear, but no face, full body, staff, second hand or extra wound. Warm terrace light, not storm rain.",
+      "take": 2
     },
     {
       "id": "terrace_pair",
       "references": [
-        "celestial_env",
-        "li_bai",
-        "immortal"
+        "host_approach",
+        "celestial_env"
       ],
-      "prompt": "Wide side view of Li Bai and the celestial host beside the open terrace edge, standing a safe step from it. He wears wet ordinary linen and bundle; she wears ivory-silver silk. Both face the mountain-and-river view. No rigid ceremonial pose. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide side view of Li Bai and the celestial host beside the open terrace edge, standing a safe step from it. He wears wet ordinary linen and bundle; she wears ivory-silver silk. Both face the mountain-and-river view. No rigid ceremonial pose. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New SIDE wide camera on the open terrace with the traveler on SCREEN LEFT and the same adult female host on SCREEN RIGHT. Exactly two people. They walk slowly toward a mountain-and-river overlook, a safe full step back from the edge. Their hands are still separate at their own sides. His single brown bundle is on his back, her silk is ivory-silver. No staff, extra guests or posed embrace.",
+      "take": 2
     },
     {
       "id": "realm_landscape",
       "references": [
-        "celestial_env"
+        "celestial_env",
+        "mountain_env"
       ],
-      "prompt": "The view below the terrace: immense sunlit Chinese mountain ranges and silver waterways seen through gradually parting layers of cloud. The foreground stone terrace edge gives depth and scale; physically coherent sunlight, no map graphics. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "The view below the terrace: immense sunlit Chinese mountain ranges and silver waterways seen through gradually parting layers of cloud. The foreground stone terrace edge gives depth and scale; physically coherent sunlight, no map graphics. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Empty landscape cutaway looking DOWN from the terrace, with only a thin natural stone edge at the bottom. Vast Chinese pine-covered mountain ridges and one winding silver river under layered clouds. No people, possessions, birds, temple complex, city, text, map or diagram. Match warm sunlight from upper left and cool cloud fill."
     },
     {
       "id": "joined_hands",
       "references": [
-        "celestial_env",
-        "li_bai",
-        "immortal"
+        "terrace_pair"
       ],
-      "prompt": "Close two natural hands just before a light supportive touch: the host offers her bare right hand and Li Bai reaches with his left. Ivory-silver sleeve and damp gray-beige sleeve move in the same breeze, cloud-filled depth beyond. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close two natural hands just before a light supportive touch: the host offers her bare right hand and Li Bai reaches with his left. Ivory-silver sleeve and damp gray-beige sleeve move in the same breeze, cloud-filled depth beyond. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Extreme close two-hand insert, cropped before elbows: ONLY the traveler's LEFT hand entering from SCREEN LEFT in damp gray-beige linen, and the host's RIGHT hand entering from SCREEN RIGHT in ivory-silver silk. Five natural fingers on each hand. Her palm faces slightly up; his fingertips are just about to rest lightly on it, not a gripping handshake. No faces, torso, extra hands, rings or new wounds. Cloud depth and warm stone beyond."
+    },
+    {
+      "id": "terrace_companions",
+      "references": [
+        "terrace_pair",
+        "joined_hands"
+      ],
+      "prompt": "Photorealistic cinematic CGI, single 16:9 shot. Continue the exact same two adults, wet travel linen, single brown bundle, ivory-silver silk and terrace from the references. The traveler is on SCREEN LEFT and the female host on SCREEN RIGHT, both a safe full step from the open overlook. Their hands NOW touch lightly: his LEFT hand rests in her offered RIGHT hand between them, with no gripping or posed embrace. His right hand is free at his side. Both look toward the mountain-and-river distance in quiet companionship. One coherent breeze moves both sleeves. Natural adult anatomy, calm unposed posture, same warm sun and cool cloud light. No other people, staff, throne, text or magical markings."
     },
     {
       "id": "heart_li",
       "references": [
-        "celestial_env",
-        "li_bai"
+        "terrace_companions",
+        "celestial_li"
       ],
-      "prompt": "Medium close Li Bai beside the celestial host at the terrace edge, one hand near his chest as if noticing a heartbeat, the other lightly linked to her hand out of frame. The delight begins to turn into uncertainty; no physical attack. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Medium close Li Bai beside the celestial host at the terrace edge, one hand near his chest as if noticing a heartbeat, the other lightly linked to her hand out of frame. The delight begins to turn into uncertainty; no physical attack. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New chest-up view of exactly one Li Bai at the same overlook, his RIGHT hand near his chest, LEFT arm angled down toward the host's continuing handhold outside the frame. The woman is out of frame apart from a possible sleeve edge. One bundle stays on his back. His face shifts from calm wonder to quiet uncertainty, no agonized scream, attack or medical imagery."
     },
     {
       "id": "dissolving_palace",
       "references": [
-        "celestial_env"
+        "pavilion"
       ],
-      "prompt": "Wide celestial pavilions whose distant edges are beginning to lose solidity into ordinary light and cloud. No collapse, fire, attacker or flying rubble. The near terrace remains intact at the start of the shot, with sunlight leaking softly through far columns. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Wide celestial pavilions whose distant edges are beginning to lose solidity into ordinary light and cloud. No collapse, fire, attacker or flying rubble. The near terrace remains intact at the start of the shot, with sunlight leaking softly through far columns. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. New environment-only wide shot of the SAME open pavilion. No people or animals are in this cutaway. Distant roof corners and columns subtly thin into ordinary warm light and pale cloud; nearer stone floor and railing remain intact. No explosion, fire, broken architecture, falling rubble, enemies or glowing cracks. Keep the effect delicate and physically integrated."
     },
     {
       "id": "hands_parting",
       "references": [
-        "celestial_env",
-        "li_bai",
-        "immortal"
+        "joined_hands",
+        "terrace_companions"
       ],
-      "prompt": "Close Li Bai’s and the host’s lightly touching fingertips above a thin new separation in the terrace. Both reach toward one another. Natural hands, ivory and gray sleeves, no force or injury; the gap begins very narrow. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close Li Bai’s and the host’s lightly touching fingertips above a thin new separation in the terrace. Both reach toward one another. Natural hands, ivory and gray sleeves, no force or injury; the gap begins very narrow. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Very tight two-hand insert preserving the traveler LEFT hand from screen left and host RIGHT hand from screen right, gray-beige versus ivory-silver sleeves. Only two hands, exactly five fingers each, fingertips still lightly in contact. A narrow finger-width seam has just appeared between two solid terrace stones below, with cloud visible in the slit. No chasm yet, no extra limbs, injuries, faces, weapons or forceful grip."
     },
     {
       "id": "dream_footfall",
       "references": [
-        "celestial_env",
-        "li_bai"
+        "bridge_feet",
+        "terrace_pair"
       ],
-      "prompt": "Low close Li Bai’s wooden clog near the edge of a terrace gap, foot beginning a forward step as the stone beyond loses its solid edge. Wet linen hem and deep cloud below. No violent fall or gore; the moment leads into waking. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Low close Li Bai’s wooden clog near the edge of a terrace gap, foot beginning a forward step as the stone beyond loses its solid edge. Wet linen hem and deep cloud below. No violent fall or gore; the moment leads into waking. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Extreme low insert of the traveler's same dark-strapped wooden clogs and damp gray-beige hem ONLY. One planted foot remains on solid stone; the leading clog reaches toward a short gap where the next stone edge fades into light and cloud. No body, host, hands, duplicate feet or implausible floating footwear. Match the established terrace daylight."
     },
     {
       "id": "wake_mat",
       "references": [
-        "room",
-        "li_bai"
+        "T09_frame",
+        "T08_frame"
       ],
-      "prompt": "Close side view of Li Bai lying on the same woven pillow and mat in the inn room, dry gray-beige robe and no backpack on his body. One hand lies near the mat edge, preparing to grasp it as he wakes. Moonlight at the window, short candle in background. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos."
+      "prompt": "Close side view of Li Bai lying on the same woven pillow and mat in the inn room, dry gray-beige robe and no backpack on his body. One hand lies near the mat edge, preparing to grasp it as he wakes. Moonlight at the window, warm candlelight from outside the frame. One single cinematic 16:9 shot, not a collage. Photorealistic CGI, physically credible materials and motivated light. Preserve the referenced identities. No lettering, captions or logos. Use the exact established inn bed, woven pillow, dry travel linen and same adult face. New close side camera at pillow height. He is still reclined at the first waking instant, one hand near the woven mat edge ready to grip it. No backpack on his body, no staff, clogs, rain or mountain wound. Moonlit room, low warm candle, practical quiet human texture, no fantasy objects.",
+      "take": 2
     },
     {
       "id": "dawn_room",
@@ -2558,8 +2563,8 @@
       "duration": 4,
       "source_seconds": 6,
       "source_in": 1,
-      "frame": "terrace_pair",
-      "framing": "Wide side view of Li Bai and the celestial host beside the open terrace edge, standing a safe step from it. He wears wet ordinary linen and bundle; she wears ivory-silver silk. Both face the mountain-and-river view. No rigid ceremonial pose.",
+      "frame": "terrace_companions",
+      "framing": "Side wide of Li Bai at screen left and the female host at screen right at the same overlook, his left hand resting lightly in her right. His right hand is free, single bundle on back; shared breeze and quiet companionship.",
       "camera": "Wide stillness with continuing living motion.",
       "action": "They remain together at the open view. Their sleeves move in the same breeze as a distant chariot passes without interrupting the moment.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
@@ -2572,8 +2577,8 @@
       "duration": 6,
       "source_seconds": 8,
       "source_in": 1,
-      "frame": "terrace_pair",
-      "framing": "Wide side view of Li Bai and the celestial host beside the open terrace edge, standing a safe step from it. He wears wet ordinary linen and bundle; she wears ivory-silver silk. Both face the mountain-and-river view. No rigid ceremonial pose.",
+      "frame": "terrace_companions",
+      "framing": "Side wide of Li Bai at screen left and the female host at screen right at the same overlook, his left hand resting lightly in her right. His right hand is free, single bundle on back; shared breeze and quiet companionship.",
       "camera": "Hold the shared frame, no disaster cut yet.",
       "action": "A first heartbeat changes Li Bai’s attention. He brings a free hand to his chest; the host turns toward him.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",
@@ -2643,7 +2648,7 @@
       "source_seconds": 10,
       "source_in": 1,
       "frame": "wake_mat",
-      "framing": "Close side view of Li Bai lying on the same woven pillow and mat in the inn room, dry gray-beige robe and no backpack on his body. One hand lies near the mat edge, preparing to grasp it as he wakes. Moonlight at the window, short candle in background.",
+      "framing": "Close side view of Li Bai lying on the same woven pillow and mat in the inn room, dry gray-beige robe and no backpack on his body. One hand lies near the mat edge, preparing to grasp it as he wakes. Moonlight at the window, warm candlelight from outside the frame.",
       "camera": "Close side view held through the whole waking reaction.",
       "action": "The reaching hand grips the woven mat. Li Bai wakes abruptly and draws one breath, then slowly lets his raised hand lower.",
       "continuity_in": "Match the referenced character, wardrobe, prop positions, lighting and screen direction. One physically continuous action.",

@@ -57,15 +57,16 @@ shoes return on the morning road. The immortal's invitation remains voluntary an
 
 ## Remaining production quantities
 
-Of the 92 images originally needed beyond the pilot, 59 are now selected: five locations, two characters and
-52 keyframes through the stone threshold. **33 images remain.** Ten additional image attempts retained corrections
-to characters, props, geography, the boat hull, hand continuity and unwanted figures. The moving-video quantities have not yet
+The plan now needs 93 images beyond the pilot, including one added handhold-continuity frame. Seventy-nine are
+selected: five locations, two characters and 72 keyframes through the first waking moment. **14 images remain.**
+Fourteen additional image attempts retained corrections to characters, props, geography, the boat hull, footwear,
+hand continuity and unwanted figures or gestures. The moving-video quantities have not yet
 changed. All 32 speech recordings and fourteen music sources are saved, and the two longer ambience beds are
 prepared. Listening and performance review remain pending. The remaining sound work is forty new source designs.
 
 | Asset | Full plan | Current remaining work |
 | --- | ---: | ---: |
-| Generated reference/keyframe images | 113 | 33 |
+| Generated reference/keyframe images | 114 | 14 |
 | Distinct moving sources | 129 | 113 new sources, plus the T03 correction |
 | First-pass generated video duration, including handles | 1,007 s | 885 s, plus the T03 correction |
 | Selected Mandarin performances | 32 | Sources complete; listening and pronunciation review |
@@ -94,7 +95,7 @@ Account discounts, actual invoices, billing rounding and future prices are not c
 | T03 five-second costume correction | About **$2.33** from its rejected request quote |
 | 27 potential Sync 3 finishes, 184 source seconds | **$24.53** at $8/minute if billed exactly by duration; **$216** if reserving a full minute per request |
 | 40 new sound sources, 440 seconds | About **$0.88** at the pilot's $0.002/second rate |
-| Remaining images | 33 planned built-in image requests before further corrections; session units have no inferred dollar conversion |
+| Remaining images | 14 planned built-in image requests before further corrections; session units have no inferred dollar conversion |
 
 The 25 additional speech recordings and twelve additional music sources are already saved. Their combined
 listed usage was 73 Runway credits; actual invoice amounts are not independently confirmed.

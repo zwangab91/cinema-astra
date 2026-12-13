@@ -3,8 +3,8 @@
 Updated 2026-12-13. This records an actual production pass, not completion of the film.
 
 **Current deliverable:** a labeled 90-second moving rough cut. The 12:30 film remains in production.
-The private project has 140 selected assets: 81 images, 32 Mandarin performances, thirteen moving clips and
-fourteen music sources. All 44 accepted pilot assets remain reusable. Thirty-three images, forty new sound
+The private project has 160 selected assets: 101 images, 32 Mandarin performances, thirteen moving clips and
+fourteen music sources. All 44 accepted pilot assets remain reusable. Fourteen images, forty new sound
 sources, 113 new moving sources and three unfinished pilot dialogue shots remain. Fal generation is still
 blocked by exhausted credits; no billing retry is running. The sections below retain the production history.
 
@@ -184,6 +184,25 @@ All three private full-film plans select the same 140 intact assets, including a
 image requests remain. The 750-second manifest and its shot worksheet match an isolated reconstruction. No new
 moving footage or effects were generated; the fal credit block remains unresolved. The still selections require
 motion and continuous-playback review before a final film can be delivered.
+
+## Celestial realm and waking transition
+
+Twenty more keyframes cover the bridge, pavilion, bird-drawn chariot, tiger and se zither, the host's invitation,
+Li Bai's choice of the open view, their brief companionship, the dissolving realm and his first waking moment.
+One additional image preserves the light handhold in F17 and G01 instead of resetting those shots to the earlier
+walking pose. The manifest now has 114 image requests; its 130 cuts, 129 distinct moving sources and 750-second
+duration are unchanged.
+
+The pass used 24 image generations, with four retained corrections: naturalizing the guests' gestures around
+the empty seat, restoring Li Bai's dream clogs, removing a misplaced dorsal hand scrape, and removing bedside
+props that had moved into the waking close-up. The waking image retains candlelight from outside its frame.
+The chariot wide includes the six established pavilion guests beneath the two birds and single chariot.
+
+All twenty selected images are 1672×941. Exact tool arguments, source originals, reference hashes and processing
+chains are retained. The image ledger records 117 session requests, not dollar charges. All three private plans
+select the same 160 intact assets; all 44 pilot assets remain reusable. Fourteen image requests remain. Isolated
+manifest and worksheet reconstruction passes. No additional moving footage or effects were generated, and
+continuous performance and sound review remain outstanding.
 
 Keep the goal active while completing independent editorial work. Once the owner reports adding credits, check
 fal readiness, resume the explicitly rejected finishing work with retained provenance, and continue the full

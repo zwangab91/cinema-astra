@@ -1,0 +1,654 @@
+{
+  "kind": "cinema_astra",
+  "story_mode": "dramatic_film",
+  "schema_version": 1,
+  "id": "tianmu-pilot",
+  "title": "Dream Journey to Mount Tianmu — Farewell to Dream",
+  "native_title": "梦游天姥 · 留别入梦",
+  "language": "zh",
+  "execution_mode": "agent-assisted",
+  "visual_style": "cinematic_photoreal",
+  "image_model": "chatgpt:built-in-image",
+  "clip_model": "fal:seedance-2.5",
+  "speech_model": "gemini:gemini-3.8-flash-tts",
+  "music_model": "gemini:lyria-3-clip-preview",
+  "production_approved": false,
+  "budgets": {
+    "chatgpt_image_requests": 25
+  },
+  "delivery": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "source_assets": [
+    {
+      "id": "concept",
+      "path": "../../inputs/visual_concept.png",
+      "sha256": "1b6623d5faf38f8f2345b253c3db987422c42a3b0057d50ffc18d85d83d8cf43",
+      "provenance": "User-approved Tianmu visual concept board; local reference, not redistributed with the repository."
+    }
+  ],
+  "characters": [
+    {
+      "id": "li_bai",
+      "name": "李白",
+      "description": "Weathered Chinese traveler in his mid-forties, loose dark topknot, narrow moustache and short goatee, grey-beige cross-collar linen robes and a worn brown travel bundle. Use the approved concept identity. Grounded, alert, guarded about Chang’an.",
+      "voice": "Charon"
+    },
+    {
+      "id": "friend",
+      "name": "友人",
+      "description": "Chinese man in his early fifties, broad kind face, short salt-and-pepper beard, dark brown hair tied neatly, faded indigo hemp robe. A practical old friend; quiet concern, no mystical manner.",
+      "voice": "Fenrir"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S03",
+      "location": "Waterside inn veranda",
+      "time": "early night",
+      "objective": "Li Bai tries to leave without admitting he still awaits a summons.",
+      "turn": "He asks his friend to keep any letter, then asks for more warmed wine."
+    },
+    {
+      "id": "S04",
+      "location": "Upper guest room in the same inn",
+      "time": "late night",
+      "objective": "Settle his belongings and sleep.",
+      "turn": "The room drip becomes water beside a dream boat."
+    },
+    {
+      "id": "S05",
+      "location": "Moonlit Mirror Lake",
+      "time": "dream night",
+      "objective": "Li Bai orients himself in a place he has not reached in waking life.",
+      "turn": "The boat enters a mountain-shaped shadow; the landscape begins to exceed reality."
+    }
+  ],
+  "images": [
+    {
+      "id": "li_bai",
+      "references": [
+        "concept"
+      ],
+      "prompt": "Character continuity reference: the same Li Bai as the upper-left panel of the approved concept. One single cinematic frame, not a collage. Three-quarter standing view from knees up at the wooden inn veranda; clearly visible weathered face, narrow moustache, small goatee, loosely bound black topknot, grey-beige layered linen robe, weathered brown bundle slung on his back, one hand on the strap. Warm lantern key and cool night fill. Keep his recognizable facial proportions and worn, natural materials. No prop cup yet. No written text."
+    },
+    {
+      "id": "friend",
+      "references": [
+        "concept"
+      ],
+      "prompt": "Character continuity reference for Li Bai’s old friend, a different man from the traveler. One single frame from knees up. Chinese man early fifties with a broad kind face, slightly stockier build, short salt-and-pepper beard, neatly bound dark hair, faded indigo hemp robe and charcoal cloth sash. Standing beside the inn veranda table holding a plain brown ceramic wine flask, without raised or theatrical gestures. Tang-inspired everyday costume. Same photorealistic materials and warm lantern/cool night balance as the approved concept. No swords, crowns or magical decoration."
+    },
+    {
+      "id": "inn",
+      "references": [
+        "concept"
+      ],
+      "prompt": "Empty waterside inn veranda continuity reference at blue hour turning to night. Tang-inspired weathered timber columns, low square dark-wood table, two places on opposite sides, pale ceramic cups, brown wine flask and small warm lantern at the rear. Lake and distant dark mountains beyond the open railing. A wooden staircase at camera right leads up inside. Establish the table axis: Li Bai sits screen left facing right, friend screen right facing left. No people and no readable signage. Motivated practical light, natural worn surfaces."
+    },
+    {
+      "id": "room",
+      "references": [
+        "concept",
+        "inn"
+      ],
+      "prompt": "Empty modest upper guest room of the same timber inn, late night. Bed/mat along left wall, pillow toward rear, small low bedside table in the near left with a plain ceramic cup, folded cloth near the mat; rear right wooden door, narrow window opposite admitting cool moonlight. One short candle, paper window, weathered floorboards; cup and bundle positions must read clearly for future matching. Restrained darkness with visible surface detail. No sumptuous palace decoration and no lettering."
+    },
+    {
+      "id": "lake",
+      "references": [
+        "concept"
+      ],
+      "prompt": "Empty environment continuity reference: the moonlit lake from the upper-right approved concept, long low layered mountain ridges, sparse reeds near left foreground, low mist over physically realistic dark blue water, luminous full moon high on the right, coherent silver reflection. Tiny plain wooden skiff in middle distance moving left-to-right, no recognizable person. Immense quiet physical space. Fantasy is latent in the scale, not luminous neon particles."
+    },
+    {
+      "id": "T01_frame",
+      "references": [
+        "inn",
+        "li_bai",
+        "friend"
+      ],
+      "prompt": "First frame for T01. Medium close friend across Li Bai’s soft foreground shoulder. Camera at seated eye height, locked; friend looks screen left. Prepare the starting position for this action: The friend offers to keep a letter for Li Bai, gently but directly. His hands stay near the brown flask. Keep the glance after the line; restrained listening, natural Mandarin mouth motion. Continuity: Friend on screen right; Li Bai remains across the table on screen left. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T02_frame",
+      "references": [
+        "inn",
+        "li_bai",
+        "friend"
+      ],
+      "prompt": "First frame for T02. Reverse close-up of Li Bai. Same table axis, Li Bai looks screen right; static 65mm-like portrait. Prepare the starting position for this action: Li Bai’s attention sharpens, then he asks whether the letter would come from Chang’an. After the brief question he listens. No broad smile. Continuity: Cup already rests on the table, his hand near its rim. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T03_frame",
+      "references": [
+        "inn",
+        "friend",
+        "li_bai"
+      ],
+      "prompt": "First frame for T03. Reverse close-up of the friend. Return to the friend’s established side of the axis, locked. Prepare the starting position for this action: The friend realizes the hope he has stirred. A small pause, then a quiet “perhaps”; he does not look toward the entrance. Continuity: Brown wine flask remains in front of the friend. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T04_frame",
+      "references": [
+        "inn",
+        "li_bai",
+        "friend"
+      ],
+      "prompt": "First frame for T04. Close-up of Li Bai at the low table, cup and hand visible. Hold the reverse angle at seated eye height. Prepare the starting position for this action: Li Bai looks down, slides his thumb once along the cup’s rim and quietly asks that the letter be kept here. Stay on him as his friend answers offscreen. End with Li Bai listening. Continuity: Cup rests on wood throughout; no duplicate fingers or switching hands. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T05_frame",
+      "references": [
+        "inn",
+        "li_bai",
+        "friend"
+      ],
+      "prompt": "First frame for T05. Shared table insert of two hands and the cup. Static low three-quarter view along the table axis. Prepare the starting position for this action: Li Bai’s hand slides the pale ceramic cup toward his friend. The friend’s hand reaches to receive it. The request for more wine is offscreen. One deliberate transfer, no floating cup. Continuity: Li Bai’s grey sleeve enters from left, friend’s indigo sleeve from right. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T06_frame",
+      "references": [
+        "inn",
+        "li_bai",
+        "friend"
+      ],
+      "prompt": "First frame for T06. Medium rear view on the inn’s wooden stairs. A gentle following move upward, maintaining the narrow staircase. Prepare the starting position for this action: Later, the friend leads with a lantern and Li Bai follows, carrying the same pale cup in one hand and wearing the travel bundle on his back. They climb two ordinary steps. No speech. Continuity: Time ellipsis after the table; cup has been returned to Li Bai. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T07_frame",
+      "references": [
+        "room",
+        "li_bai"
+      ],
+      "prompt": "First frame for T07. Bedside insert of Li Bai’s hand and cup. Locked low camera; allow the hand to leave frame. Prepare the starting position for this action: Li Bai places the pale cup on the low bedside table. His worn bundle is already on the floor beside the bed. A gentle ceramic touch, fingers release naturally. Continuity: Cup stays on the near bedside corner through the later waking scene. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T08_frame",
+      "references": [
+        "room",
+        "li_bai",
+        "friend"
+      ],
+      "prompt": "First frame for T08. Wide view of the modest guest room with Li Bai and the rear-right door. Static wide framing, no invented camera movement. Prepare the starting position for this action: From outside, the friend closes the door; warm lantern light narrows to a slit and vanishes. Li Bai remains beside the bed, then settles. Continuity: Bundle on floor, cup on table. No one teleports inside the closing door. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T09_frame",
+      "references": [
+        "room",
+        "li_bai"
+      ],
+      "prompt": "First frame for T09. Restrained close-up of Li Bai resting on a woven pillow. Static intimate framing at pillow height; natural real-time movement. Prepare the starting position for this action: Later, Li Bai lies fully clothed, gazing at moving shadows, then lets his eyes close. Tiny breath and eyelid movement; no slow-motion stretch. Candle in background is shorter. Continuity: Cup remains in the room, bundle remains on floor; dream cut follows closed eyes. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T10_frame",
+      "references": [
+        "lake"
+      ],
+      "prompt": "First frame for T10. Macro-close oar tip above a lake. Very restrained low camera; real water surface detail. Prepare the starting position for this action: One drop falls from a rough wooden oar blade and makes a clear expanding ring in moonlit water. Oar remains physically connected to unseen hands. Continuity: Match the room’s drip through sound. Moonlight comes from upper right. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T11_frame",
+      "references": [
+        "lake",
+        "li_bai"
+      ],
+      "prompt": "First frame for T11. Boat-floor insert of wooden clogs, robe hem and damp planks. Static downward view into the skiff. Prepare the starting position for this action: Wooden clogs shift slightly on damp boards as the small boat rocks. Hem of Li Bai’s grey-beige robe moves with the body. Small real rocking, no exaggerated waves. Continuity: The dream footwear change is intentional. No cup in the boat. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T12_frame",
+      "references": [
+        "lake",
+        "li_bai"
+      ],
+      "prompt": "First frame for T12. Medium Li Bai seated in the moonlit skiff. Seated eye-level three-quarter view, gentle movement with the boat. Prepare the starting position for this action: Li Bai feels the worn bundle behind him, then scans the unfamiliar mist. His mouth stays closed; the poem is selected voiceover. He holds the oar without yet completing a stroke. Continuity: Same linen robe and topknot; bundle now on his back within the dream. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T13_frame",
+      "references": [
+        "lake",
+        "li_bai"
+      ],
+      "prompt": "First frame for T13. Side wide of skiff at the edge of reeds. Hold a readable side view and left-to-right travel. Prepare the starting position for this action: Li Bai makes one complete, physically grounded oar stroke. The wooden skiff turns away from foreground reeds and moves into open lake. Water displacement and oar contact must be credible. Continuity: Oar in both hands, no extra paddle; voiceover is offscreen, mouth not speaking. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T14_frame",
+      "references": [
+        "lake"
+      ],
+      "prompt": "First frame for T14. Close view of water running past the wooden hull. Low tracking camera moving with the boat. Prepare the starting position for this action: The full moon’s reflection gradually slides ahead along the water as the boat glides. Delicate ripples, coherent reflection, dark mountain silhouettes. No abstract graphic transition. Continuity: Continue left-to-right motion and the same moon direction. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T15_frame",
+      "references": [
+        "lake",
+        "li_bai"
+      ],
+      "prompt": "First frame for T15. Medium Li Bai inside the skiff with the seat and oar visible. Slow modest approach from the established side. Prepare the starting position for this action: He lays the oar crosswise on the seat, then leans toward the water’s reflection. His eyes register an unfamiliar shadow before his head begins to rise. Stay with the uncertainty. Continuity: One oar rests across the same seat, bundle on his back, feet in wooden clogs. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    },
+    {
+      "id": "T16_frame",
+      "references": [
+        "lake",
+        "li_bai"
+      ],
+      "prompt": "First frame for T16. Rear wide of the skiff crossing open moonlit lake. Slow floating camera follows behind at a respectful distance. Prepare the starting position for this action: The current carries Li Bai’s skiff into a broad mountain-shaped shadow that extends across the water. The distant mountains remain partly hidden. End before the full impossible mountain reveal. Continuity: No new character, no supernatural symbols. Oar remains across the seat. One single cinematic frame, 16:9. Do not include captions, panel borders or text."
+    }
+  ],
+  "shots": [
+    {
+      "id": "T01",
+      "scene_id": "S03",
+      "duration": 6,
+      "source_seconds": 8,
+      "source_in": 1,
+      "frame": "T01_frame",
+      "action": "The friend offers to keep a letter for Li Bai, gently but directly. His hands stay near the brown flask. Keep the glance after the line; restrained listening, natural Mandarin mouth motion.",
+      "framing": "Medium close friend across Li Bai’s soft foreground shoulder.",
+      "camera": "Camera at seated eye height, locked; friend looks screen left.",
+      "continuity_in": "Friend on screen right; Li Bai remains across the table on screen left.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot.",
+      "visible_speech": [
+        "D15"
+      ],
+      "model": "fal:seedance-2.5-reference"
+    },
+    {
+      "id": "T02",
+      "scene_id": "S03",
+      "duration": 3,
+      "source_seconds": 5,
+      "source_in": 1,
+      "frame": "T02_frame",
+      "action": "Li Bai’s attention sharpens, then he asks whether the letter would come from Chang’an. After the brief question he listens. No broad smile.",
+      "framing": "Reverse close-up of Li Bai.",
+      "camera": "Same table axis, Li Bai looks screen right; static 65mm-like portrait.",
+      "continuity_in": "Cup already rests on the table, his hand near its rim.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot.",
+      "visible_speech": [
+        "D16"
+      ],
+      "model": "fal:seedance-2.5-reference"
+    },
+    {
+      "id": "T03",
+      "scene_id": "S03",
+      "duration": 3,
+      "source_seconds": 5,
+      "source_in": 1,
+      "frame": "T03_frame",
+      "action": "The friend realizes the hope he has stirred. A small pause, then a quiet “perhaps”; he does not look toward the entrance.",
+      "framing": "Reverse close-up of the friend.",
+      "camera": "Return to the friend’s established side of the axis, locked.",
+      "continuity_in": "Brown wine flask remains in front of the friend.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot.",
+      "visible_speech": [
+        "D17"
+      ],
+      "model": "fal:seedance-2.5-reference"
+    },
+    {
+      "id": "T04",
+      "scene_id": "S03",
+      "duration": 6,
+      "source_seconds": 8,
+      "source_in": 1,
+      "frame": "T04_frame",
+      "action": "Li Bai looks down, slides his thumb once along the cup’s rim and quietly asks that the letter be kept here. Stay on him as his friend answers offscreen. End with Li Bai listening.",
+      "framing": "Close-up of Li Bai at the low table, cup and hand visible.",
+      "camera": "Hold the reverse angle at seated eye height.",
+      "continuity_in": "Cup rests on wood throughout; no duplicate fingers or switching hands.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot.",
+      "visible_speech": [
+        "D18"
+      ],
+      "model": "fal:seedance-2.5-reference"
+    },
+    {
+      "id": "T05",
+      "scene_id": "S03",
+      "duration": 4,
+      "source_seconds": 6,
+      "source_in": 1,
+      "frame": "T05_frame",
+      "action": "Li Bai’s hand slides the pale ceramic cup toward his friend. The friend’s hand reaches to receive it. The request for more wine is offscreen. One deliberate transfer, no floating cup.",
+      "framing": "Shared table insert of two hands and the cup.",
+      "camera": "Static low three-quarter view along the table axis.",
+      "continuity_in": "Li Bai’s grey sleeve enters from left, friend’s indigo sleeve from right.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T06",
+      "scene_id": "S03",
+      "duration": 3,
+      "source_seconds": 5,
+      "source_in": 1,
+      "frame": "T06_frame",
+      "action": "Later, the friend leads with a lantern and Li Bai follows, carrying the same pale cup in one hand and wearing the travel bundle on his back. They climb two ordinary steps. No speech.",
+      "framing": "Medium rear view on the inn’s wooden stairs.",
+      "camera": "A gentle following move upward, maintaining the narrow staircase.",
+      "continuity_in": "Time ellipsis after the table; cup has been returned to Li Bai.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T07",
+      "scene_id": "S04",
+      "duration": 5,
+      "source_seconds": 7,
+      "source_in": 1,
+      "frame": "T07_frame",
+      "action": "Li Bai places the pale cup on the low bedside table. His worn bundle is already on the floor beside the bed. A gentle ceramic touch, fingers release naturally.",
+      "framing": "Bedside insert of Li Bai’s hand and cup.",
+      "camera": "Locked low camera; allow the hand to leave frame.",
+      "continuity_in": "Cup stays on the near bedside corner through the later waking scene.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T08",
+      "scene_id": "S04",
+      "duration": 5,
+      "source_seconds": 7,
+      "source_in": 1,
+      "frame": "T08_frame",
+      "action": "From outside, the friend closes the door; warm lantern light narrows to a slit and vanishes. Li Bai remains beside the bed, then settles.",
+      "framing": "Wide view of the modest guest room with Li Bai and the rear-right door.",
+      "camera": "Static wide framing, no invented camera movement.",
+      "continuity_in": "Bundle on floor, cup on table. No one teleports inside the closing door.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T09",
+      "scene_id": "S04",
+      "duration": 10,
+      "source_seconds": 12,
+      "source_in": 1,
+      "frame": "T09_frame",
+      "action": "Later, Li Bai lies fully clothed, gazing at moving shadows, then lets his eyes close. Tiny breath and eyelid movement; no slow-motion stretch. Candle in background is shorter.",
+      "framing": "Restrained close-up of Li Bai resting on a woven pillow.",
+      "camera": "Static intimate framing at pillow height; natural real-time movement.",
+      "continuity_in": "Cup remains in the room, bundle remains on floor; dream cut follows closed eyes.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T10",
+      "scene_id": "S05",
+      "duration": 5,
+      "source_seconds": 7,
+      "source_in": 1,
+      "frame": "T10_frame",
+      "action": "One drop falls from a rough wooden oar blade and makes a clear expanding ring in moonlit water. Oar remains physically connected to unseen hands.",
+      "framing": "Macro-close oar tip above a lake.",
+      "camera": "Very restrained low camera; real water surface detail.",
+      "continuity_in": "Match the room’s drip through sound. Moonlight comes from upper right.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T11",
+      "scene_id": "S05",
+      "duration": 4,
+      "source_seconds": 6,
+      "source_in": 1,
+      "frame": "T11_frame",
+      "action": "Wooden clogs shift slightly on damp boards as the small boat rocks. Hem of Li Bai’s grey-beige robe moves with the body. Small real rocking, no exaggerated waves.",
+      "framing": "Boat-floor insert of wooden clogs, robe hem and damp planks.",
+      "camera": "Static downward view into the skiff.",
+      "continuity_in": "The dream footwear change is intentional. No cup in the boat.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T12",
+      "scene_id": "S05",
+      "duration": 7,
+      "source_seconds": 9,
+      "source_in": 1,
+      "frame": "T12_frame",
+      "action": "Li Bai feels the worn bundle behind him, then scans the unfamiliar mist. His mouth stays closed; the poem is selected voiceover. He holds the oar without yet completing a stroke.",
+      "framing": "Medium Li Bai seated in the moonlit skiff.",
+      "camera": "Seated eye-level three-quarter view, gentle movement with the boat.",
+      "continuity_in": "Same linen robe and topknot; bundle now on his back within the dream.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T13",
+      "scene_id": "S05",
+      "duration": 8,
+      "source_seconds": 10,
+      "source_in": 1,
+      "frame": "T13_frame",
+      "action": "Li Bai makes one complete, physically grounded oar stroke. The wooden skiff turns away from foreground reeds and moves into open lake. Water displacement and oar contact must be credible.",
+      "framing": "Side wide of skiff at the edge of reeds.",
+      "camera": "Hold a readable side view and left-to-right travel.",
+      "continuity_in": "Oar in both hands, no extra paddle; voiceover is offscreen, mouth not speaking.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T14",
+      "scene_id": "S05",
+      "duration": 7,
+      "source_seconds": 9,
+      "source_in": 1,
+      "frame": "T14_frame",
+      "action": "The full moon’s reflection gradually slides ahead along the water as the boat glides. Delicate ripples, coherent reflection, dark mountain silhouettes. No abstract graphic transition.",
+      "framing": "Close view of water running past the wooden hull.",
+      "camera": "Low tracking camera moving with the boat.",
+      "continuity_in": "Continue left-to-right motion and the same moon direction.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T15",
+      "scene_id": "S05",
+      "duration": 7,
+      "source_seconds": 9,
+      "source_in": 1,
+      "frame": "T15_frame",
+      "action": "He lays the oar crosswise on the seat, then leans toward the water’s reflection. His eyes register an unfamiliar shadow before his head begins to rise. Stay with the uncertainty.",
+      "framing": "Medium Li Bai inside the skiff with the seat and oar visible.",
+      "camera": "Slow modest approach from the established side.",
+      "continuity_in": "One oar rests across the same seat, bundle on his back, feet in wooden clogs.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    },
+    {
+      "id": "T16",
+      "scene_id": "S05",
+      "duration": 7,
+      "source_seconds": 9,
+      "source_in": 1,
+      "frame": "T16_frame",
+      "action": "The current carries Li Bai’s skiff into a broad mountain-shaped shadow that extends across the water. The distant mountains remain partly hidden. End before the full impossible mountain reveal.",
+      "framing": "Rear wide of the skiff crossing open moonlit lake.",
+      "camera": "Slow floating camera follows behind at a respectful distance.",
+      "continuity_in": "No new character, no supernatural symbols. Oar remains across the seat.",
+      "continuity_out": "Maintain the physical identities, prop placement and screen direction established by this shot."
+    }
+  ],
+  "speech": [
+    {
+      "id": "D15",
+      "speaker": "friend",
+      "text": "你留个去处。若有信来——",
+      "caption": "Tell me where I can reach you. If a letter comes—",
+      "at": 0.6,
+      "slot": 4.8,
+      "delivery": "Natural restrained Mandarin, low conversational volume, an old friend in a small room; preserve the exact words. No announcer cadence."
+    },
+    {
+      "id": "D16",
+      "speaker": "li_bai",
+      "text": "长安的？",
+      "caption": "From Chang'an?",
+      "at": 6.6,
+      "slot": 1.8,
+      "delivery": "Natural restrained Mandarin, low conversational volume, an old friend in a small room; preserve the exact words. No announcer cadence."
+    },
+    {
+      "id": "D17",
+      "speaker": "friend",
+      "text": "也许。",
+      "caption": "Perhaps.",
+      "at": 10,
+      "slot": 1.3,
+      "delivery": "Natural restrained Mandarin, low conversational volume, an old friend in a small room; preserve the exact words. No announcer cadence."
+    },
+    {
+      "id": "D18",
+      "speaker": "li_bai",
+      "text": "……先留在你这儿。",
+      "caption": "…Keep it here for now.",
+      "at": 12.8,
+      "slot": 2.4,
+      "delivery": "Natural restrained Mandarin, low conversational volume, an old friend in a small room; preserve the exact words. No announcer cadence."
+    },
+    {
+      "id": "D19",
+      "speaker": "friend",
+      "text": "好。今晚就住楼上。",
+      "caption": "All right. Stay upstairs tonight.",
+      "at": 15.4,
+      "slot": 2.5,
+      "delivery": "Natural restrained Mandarin, low conversational volume, an old friend in a small room; preserve the exact words. No announcer cadence."
+    },
+    {
+      "id": "D20",
+      "speaker": "li_bai",
+      "text": "劳你再温一壶。",
+      "caption": "Warm another flask, would you?",
+      "at": 18.5,
+      "slot": 3.2,
+      "delivery": "Natural restrained Mandarin, low conversational volume, an old friend in a small room; preserve the exact words. No announcer cadence."
+    },
+    {
+      "id": "P01",
+      "speaker": "li_bai",
+      "text": "我欲因之梦吴越，一夜飞度镜湖月。",
+      "caption": "So in dreams I seek Wu and Yue; / in one night, I fly across moonlit Mirror Lake.",
+      "at": 55,
+      "slot": 8.5,
+      "delivery": "Quiet inward Mandarin, intimate and wondering; clear verse but not declamatory recitation. Same man and voice as Li Bai’s dialogue."
+    }
+  ],
+  "music": [
+    {
+      "id": "lake_entry",
+      "prompt": "Instrumental Chinese cinematic chamber orchestra, no vocals. Moonlit still water and a traveler crossing into a dream. Breath-led xiao melody over low bowed erhu/zhonghu, very sparse sheng harmony, soft zhongruan pulse. Restrained, spacious, unresolved; no bombastic trailer drums or Western choir. A quiet entrance and gentle forward motion.",
+      "at": 53,
+      "duration": 20,
+      "source_seconds": 30,
+      "gain_db": -16,
+      "fade_in": 3,
+      "fade_out": 3
+    },
+    {
+      "id": "lake_shadow",
+      "prompt": "Instrumental Chinese cinematic chamber orchestra, no vocals. Continue a spare moonlit xiao and low bowed-string idea, sheng widening as an immense mountain shadow enters the lake. Quiet awe and uncertainty, unresolved final suspended tone. No sudden climax, percussion hit or modern electronic beat.",
+      "at": 72,
+      "duration": 18,
+      "source_seconds": 30,
+      "gain_db": -15,
+      "fade_in": 2,
+      "fade_out": 2
+    }
+  ],
+  "sound": [
+    {
+      "id": "inn_air",
+      "path": "../../inputs/sound/inn_air.wav",
+      "at": 0,
+      "duration": 25,
+      "track": "ambience",
+      "gain_db": -24,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    },
+    {
+      "id": "room_air",
+      "path": "../../inputs/sound/room_air.wav",
+      "at": 25,
+      "duration": 20,
+      "track": "ambience",
+      "gain_db": -28,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    },
+    {
+      "id": "lake_air",
+      "path": "../../inputs/sound/lake_air.wav",
+      "at": 45,
+      "duration": 45,
+      "track": "ambience",
+      "gain_db": -23,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    },
+    {
+      "id": "cup_slide",
+      "path": "../../inputs/sound/cup_slide.wav",
+      "at": 18.7,
+      "duration": 2,
+      "track": "effects",
+      "gain_db": -10,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    },
+    {
+      "id": "stairs",
+      "path": "../../inputs/sound/stairs.wav",
+      "at": 22,
+      "duration": 3,
+      "track": "effects",
+      "gain_db": -12,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    },
+    {
+      "id": "cup_place",
+      "path": "../../inputs/sound/cup_place.wav",
+      "at": 26,
+      "duration": 2,
+      "track": "effects",
+      "gain_db": -12,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    },
+    {
+      "id": "door",
+      "path": "../../inputs/sound/door.wav",
+      "at": 31,
+      "duration": 3,
+      "track": "effects",
+      "gain_db": -13,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    },
+    {
+      "id": "drip_bridge",
+      "path": "../../inputs/sound/drip_bridge.wav",
+      "at": 43.5,
+      "duration": 4,
+      "track": "effects",
+      "gain_db": -10,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    },
+    {
+      "id": "clogs_hull",
+      "path": "../../inputs/sound/clogs_hull.wav",
+      "at": 50,
+      "duration": 4,
+      "track": "effects",
+      "gain_db": -15,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    },
+    {
+      "id": "oar_stroke",
+      "path": "../../inputs/sound/oar_stroke.wav",
+      "at": 61.5,
+      "duration": 5,
+      "track": "effects",
+      "gain_db": -12,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    },
+    {
+      "id": "oar_on_seat",
+      "path": "../../inputs/sound/oar_on_seat.wav",
+      "at": 76.5,
+      "duration": 2,
+      "track": "effects",
+      "gain_db": -13,
+      "license": "Original production sound required; record source and usage rights when acquired."
+    }
+  ]
+}
